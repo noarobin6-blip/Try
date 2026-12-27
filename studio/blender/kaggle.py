@@ -65,5 +65,59 @@ def sortie(dossier):
             print("reçu", f.file_name)
 
 
+NOYAU_HISTOIRE = '''import base64, io, os, subprocess, tarfile, time
+def run(c): return subprocess.run(c, shell=True, capture_output=True, text=True)
+t = time.time()
+r = run("curl -sSfL %(url)s -o /tmp/b.tar.xz && mkdir -p /tmp/blender && tar -xf /tmp/b.tar.xz -C /tmp/blender --strip-components=1")
+print("blender", r.returncode, r.stderr[-300:], round(time.time() - t), "s", flush=True)
+run("apt-get install -y libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 fonts-dejavu-core")
+os.makedirs("/tmp/h", exist_ok=True)
+tarfile.open(fileobj=io.BytesIO(base64.b64decode("%(paquet)s"))).extractall("/tmp/h")
+cartes = max(1, run("nvidia-smi -L").stdout.count("GPU "))
+taches = []
+for c in range(cartes):
+    vues = ",".join(str(k) for k in range(c, %(nombre)d, cartes))
+    taches.append(subprocess.Popen(f"CUDA_VISIBLE_DEVICES={c} GPU=OPTIX /tmp/blender/blender -b --factory-startup -P /tmp/h/plateau.py -- /tmp/h/plan.json /tmp/vues {vues} > /tmp/log{c} 2>&1", shell=True))
+for q in taches: q.wait()
+for c in range(cartes):
+    print("\\n".join(l for l in open(f"/tmp/log{c}").read().splitlines() if l.startswith(("VUE", "GPU")) or "Error" in l or "line" in l)[-3500:])
+print(run("tar -cf /kaggle/working/vues.tar -C /tmp vues && ls -la /kaggle/working").stdout, round(time.time() - t), "s")
+'''
+
+
+def histoire(nom):
+    """Rend tous les plans d'une histoire ; récupérer ensuite avec `recuperer`."""
+    import base64, io, json, tarfile
+    plan = ICI.parent.parent / "sorties/histoires" / nom / "plan.json"
+    tampon = io.BytesIO()
+    with tarfile.open(fileobj=tampon, mode="w:gz") as t:
+        for f in (ICI / "plateau.py", ICI / "ville.py", plan):
+            t.add(f, f.name)
+    q = ApiSaveKernelRequest()
+    q.slug, q.new_title = f"{COMPTE}/histoire-{nom}", f"histoire-{nom}"
+    q.text = NOYAU_HISTOIRE % {"url": BLENDER, "paquet": base64.b64encode(tampon.getvalue()).decode(), "nombre": len(json.loads(plan.read_text())["vues"])}
+    q.language, q.kernel_type = "python", "script"
+    q.is_private = q.enable_gpu = q.enable_internet = True
+    q.machine_shape = "NvidiaTeslaT4"
+    q.session_timeout_seconds = 5 * 3600
+    r = client().save_kernel(q)
+    print("version", r.version_number, r.url, r.error)
+
+
+def recuperer(nom, dossier):
+    global NOM
+    NOM = f"histoire-{nom}"
+    etat()
+    q = ApiListKernelSessionOutputRequest()
+    q.user_name, q.kernel_slug = COMPTE, NOM
+    r = client().list_kernel_session_output(q)
+    print(r.log[-3000:])
+    for f in r.files:
+        if f.file_name.endswith("vues.tar"):
+            urllib.request.urlretrieve(f.url, pathlib.Path(dossier))
+            print("reçu", dossier)
+
+
 if __name__ == "__main__":
-    {"pousser": pousser, "etat": etat, "sortie": lambda: sortie(sys.argv[2])}[sys.argv[1]]()
+    {"pousser": pousser, "etat": etat, "sortie": lambda: sortie(sys.argv[2]),
+     "histoire": lambda: histoire(sys.argv[2]), "recuperer": lambda: recuperer(sys.argv[2], sys.argv[3])}[sys.argv[1]]()

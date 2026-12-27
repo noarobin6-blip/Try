@@ -28,8 +28,8 @@ SR, IPS, W, H = bande.SR, 30, 1080, 1920
 VITESSE = {"conteur": 1.14, "papi": 1.0, "odette": 1.0, "victor": 1.05, "lulu": 1.0, "maman": 1.0, "garcon": 1.05, "fille": 1.05}
 SONS = {  # n° de réplique : bruitages (nom, position 0-1 dans la réplique, gain)
     "couleurs": {0: [("boum", 0, .7)], 1: [("montee", .2, .8)], 2: [("eclat", .05, .8)], 7: [("boum", .45, .8)], 9: [("coeur", .1, .7)],
-                 10: [("souffle", 0, .8)], 11: [("toc", .02, .9)], 13: [("coeur", 0, .9)], 16: [("toc", .5, 1)], 20: [("eclat", .1, 1)],
-                 21: [("toc", .55, .8)], 26: [("eclat", .15, 1)]},
+                 10: [("souffle", 0, .8)], 11: [("toc", .02, .9)], 13: [("coeur", 0, .9)], 14: [("boum", .42, .8)], 22: [("eclat", .3, .8)], 16: [("toc", .5, 1)], 20: [("eclat", .1, 1)],
+                 21: [("toc", .55, .8)], 26: [("montee", 0, .9), ("eclat", .55, 1)], 27: [("boum", 0, .8), ("eclat", .02, 1), ("souffle", .1, 1)]},
     "pardon": {0: [("boum", 0, .6), ("cling", .82, .8)], 1: [("cling", .42, 1)], 4: [("cling", .86, 1)], 5: [("cling", .84, 1)], 8: [("cling", .8, .8)],
                9: [("boum", .05, .8)], 11: [("coeur", .5, .5)], 12: [("eclat", .75, .8)], 15: [("boum", .75, .9)], 16: [("souffle", 0, .7), ("souffle", .3, .7), ("souffle", .6, .8)],
                17: [("boum", 0, 1)], 21: [("cling", 0, 1)], 22: [("cling", .2, 1), ("cling", .5, 1), ("cling", .85, 1)], 24: [("souffle", .85, .8)],
@@ -200,6 +200,39 @@ def monter(nom):
         a = np.asarray(im).astype(np.float32) / 255
         return a[..., [2, 1, 0]] * a[..., 3:], a[..., 3:]
 
+    TEINTES = np.float32([[60, 80, 255], [40, 170, 255], [60, 225, 255], [110, 220, 90], [255, 160, 60], [235, 90, 200]]) / 255
+
+    def eclats(im, nature, centre, tv, duree, graine):
+        """Fragments de couleur lumineux : ils quittent le personnage, lui reviennent, ou pleuvent."""
+        h = np.random.default_rng(graine)
+        nb = 110 if nature == "fete" else 80
+        naissance, vie = h.uniform(-0.3, max(0.4, duree - 0.4), nb), h.uniform(0.9, 1.7, nb)
+        angle, vitesse, taille = h.uniform(0, 2 * np.pi, nb), h.uniform(0.4, 1, nb), h.uniform(5, 15, nb)
+        calque = np.zeros((H // 2, W // 2, 3), np.float32)
+        for q in range(nb):
+            e = (tv - naissance[q]) / vie[q]
+            if not 0 <= e <= 1:
+                continue
+            if nature == "fete":
+                x = (0.5 + 0.62 * np.cos(angle[q])) * W + 26 * np.sin(tv * 3 + q)
+                y = (-0.05 + 1.1 * e * vitesse[q]) * H
+                force = min(1, 4 * (1 - e))
+            else:
+                a = e if nature == "petales" else 1 - e
+                x = centre[0] * W + np.cos(angle[q]) * (0.10 + 0.34 * a * vitesse[q]) * W + 40 * a * np.sin(e * 6 + q)
+                y = centre[1] * H + np.sin(angle[q]) * 0.05 * H - a ** 1.2 * 0.52 * vitesse[q] * H
+                force = np.sin(np.pi * min(1, e * 1.02)) ** 0.7
+            r_ = taille[q] / 2
+            tour = e * 9 + q
+            coins = np.float32([[-1, -0.55], [1, -0.55], [1, 0.55], [-1, 0.55]]) * r_ * np.float32([1, abs(np.cos(tour * 0.8)) * 0.8 + 0.2])
+            c_, s_ = np.cos(tour), np.sin(tour)
+            pts = coins @ np.float32([[c_, s_], [-s_, c_]]) + np.float32([x / 2, y / 2])
+            cv2.fillConvexPoly(calque, (pts * 16).astype(np.int32), tuple(float(b) for b in TEINTES[q % 6] * force), cv2.LINE_8, 4)
+        halo = cv2.GaussianBlur(calque, (0, 0), 7) * 1.5 + cv2.GaussianBlur(calque, (0, 0), 22) * 1.3
+        net = cv2.resize(calque, (W, H))
+        masque = np.clip(net.max(axis=2, keepdims=True) * 1.6, 0, 1)
+        im[:] = im * (1 - masque) + net * masque + cv2.resize(halo, (W, H))
+
     def coller(im, calque, y):
         c, a = calque
         im[y: y + c.shape[0]] = im[y: y + c.shape[0]] * (1 - a) + c
@@ -244,11 +277,37 @@ def monter(nom):
         mx = (gx - W / 2 - ox) * ech + W / 2 - glisse * rel
         my = (gy - H * 0.52 - oy) * ech + H * 0.52
         im = cv2.remap(fond(v), mx.astype(np.float32), my.astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT_101)
+        fx = vue.get("fx", {})
+        if "gris" in fx or "onde" in fx:  # la ville perd ou retrouve ses couleurs
+            terne = im.mean(axis=2, keepdims=True) * np.float32([1.03, 0.98, 0.95]) * 0.86
+            if "onde" in fx:
+                cx, cy, t0, t1 = fx["onde"]
+                d = np.hypot(gx - cx * W, (gy - cy * H)) / H
+                rayon = 1.5 * np.clip((u - t0) / (t1 - t0), 0, 1) ** 1.4
+                bord = (d - rayon)[..., None]
+                part_grise = np.clip(bord / 0.05 + 0.5, 0, 1)
+                anneau = np.exp(-(bord / 0.035) ** 2) * (0 < rayon < 1.45)
+            else:
+                g = fx["gris"]
+                part_grise = g if not isinstance(g, list) else g[0] + (g[1] - g[0]) * min(1, u * 1.3)
+                anneau = 0
+            im = im * (1 - part_grise) + terne * part_grise + anneau * np.float32([0.35, 0.7, 1.0]) * 0.8
         if info["n"]:
             k = int(tv * info["cadence"])
             k = k % info["n"] if info["boucle"] else min(k, info["n"] - 1)
             p = bouger(perso(v, k), zp, ox, oy)
             im = im * (1 - p[..., 3:]) + p[..., :3]
+        for nature in ("petales", "retour", "fete"):
+            if nature in fx:
+                eclats(im, nature, fx[nature], tv, vue["duree"], v)
+        if "rayons" in fx:
+            petit = np.clip(cv2.resize(im, (W // 6, H // 6), interpolation=cv2.INTER_AREA) - 0.62, 0, 1)
+            somme = petit.copy()
+            for q in range(1, 9):
+                z = 1 + 0.055 * q
+                m = np.float32([[z, 0, W / 12 * (1 - z)], [0, z, H * 0.05 * (1 - z)]])
+                somme += cv2.warpAffine(petit, m, (W // 6, H // 6)) * (1 - q / 9)
+            im = im + 0.17 * cv2.resize(cv2.GaussianBlur(somme, (0, 0), 2), (W, H))
         for x0, y0, r0, v0, ph in poussiere:
             y = (y0 - t * (0.008 + 0.02 * v0)) % 1
             x = (x0 + 0.02 * np.sin(t * 0.7 + ph * 9)) % 1

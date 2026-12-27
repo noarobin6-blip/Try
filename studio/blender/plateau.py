@@ -109,6 +109,7 @@ CIELS = {  # horizon, milieu, zénith, soleil (force, couleur, angle), ambiance,
     "jour": ("#fff0d6", "#a9dcff", "#3f8fe0", (3.4, (1.0, 0.93, 0.8), (50, -35)), 1.0, False, -0.25),
     "matin": ("#ffd9b0", "#ffc4b8", "#7db4ea", (3.0, (1.0, 0.8, 0.6), (66, -50)), 0.9, False, -0.1),
     "soir": ("#ff9d5c", "#d9628a", "#2c2a72", (1.8, (1.0, 0.6, 0.4), (72, 48)), 0.7, False, 0.15),
+    "reve": ("#c86bb8", "#4a2f9a", "#0a0b3a", (0.9, (0.75, 0.6, 1.0), (38, -30)), 0.8, True, 0.3),
     "nuit": ("#7a5aa8", "#2a2a6e", "#070a26", (0.55, (0.55, 0.66, 1.0), (42, -30)), 0.9, True, 0.35),
 }
 _ciels = {}
@@ -311,7 +312,39 @@ def decor_porte():
     lampe((0, 0.45, 3.25), 60)
 
 
-DECORS = {"rue": decor_rue, "cuisine": decor_cuisine, "salle": decor_salle, "boulangerie": decor_boulangerie, "porte": decor_porte}
+def souvenir(x, y, z, l, teinte, allume, tourne):
+    """Cadre doré flottant : une petite scène lumineuse, ou un trou noir quand le souvenir est perdu."""
+    def pieces():
+        bloc((l, 0.09, l * 0.78), (0, 0, 0), mat("#d9a23a", 0.25, 0.9), arrondi=0.04)
+        bloc((l * 0.86, 0.1, l * 0.64), (0, -0.012, 0), mat(teinte, 0.6, 0, 0.75) if allume else mat("#05050c", 0.9), arrondi=0)
+        if allume:
+            for dx, h, c in ((-0.13, 0.34, "#b5342c"), (0.12, 0.24, "#2c7a45")):
+                bloc((l * 0.15, 0.05, l * h * 0.6), (l * dx, -0.08, l * (-0.32 + h * 0.3)), mat(c, 0.6), arrondi=0.02)
+                rond("uv_sphere", (l * dx, -0.08, l * (-0.32 + h * 0.6 + 0.07)), mat("#ffd2ab", 0.6), radius=l * 0.085)
+    g = groupe(pieces)
+    g.location, g.rotation_euler = (x, y, z), (random.uniform(-0.1, 0.1), random.uniform(-0.16, 0.16), tourne)
+
+
+def decor_memoire():
+    """L'intérieur d'une mémoire : une mer calme et des souvenirs suspendus."""
+    random.seed(4)
+    teintes = ["#ff8a1f", "#ff5c3d", "#ffb92e", "#2fa4ff", "#ff4f94", "#3fd07a"]
+    for k in range(44):
+        cote = -1 if k % 2 else 1
+        y = random.uniform(1.5, 26)
+        x = cote * (random.uniform(1.5, 3.2) + y * random.uniform(0.18, 0.48))
+        souvenir(x, y, random.uniform(0.9, 3.0 + y * 0.5), random.uniform(0.7, 1.5) * (1 + y * 0.03), random.choice(teintes), random.random() > 0.3, cote * -0.35)
+    for k in range(26):  # couronne de souvenirs au-dessus du géant
+        a = math.pi * (0.04 + 0.92 * k / 25)
+        q = random.uniform(8.5, 12.5)
+        souvenir(math.cos(a) * q * 0.72, random.uniform(15, 22), 5.5 + math.sin(a) * q, random.uniform(1.3, 2.3), random.choice(teintes), random.random() > 0.3, 0)
+    for k in range(90):
+        rond("ico_sphere", (random.uniform(-9, 9), random.uniform(0, 24), random.uniform(0.2, 11)), mat("#ffdf9a", 0.5, 0, 9), subdivisions=1, radius=random.uniform(0.015, 0.05))
+    for x, y in ((-3, 3), (3, 6), (-4, 11), (4, 15)):
+        lampe((x, y, 3.5), 260, (1.0, 0.68, 0.4), 0.8)
+
+
+DECORS = {"memoire": decor_memoire, "rue": decor_rue, "cuisine": decor_cuisine, "salle": decor_salle, "boulangerie": decor_boulangerie, "porte": decor_porte}
 _decors = {}
 
 
@@ -330,6 +363,24 @@ def o_table():
     for x in (-1, 1):
         for y in (-0.45, 0.45):
             bloc((0.12, 0.12, 0.88), (x, y, 0.44), mat("#734424", 0.5))
+
+
+def o_eau():
+    bloc((90, 90, 0.1), (0, 25, -0.05), mat("#0d1550", 0.09, 0.35, grain=0.12), arrondi=0)
+
+
+def o_lanternes():
+    """Deux cents lanternes suspendues au-dessus de la rue."""
+    random.seed(8)
+    for k in range(200):
+        y = 1.5 + 27 * (k / 200) ** 1.1
+        x, z = random.uniform(-1, 1) * (1.9 + y * 0.3), random.uniform(3.3, 5.0 + y * 0.5)
+        c, t = random.choice(("#ff7a14", "#ff8f1f", "#ff5a22", "#ffab2b")), random.uniform(0.8, 1.25)
+        bloc((0.3 * t, 0.3 * t, 0.4 * t), (x, y, z), mat(c, 0.6, 0, 1.5), rot=(0, 0, random.uniform(0, 1.5)), arrondi=0.1)
+        for dz in (-0.21, 0.21):
+            bloc((0.2 * t, 0.2 * t, 0.05), (x, y, z + dz * t), mat("#7a2f1d", 0.6), arrondi=0.02)
+    for y in (2, 6, 11):
+        lampe((0, y, 4.2), 330, (1.0, 0.6, 0.28), 1.2)
 
 
 def o_chaise():
@@ -685,6 +736,7 @@ def poser_acteur(a, d, k, n, boucle):
     for i, v in enumerate(d.get("tete", [])):
         tete[i] += math.radians(v)
     r_ = a["racine"]
+    r_.scale = (a["ech0"] * d.get("e", 1),) * 3
     r_.location, r_.rotation_euler = (x, y, z), (0, 0, cap)
     a["buste"].rotation_euler = buste
     a["cou"].rotation_euler = tete
@@ -717,6 +769,14 @@ scene.camera = camera
 cam.dof.use_dof = True
 r = scene.render
 r.engine = "CYCLES"
+if os.environ.get("GPU"):
+    prefs = bpy.context.preferences.addons["cycles"].preferences
+    prefs.compute_device_type = os.environ["GPU"]
+    prefs.get_devices()
+    for q in prefs.devices:
+        q.use = q.type != "CPU"
+    scene.cycles.device = "GPU"
+    print("GPU", [q.name for q in prefs.devices if q.use], flush=True)
 r.use_persistent_data = True
 r.resolution_x, r.resolution_y = LARG, HAUT
 r.image_settings.file_format = "PNG"
@@ -790,6 +850,8 @@ def rendre(i, v):
     ciel_actif(v.get("ciel", "jour"))
     decor = decor_actif(v["set"])
     acteurs = [(d, acteur(d.get("cle", d["q"]), d["q"])) for d in v.get("acteurs", [])]
+    for _, a in acteurs:
+        a.setdefault("ech0", a["racine"].scale[0])
     presents = {id(a) for _, a in acteurs}
     for a in _acteurs.values():
         for o in membres(a["racine"]):

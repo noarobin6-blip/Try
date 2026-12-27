@@ -1,0 +1,63 @@
+# Benchmark « ville à règle » (relevé vidIQ, 27/12/2026)
+
+## Échantillon
+- YouTube Shorts : 47 vidéos « in this town », publiées du 27/11 au 27/12 (classées par vues : ce sont les gagnantes, pas la moyenne du marché).
+- TikTok France : les histoires à règle les plus vues depuis le 01/11.
+- Visionnage scène par scène : 5 vidéos. Transcriptions : 2.
+
+## Durée (YouTube, 47 vidéos)
+| Durée | Nombre | Vues médianes | Vidéos > 100 k |
+|---|---:|---:|---:|
+| < 30 s | 8 | 23 k | 2 |
+| 30-60 s | 8 | 24 k | 0 |
+| 61-90 s | 17 | 23 k | 3 |
+| 91-120 s | 4 | 115 k | 2 |
+| > 120 s | 10 | 17 k | 2 |
+
+TikTok France (9 histoires à succès) : médiane 115 s, de 64 à 179 s.
+**Cible : 90 à 120 s.** Échantillon petit : à confirmer avec nos propres courbes de rétention.
+
+## Succès français de référence
+| Compte | Règle | Vues | Durée |
+|---|---|---:|---:|
+| @tikcast_fr | le premier réveillé est roi du jour | 3,3 M | 108 s |
+| @ville.bizzare | la lettre M est interdite | 1,5 M | 117 s |
+| @narvovaska5 | un an sans amour : statue | 1,4 M | 146 s |
+| @cest.a81 | tous pauvres sauf moi | 1,4 M | 64 s |
+| @motion.flashbackk | ville « Iduna » (mème) | 967 k | 80 s |
+| @dayan.ps2 | « allô doudou » interdit (mème) | 794 k | 115 s |
+| @zbeulanimation | aura farming interdit | 782 k | 179 s |
+
+## Les codes
+1. **Première phrase = la règle**, dite et écrite : « Dans cette ville, … ».
+2. **La règle se comprend seule** et s'imagine aussitôt.
+3. **Exemples en rafale** (10 à 20 s) : 3 ou 4 habitants qui subissent la règle, du drôle à l'absurde.
+4. **« Moi… »** : un héros avec un défaut sympathique.
+5. **Un antagoniste** exploite la règle.
+6. **On touche à quelque chose d'aimé** (un chat, un proche) : l'enjeu devient émotionnel.
+7. **Deux échecs**, puis une **solution astucieuse tirée de la règle elle-même**.
+8. **Chute** satisfaisante, ou « partie 2 » si le mystère reste entier.
+9. **Image** : plan toutes les 1 à 2 s, un objet géant dès l'ouverture, panneaux écrits à l'écran (« SOIR 1 : 10 RÉVEILS »).
+10. **Son** : voix narrative vive, musique de conte, un bruitage par action.
+11. **Mème du moment dans la règle** (allô doudou, aura, Iduna), pas dans chaque réplique.
+
+## Grille avant production (chaque ligne sur 2, produire à partir de 16/20)
+Règle en une phrase · image forte à 0 s · héros attachant · antagoniste · enjeu émotionnel ·
+solution maligne · mème frais · panneaux à l'écran · 90-120 s · idée non déjà prise.
+
+## Écarts de nos épisodes
+Pas d'antagoniste ni d'enjeu affectif, durées de 47 à 68 s, peu de panneaux, décors pauvres.
+Notre idée « aura » existe déjà (@zbeulanimation) : la traiter sous un autre angle ou l'abandonner.
+
+## Trois vidéos par jour sans payer
+| Calcul | Coût | Capacité | Réserve |
+|---|---|---|---|
+| Ici (rendu actuel) | 0 | 3 par jour, environ 1 h de calcul | qualité moyenne |
+| Kaggle (2 cartes T4) | 0 | environ 30 h GPU par semaine : suffisant si le rendu tient en 1 h par vidéo (non mesuré) | compte, téléphone et clé à fournir ; conditions d'usage à lire |
+| Modal (processeurs) | 30 $ offerts par mois | environ 7 vidéos par mois | insuffisant |
+| GitHub Actions | 0 sur dépôt public | élevée | les conditions réservent l'outil au projet logiciel : risque pour le compte, écarté |
+
+Publication : Metricool gratuit plafonne à 20 publications par mois. À 3 par jour, programmer avec les outils
+gratuits de TikTok et de YouTube.
+Risque de monétisation : 3 vidéos quasi identiques par jour peuvent être jugées « produites en série ».
+Varier règles, héros et structure.

@@ -301,7 +301,7 @@ def treize():
     def D(img, part=1.0, mv="avant", pause=0, **fx):
         return {"img": img, "part": part, "mv": mv, "pause": pause, "fx": fx}
     return [
-        [D("p00a", 1.5, secousse=22, jusque=0.66), D("p00b", 1.1, "arriere"), D("p00c", 1.0)],
+        [D("p00a", 1.5, secousse=22, jusque=0.5), D("p00b", 1.1, "arriere"), D("p00c", 1.0)],
         [D("p01a", 1.0), D("p01b", 1.3)],
         [D("p02a", 1.0), D("p02b", 1.0, secousse=34)],
         [D("p03a", 1.3, "arriere"), D("p03b", 1.2), D("p03c", 1.3, secousse=12)],

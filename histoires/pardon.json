@@ -1,0 +1,127 @@
+{
+ "titre": "La ville où pardon coûte une pièce",
+ "accroche": [
+  "ICI, DIRE PARDON",
+  "COÛTE UNE PIÈCE"
+ ],
+ "legende": "Dans ma ville, dire pardon coûte une pièce d'or. Alors un homme est devenu très, très riche. Et toi, à qui tu dois une pièce ? #danscetteville #histoire #animation #humour #karma",
+ "ambiance": "malin",
+ "scenes": [
+  {
+   "voix": "conteur",
+   "texte": "Dans ma ville, chaque fois que tu dis pardon, tu donnes une pièce d'or."
+  },
+  {
+   "voix": "conteur",
+   "texte": "C'est automatique. Tu dis le mot, et cling ! Elle saute de ta poche, dans celle de l'autre."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Alors ici, les gens polis sont pauvres."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Et l'homme le plus riche, c'est Monsieur Victor. Son métier ? Être dans le passage."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Il s'arrête d'un coup sur le trottoir. Pardon. Cling !"
+  },
+  {
+   "voix": "conteur",
+   "texte": "Il laisse traîner sa canne. Pardon. Cling !"
+  },
+  {
+   "voix": "conteur",
+   "texte": "Lui, ça fait trente ans qu'il n'a pas dit le mot. Il en est très fier."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Moi, c'est Zoé. Et je suis la fille la plus maladroite de la ville."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Une fois, j'ai dit pardon à une porte. La porte a gardé la pièce."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Et un soir, Victor est entré dans la boulangerie de maman. Il a regardé le four, les murs, et moi."
+  },
+  {
+   "voix": "victor",
+   "texte": "Vendredi, si vous ne payez pas, tout ça... sera à moi."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Maman n'a pas pleuré. Elle a juste arrêté de chanter."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Cette nuit-là, je n'ai pas dormi. Et j'ai compris un truc."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Pardon, on ne le dit pas seulement quand on est désolé."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Vendredi, midi. Victor s'est arrêté au milieu de la place. Dans le passage. Comme d'habitude."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Sauf que je me suis mise devant lui. Et je n'ai plus bougé."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Maman s'est mise derrière. Puis le facteur. Puis le boucher. Puis toute la ville."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Trois cents personnes. Immobiles. Et lui, au milieu."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Il a poussé. Il a crié. Il a attendu. Une heure. Deux heures. La nuit."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Et tout doucement, il l'a dit."
+  },
+  {
+   "voix": "victor",
+   "texte": "Pardon... Je voudrais passer."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Cling ! J'ai fait un pas de côté. Derrière moi, il y avait maman."
+  },
+  {
+   "voix": "victor",
+   "texte": "Pardon. Pardon. Pardon !"
+  },
+  {
+   "voix": "conteur",
+   "texte": "Trois cents pardons, pour rentrer chez lui."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Le lendemain, il était assis par terre. Il ne lui restait rien. Alors je l'ai bousculé. Exprès."
+  },
+  {
+   "voix": "fille",
+   "texte": "Oh, pardon, monsieur."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Cling. Il a regardé la pièce. Et pour la première fois de sa vie, il a dit :"
+  },
+  {
+   "voix": "victor",
+   "texte": "Merci."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Et toi ? À qui tu dois une pièce ?"
+  }
+ ]
+}

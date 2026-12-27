@@ -24,9 +24,13 @@ Calcul : rendu `studio/monter.py` (gratuit) tant que Kaggle refuse le compte ; M
 Un visage ou un objet géant lisible, 2 à 5 mots, texte dans le carré central, même charte d'une vidéo à l'autre.
 YouTube : envoyer via `thumbnailImageId`. TikTok : la couverture est la première image de la vidéo ; la placer en tête du montage.
 
-## Format actuel : la série (remplace les 6 histoires isolées)
-**Une partie par jour** de la série en cours (`serie/remontee.md`), 90 à 120 s, sur TikTok et YouTube, avec miniature.
-Publier la partie N+1 seulement si la N est en ligne. Juger la série sur la rétention et les vues avant de la prolonger.
+## Format actuel : histoires complètes (décision du 27/12/2026)
+Compte neuf : une suite ne sert à rien tant que personne n'a vu le début. Chaque vidéo se comprend seule.
+Premier essai, trois émotions : `couleurs` (tendresse), `pardon` (malice), `chaise` (frisson). Comparer rétention, partages et abonnés
+après 48 h, puis décliner l'émotion gagnante ; une suite seulement si les commentaires la réclament.
+Écrire : règle en une phrase, objet concret, héros enfant, indice visible dès le début, retournement tiré de la règle, question finale.
+Fabriquer : `histoires/<nom>.json` (texte), `studio/blender/decoupage.py` (plans), `SONS` dans `studio/assembler.py`, puis
+`studio/fabriquer.sh <python des voix> <nom>`. L'ancien rendu (`studio/monter.py`) n'est plus au niveau : ne plus l'utiliser.
 
 ## Voix
 Récit : « conteur » (validée par la personne propriétaire, ne pas la changer). Dialogues : une voix par personnage.

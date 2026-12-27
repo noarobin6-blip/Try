@@ -1,7 +1,10 @@
 # Routine quotidienne de l'agent
 
 Rythme demandé : **6 vidéos par jour**, sans dépense. Objectif : des vidéos de qualité, puis apprendre de leurs chiffres.
-Six vidéos = six règles, héros et structures différents. Produire et programmer une par une : si la limite d'utilisation coupe la tâche, les vidéos déjà faites partent quand même.
+Six vidéos = six règles, héros et structures différents. Chaque vidéo part sur **TikTok et YouTube Shorts**, jamais l'un sans l'autre (si un compte n'est pas relié, le signaler à chaque compte rendu).
+Réglages TikTok choisis par la personne propriétaire : visible par tous, commentaires ouverts, confirmation musique acceptée, mention IA.
+L'outil de publication vidIQ exige son accord sur chaque brouillon : préparer les brouillons, les lui montrer, publier après son oui.
+Produire et programmer une par une : si la limite d'utilisation coupe la tâche, les vidéos déjà faites partent quand même.
 Publication : **automatique, sans relecture** pour les histoires fictives (autorisation donnée par la personne propriétaire).
 Personnes réelles, politique, sujet sensible : brouillon seulement, attendre son accord.
 Créneaux de départ : 8 h, 12 h, 15 h, 18 h, 20 h, 22 h (à ajuster selon les chiffres).

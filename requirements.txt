@@ -1,3 +1,4 @@
-# Installer aussi les paquets système : apt-get install -y libttspico-utils ffmpeg fonts-dejavu-core fonts-noto-color-emoji
+# Installer aussi les paquets système : apt-get install -y ffmpeg fonts-dejavu-core fonts-noto-color-emoji
+piper-tts>=1.5
 numpy>=1.23
 pillow>=10

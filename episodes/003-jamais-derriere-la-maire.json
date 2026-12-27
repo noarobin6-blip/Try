@@ -1,13 +1,25 @@
 {
- "numero": 3,
+ "numero": 1,
  "titre": "Jamais derrière la maire",
  "ambiance": "mystere",
  "accroche": [
   "INTERDIT DE MARCHER",
   "DERRIÈRE LA MAIRE"
  ],
- "legende": "Dans ma ville, il est interdit de marcher derrière la maire. Partie 2 demain. #danscetteville #histoire #mystere #3d #animation",
+ "legende": "Dans ma ville, il est interdit de marcher derrière la maire… Tu te retournes, toi ? Partie 2 demain. Voix : SIWIS (CC-BY 4.0). #danscetteville #histoire #mystere #3d #animation",
  "scenes": [
+  {
+   "decor": "place",
+   "qui": "recit",
+   "persos": [
+    "biquette"
+   ],
+   "cadre": "biquette",
+   "texte": "Dans ma ville, il est interdit de marcher derrière la maire.",
+   "sobre": true,
+   "effet": "boom",
+   "insert": "panneau"
+  },
   {
    "decor": "place",
    "qui": "recit",
@@ -16,10 +28,34 @@
     "lulu"
    ],
    "cadre": "biquette",
-   "texte": "Dans ma ville, il est interdit de marcher derrière la maire.",
-   "effet": "boom",
-   "foule": true,
-   "sobre": true
+   "texte": "Ceux qui l'ont fait n'ont plus jamais été pareils.",
+   "sobre": true,
+   "marche": {
+    "biquette": [
+     0,
+     -3
+    ],
+    "lulu": [
+     2.5,
+     -1
+    ]
+   },
+   "foule": true
+  },
+  {
+   "decor": "place_nuit",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Et ce soir, je vais le faire.",
+   "sobre": true,
+   "effet": "zoom",
+   "action": {
+    "lulu": "hoche"
+   },
+   "emoji": "😬"
   },
   {
    "decor": "place",
@@ -28,9 +64,15 @@
     "biquette"
    ],
    "cadre": "biquette",
-   "texte": "Personne ne sait pourquoi. Quand elle tourne, toute la rue tourne avec elle.",
-   "foule": true,
-   "sobre": true
+   "texte": "Quand elle tourne à gauche, toute la rue tourne à gauche.",
+   "sobre": true,
+   "marche": {
+    "biquette": [
+     -3,
+     0
+    ]
+   },
+   "foule": true
   },
   {
    "decor": "rue",
@@ -40,9 +82,17 @@
     "lulu"
    ],
    "cadre": "gerard",
-   "texte": "Gérard le pigeon a essayé une fois. Depuis, il dit seulement bonjour.",
-   "emoji": "🐦",
-   "sobre": true
+   "texte": "Gérard le pigeon a essayé une fois.",
+   "sobre": true,
+   "marche": {
+    "gerard": [
+     -2.5,
+     -1
+    ]
+   },
+   "action": {
+    "lulu": "pointe"
+   }
   },
   {
    "decor": "rue",
@@ -51,9 +101,12 @@
     "gerard"
    ],
    "cadre": "gerard",
-   "texte": "Bonjour, bonjour, bonjour. Toute la journée. À tout le monde.",
+   "texte": "Depuis, il dit bonjour. Juste bonjour. À tout le monde.",
+   "sobre": true,
    "effet": "secousse",
-   "sobre": true
+   "action": {
+    "gerard": "hoche"
+   }
   },
   {
    "decor": "rue",
@@ -62,20 +115,14 @@
     "lulu"
    ],
    "cadre": "lulu",
-   "texte": "Moi, c'est Lulu. Maman me répète la règle chaque matin.",
-   "sobre": true
-  },
-  {
-   "decor": "rue",
-   "qui": "recit",
-   "persos": [
-    "lulu"
-   ],
-   "cadre": "lulu",
-   "texte": "Toujours devant, Lulu. Ou à côté. Jamais derrière.",
-   "effet": "zoom",
-   "emoji": "☝️",
-   "sobre": true
+   "texte": "Maman me le répète chaque matin. Devant, ou à côté. Jamais derrière.",
+   "sobre": true,
+   "marche": {
+    "lulu": [
+     3,
+     -2
+    ]
+   }
   },
   {
    "decor": "place",
@@ -84,20 +131,9 @@
     "biquette"
    ],
    "cadre": "biquette",
-   "texte": "La mairie a même un règlement écrit. Une seule ligne, en rouge.",
-   "emoji": "📜",
-   "sobre": true
-  },
-  {
-   "decor": "bureau",
-   "qui": "recit",
-   "persos": [
-    "biquette",
-    "lulu"
-   ],
-   "cadre": "lulu",
-   "texte": "Personne ne l'a jamais demandé pourquoi. Personne, sauf moi.",
-   "sobre": true
+   "texte": "Il y a un autre détail bizarre. Chaque soir à six heures, la maire disparaît.",
+   "sobre": true,
+   "insert": "horloge"
   },
   {
    "decor": "place",
@@ -107,52 +143,50 @@
     "lulu"
    ],
    "cadre": "lulu",
-   "texte": "Mercredi, mon ballon a roulé derrière la mairie.",
-   "emoji": "⚽",
-   "sobre": true
+   "texte": "Alors aujourd'hui, à six heures moins une, je l'ai suivie.",
+   "sobre": true,
+   "marche": {
+    "biquette": [
+     -3,
+     -1
+    ],
+    "lulu": [
+     -4,
+     2
+    ]
+   },
+   "effet": "coeur"
   },
   {
-   "decor": "place",
+   "decor": "place_nuit",
    "qui": "recit",
    "persos": [
     "biquette"
    ],
    "cadre": "biquette",
-   "texte": "Et la maire était là, de dos, immobile.",
-   "effet": "zoom",
+   "texte": "Elle s'est arrêtée derrière la mairie, le dos tourné.",
+   "sobre": true,
    "dos": [
     "biquette"
    ],
-   "fige": true,
-   "sobre": true
+   "effet": "montee"
   },
   {
-   "decor": "place",
-   "qui": "recit",
-   "persos": [
-    "biquette",
-    "lulu"
-   ],
-   "cadre": "lulu",
-   "texte": "Je devais fermer les yeux et reculer. Je me suis approchée.",
-   "emoji": "😬",
-   "sobre": true
-  },
-  {
-   "decor": "place",
+   "decor": "place_nuit",
    "qui": "recit",
    "persos": [
     "biquette"
    ],
    "cadre": "biquette",
-   "texte": "Dans son dos, il y avait une grosse clé dorée.",
-   "effet": "boom",
+   "texte": "Et dans son dos, il y avait une énorme clé.",
+   "sobre": true,
    "dos": [
     "biquette"
    ],
    "cle": true,
-   "emoji": "🔑",
-   "sobre": true
+   "insert": "cle",
+   "effet": "boom",
+   "emoji": "🔑"
   },
   {
    "decor": "place_nuit",
@@ -162,11 +196,13 @@
    ],
    "cadre": "biquette",
    "texte": "Une clé qui tournait de moins en moins vite.",
+   "sobre": true,
    "dos": [
     "biquette"
    ],
    "cle": true,
-   "sobre": true
+   "insert": "cle",
+   "effet": "coeur"
   },
   {
    "decor": "place_nuit",
@@ -175,14 +211,15 @@
     "biquette"
    ],
    "cadre": "biquette",
-   "texte": "Puis elle s'est arrêtée.",
-   "effet": "boom",
+   "texte": "Puis, clac. Elle s'est arrêtée.",
+   "sobre": true,
    "dos": [
     "biquette"
    ],
    "cle": true,
+   "insert": "cle",
    "fige": true,
-   "sobre": true
+   "effet": "boom"
   },
   {
    "decor": "place_nuit",
@@ -192,11 +229,14 @@
    ],
    "cadre": "lulu",
    "texte": "Et toute la ville s'est arrêtée avec elle.",
-   "effet": "zoom",
+   "sobre": true,
    "foule": true,
    "fige": true,
-   "emoji": "😨",
-   "sobre": true
+   "effet": "zoom",
+   "action": {
+    "lulu": "sursaut"
+   },
+   "emoji": "😨"
   },
   {
    "decor": "rue",
@@ -206,9 +246,12 @@
     "lulu"
    ],
    "cadre": "jeanmi",
-   "texte": "Le boulanger, les voisins, le chien. Plus personne ne bougeait.",
+   "texte": "Le boulanger, les voisins, les oiseaux. Plus rien ne bougeait.",
+   "sobre": true,
    "fige": true,
-   "sobre": true
+   "action": {
+    "lulu": "pointe"
+   }
   },
   {
    "decor": "rue",
@@ -218,9 +261,15 @@
    ],
    "cadre": "lulu",
    "texte": "Sauf moi.",
+   "sobre": true,
    "effet": "zoom",
-   "emoji": "👀",
-   "sobre": true
+   "marche": {
+    "lulu": [
+     0,
+     -3
+    ]
+   },
+   "emoji": "👀"
   },
   {
    "decor": "place_nuit",
@@ -231,12 +280,21 @@
    ],
    "cadre": "biquette",
    "texte": "J'ai attrapé la clé et j'ai tourné de toutes mes forces.",
-   "effet": "secousse",
+   "sobre": true,
    "dos": [
     "biquette"
    ],
    "cle": true,
-   "sobre": true
+   "effet": "secousse",
+   "action": {
+    "lulu": "tourne_cle"
+   },
+   "marche": {
+    "lulu": [
+     2,
+     1
+    ]
+   }
   },
   {
    "decor": "place",
@@ -246,20 +304,45 @@
     "lulu"
    ],
    "cadre": "biquette",
-   "texte": "La ville est repartie. La maire m'a regardée et elle a murmuré.",
-   "sobre": true
+   "texte": "La ville est repartie. La maire s'est retournée lentement.",
+   "sobre": true,
+   "action": {
+    "biquette": "penche"
+   },
+   "effet": "montee",
+   "foule": true
   },
   {
-   "decor": "bureau",
+   "decor": "place",
    "qui": "recit",
    "persos": [
     "biquette"
    ],
    "cadre": "biquette",
-   "texte": "Tu n'aurais pas dû pouvoir bouger.",
+   "texte": "Et elle m'a dit : tu n'aurais pas dû pouvoir bouger.",
+   "sobre": true,
    "effet": "zoom",
-   "emoji": "🤫",
-   "sobre": true
+   "action": {
+    "biquette": "pointe"
+   },
+   "emoji": "🤫"
+  },
+  {
+   "decor": "bureau",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Je suis rentrée en courant. Maman m'attendait dans le noir.",
+   "sobre": true,
+   "marche": {
+    "lulu": [
+     3,
+     -1
+    ]
+   },
+   "effet": "coeur"
   },
   {
    "decor": "bureau",
@@ -269,11 +352,12 @@
     "lulu"
    ],
    "cadre": "lulu",
-   "texte": "Le soir, maman m'a coiffée, et j'ai senti ses doigts s'arrêter dans mon dos.",
+   "texte": "Elle cachait quelque chose derrière elle. Une petite clé.",
+   "sobre": true,
    "dos": [
     "lulu"
    ],
-   "sobre": true
+   "effet": "montee"
   },
   {
    "decor": "place_nuit",
@@ -282,13 +366,27 @@
     "lulu"
    ],
    "cadre": "lulu",
-   "texte": "Sur le mien, il n'y a pas de clé. Juste le trou pour en mettre une. Partie deux demain.",
-   "effet": "boom",
+   "texte": "Et elle a chuchoté : viens ma chérie, c'est l'heure de te remonter.",
+   "sobre": true,
    "dos": [
     "lulu"
    ],
-   "emoji": "👇",
-   "sobre": true
+   "effet": "boom",
+   "emoji": "🔑"
+  },
+  {
+   "decor": "place_nuit",
+   "qui": "recit",
+   "persos": [
+    "biquette",
+    "lulu"
+   ],
+   "cadre": "biquette",
+   "texte": "Partie deux demain. Toi, tu te retournes ?",
+   "sobre": true,
+   "cle": true,
+   "effet": "boom",
+   "emoji": "👇"
   }
  ]
 }

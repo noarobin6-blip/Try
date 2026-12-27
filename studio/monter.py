@@ -53,7 +53,8 @@ def preparer(episode: dict, bible: dict) -> tuple[list, np.ndarray]:
         debut += duree
     total = debut + 0.6
     piste = np.zeros(int(total * son.SR) + son.SR, dtype=np.float32)
-    piste[: int(total * son.SR)] += 0.09 * son.musique(total, episode.get("ambiance", ""))
+    montee = np.linspace(0.07, 0.17, int(total * son.SR))
+    piste[: int(total * son.SR)] += montee * son.musique(total, episode.get("ambiance", ""))
     for s in scenes:
         i = int(s["debut"] * son.SR)
         for x, decalage in ((son.bruitage(s.get("effet", "")), 0), (s["audio"] * 0.95, int(0.1 * son.SR))):
@@ -66,7 +67,7 @@ def groupes(texte: str) -> list[list[str]]:
     paquets, courant = [], []
     for mot in texte.replace(" !", "\u00a0!").replace(" ?", "\u00a0?").replace(" :", "\u00a0:").split(" "):
         courant.append(mot)
-        if len(courant) == 3 or len(" ".join(courant)) > 14 or mot[-1] in ".!?:":
+        if len(courant) == 2 or len(" ".join(courant)) > 9 or mot[-1] in ".!?:":
             paquets.append(courant)
             courant = []
     return paquets + ([courant] if courant else [])
@@ -84,12 +85,12 @@ def sous_titre(image: Image.Image, scene: dict, t: float) -> None:
             break
         base += len(p)
     dessin = ImageDraw.Draw(image)
-    taille = 100
+    taille = 128
     largeur = lambda ligne: dessin.textlength(" ".join(ligne).upper(), font=police(taille))
     lignes = [p] if largeur(p) <= 900 or len(p) == 1 else [p[:-1], p[-1:]]
     while max(largeur(ligne) for ligne in lignes) > 940:
         taille -= 6
-    y, rang = 1290, base
+    y, rang = 1230, base
     for ligne in lignes:
         x = (W - largeur(ligne)) / 2
         for mot in ligne:
@@ -121,13 +122,22 @@ def etats_3d(scenes: list, total: float) -> list[dict]:
         i = int(max(t - 0.1, 0) * son.SR)
         morceau = s["audio"][i: i + son.SR // IPS]
         niveau = min(float(np.sqrt(np.mean(morceau ** 2))) * 5, 1.0) if morceau.size else 0.0
-        etats.append({"sobre": s.get("sobre", False), "scene": k, "decor": s["decor"], "persos": s["persos"], "qui": s["qui"],
+        etats.append({"sobre": s.get("sobre", False), "scene": k, "duree": s["duree"], "marche": s.get("marche", {}),
+                      "action": s.get("action", {}), "insert": s.get("insert", ""), "objet": s.get("objet", ""), "decor": s["decor"], "persos": s["persos"], "qui": s["qui"],
                       "effet": s.get("effet", ""), "foule": bool(s.get("foule")), "tailles": s.get("tailles", {}),
                       "cadre": s.get("cadre", ""), "dos": s.get("dos", []), "cle": bool(s.get("cle")),
                       "fige": bool(s.get("fige")), "t": t, "temps": temps,
                       "u": min((t - plan * longueur) / longueur, 1.0), "niveau": niveau,
                       "plan": PLANS[(rang_plan + plan) % len(PLANS)]})
     return etats
+
+
+@lru_cache(maxsize=None)
+def voile() -> Image.Image:
+    """Assombrit légèrement les bords pour guider l'oeil vers le centre."""
+    y, x = np.mgrid[0:H, 0:W]
+    r = ((x / W - 0.5) ** 2 + (y / H - 0.5) ** 2) / 0.5
+    return Image.fromarray((np.clip(r - 0.25, 0, 1) * 150).astype(np.uint8))
 
 
 def habiller(cadre: Image.Image, scene: dict, etat: dict, total: float, episode: dict, bible: dict) -> None:
@@ -159,6 +169,7 @@ def habiller(cadre: Image.Image, scene: dict, etat: dict, total: float, episode:
         e = e.rotate(10 * np.sin(5 * t), Image.BICUBIC)
         cadre.paste(e, (840 - taille // 2, 420 - taille // 2), e)
     sous_titre(cadre, scene, t)
+    cadre.paste(Image.composite(Image.new("RGB", (W, H), "#05020c"), cadre, voile()))
     d.rectangle((0, 0, int(W * temps / total), 14), fill="#ffe81f")
 
 

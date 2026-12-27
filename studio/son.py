@@ -3,11 +3,29 @@
 import subprocess
 import tempfile
 import wave
+from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
 
 SR = 44100
+MODELES = Path(__file__).resolve().parent / "modeles"
+# Voix neurale SIWIS pour Piper (jeu de données sous licence CC-BY 4.0 : la créditer).
+SOURCE_VOIX = "https://huggingface.co/rhasspy/piper-voices/resolve/main/fr/fr_FR/siwis/medium/"
+NOM_VOIX = "fr_FR-siwis-medium.onnx"
+
+
+@lru_cache(maxsize=None)
+def voix_neurale():
+    """Charge la voix, en la téléchargeant la première fois."""
+    from piper import PiperVoice
+    MODELES.mkdir(exist_ok=True)
+    for nom in (NOM_VOIX, NOM_VOIX + ".json"):
+        if not (MODELES / nom).exists():
+            partiel = MODELES / (nom + ".part")
+            subprocess.run(["curl", "-sSfL", "-o", str(partiel), SOURCE_VOIX + nom], check=True)
+            partiel.rename(MODELES / nom)
+    return PiperVoice.load(MODELES / NOM_VOIX)
 
 
 def _lire(chemin) -> np.ndarray:
@@ -25,12 +43,15 @@ def ecrire(chemin, x: np.ndarray) -> None:
 
 
 def voix(texte: str, reglage: dict, langue: str) -> np.ndarray:
-    """Synthèse SVOX Pico, puis hauteur et vitesse propres à chaque personnage."""
+    """Voix neurale française, puis hauteur et vitesse propres à chaque personnage."""
     hauteur, vitesse = reglage["hauteur"], reglage["vitesse"]
     with tempfile.TemporaryDirectory() as tmp:
         brut, fini = Path(tmp) / "brut.wav", Path(tmp) / "fini.wav"
-        subprocess.run(["pico2wave", "-l", langue, "-w", str(brut), texte], check=True)
-        filtres = [f"asetrate={int(16000 * hauteur)}", f"aresample={SR}", f"atempo={vitesse / hauteur:.4f}"]
+        with wave.open(str(brut), "wb") as w:
+            voix_neurale().synthesize_wav(texte, w)
+        with wave.open(str(brut)) as w:
+            frequence = w.getframerate()
+        filtres = [f"asetrate={int(frequence * hauteur)}", f"aresample={SR}", f"atempo={vitesse / hauteur:.4f}"]
         if reglage.get("chevrotement"):
             filtres.append("vibrato=f=7.5:d=0.22")
         filtres.append("silenceremove=start_periods=1:start_threshold=-50dB")
@@ -55,6 +76,16 @@ def bruitage(effet: str) -> np.ndarray:
     if effet == "secousse":
         t = np.linspace(0, 0.25, int(SR * 0.25), endpoint=False)
         return 0.25 * np.sign(np.sin(2 * np.pi * 70 * t)) * np.exp(-t * 12)
+    if effet == "coeur":
+        t = np.linspace(0, 1.6, int(SR * 1.6), endpoint=False)
+        x = np.zeros(t.size)
+        for debut in (0.0, 0.22, 0.85, 1.07):
+            u = np.clip(t - debut, 0, None)
+            x += (t >= debut) * np.sin(2 * np.pi * 55 * u) * np.exp(-u * 18)
+        return 0.6 * x
+    if effet == "montee":
+        t = np.linspace(0, 1.4, int(SR * 1.4), endpoint=False)
+        return 0.16 * np.sin(2 * np.pi * (180 * t + 260 * t ** 2)) * (t / 1.4) ** 2
     return np.zeros(1)
 
 

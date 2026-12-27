@@ -3,7 +3,7 @@
 Premier format : **Boss Biquette est la maire**, série originale en 3D à blocs, en français.
 
 ```bash
-apt-get install -y libttspico-utils ffmpeg fonts-dejavu-core fonts-noto-color-emoji
+apt-get install -y ffmpeg fonts-dejavu-core fonts-noto-color-emoji
 ```
 ```bash
 pip install -r requirements.txt
@@ -28,7 +28,7 @@ Résultat dans `sorties/` : la vidéo 9:16, une planche de contrôle et la lége
 ## État
 - Fait : montage local d'un épisode, sans clé ni coût.
 - Pas fait : comptes reliés à Metricool, publication, tâche planifiée, images ou vidéo par IA.
-- Voix : synthèse gratuite (SVOX Pico), robotique. C'est le premier point à améliorer.
+- Voix : Piper « SIWIS » (gratuite, à créditer : CC-BY 4.0), téléchargée depuis huggingface.co au premier montage.
 
 ## Argent : relevé le 27/12/2026, sources secondaires à revérifier
 | Source de revenu | Condition annoncée | Délai réaliste |

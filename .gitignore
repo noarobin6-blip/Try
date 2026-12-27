@@ -1,4 +1,5 @@
 sorties/
+studio/modeles/
 __pycache__/
 *.py[cod]
 .env

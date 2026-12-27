@@ -1,0 +1,354 @@
+{
+ "numero": 2,
+ "titre": "Le colosse qui vise l'Élysée",
+ "ambiance": "",
+ "accroche": [
+  "154 COMBATS SANS PERDRE",
+  "ET MAINTENANT L'ÉLYSÉE ?"
+ ],
+ "legende": "154 combats sans défaite, 5 titres olympiques, et maintenant candidat en 2027. Tu connaissais sa série ? #teddyriner #judo #presidentielle2027 #histoirevraie #animation · Voix : SIWIS (CC-BY 4.0)",
+ "ciel": "jour",
+ "scenes": [
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "judoka"
+   ],
+   "cadre": "judoka",
+   "texte": "Pendant près de dix ans, personne n'a réussi à le battre.",
+   "sobre": true,
+   "effet": "boom",
+   "plan": "contre",
+   "panneau": "154 COMBATS"
+  },
+  {
+   "decor": "tatami",
+   "qui": "recit",
+   "persos": [
+    "judoka"
+   ],
+   "cadre": "judoka",
+   "texte": "154 combats d'affilée. Zéro défaite.",
+   "sobre": true,
+   "effet": "zoom",
+   "objets": [
+    "foule"
+   ]
+  },
+  {
+   "decor": "tatami",
+   "qui": "recit",
+   "persos": [
+    "judoka"
+   ],
+   "cadre": "judoka",
+   "texte": "Il s'appelle Teddy Riner, et il est judoka.",
+   "sobre": true,
+   "panneau": "TEDDY RINER",
+   "marche": {
+    "judoka": [
+     0,
+     -3
+    ]
+   }
+  },
+  {
+   "decor": "tatami",
+   "qui": "recit",
+   "persos": [
+    "lulu",
+    "judoka"
+   ],
+   "cadre": "judoka",
+   "texte": "Il mesure plus de deux mètres. Face à lui, on lève les yeux.",
+   "sobre": true,
+   "plan": "contre",
+   "panneau": "+ DE 2 MÈTRES"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "judoka"
+   ],
+   "cadre": "judoka",
+   "texte": "Il est né en 1989, en Guadeloupe, et il a grandi à Paris.",
+   "sobre": true,
+   "panneau": "GUADELOUPE · PARIS",
+   "marche": {
+    "judoka": [
+     3,
+     0
+    ]
+   }
+  },
+  {
+   "decor": "tatami",
+   "qui": "recit",
+   "persos": [
+    "lulu",
+    "judoka"
+   ],
+   "cadre": "judoka",
+   "texte": "Son histoire avec l'or commence à 18 ans.",
+   "sobre": true,
+   "panneau": "18 ANS"
+  },
+  {
+   "decor": "tatami",
+   "qui": "recit",
+   "persos": [
+    "judoka"
+   ],
+   "cadre": "judoka",
+   "texte": "En 2007, à Rio, il devient champion du monde.",
+   "sobre": true,
+   "objets": [
+    "medailles",
+    "foule"
+   ],
+   "effet": "boom",
+   "panneau": "RIO 2007"
+  },
+  {
+   "decor": "tatami",
+   "qui": "recit",
+   "persos": [
+    "judoka"
+   ],
+   "cadre": "judoka",
+   "texte": "Et il ne s'arrête pas. Au total : onze titres mondiaux.",
+   "sobre": true,
+   "objets": [
+    "medailles"
+   ],
+   "panneau": "11 TITRES MONDIAUX"
+  },
+  {
+   "decor": "tatami",
+   "qui": "recit",
+   "persos": [
+    "judoka"
+   ],
+   "cadre": "judoka",
+   "texte": "Aux Jeux olympiques, il gagne à Londres, puis à Rio.",
+   "sobre": true,
+   "panneau": "2012 · 2016",
+   "objets": [
+    "foule"
+   ],
+   "effet": "montee"
+  },
+  {
+   "decor": "tatami",
+   "qui": "recit",
+   "persos": [
+    "lulu",
+    "judoka"
+   ],
+   "cadre": "lulu",
+   "texte": "Dans un jeu vidéo, on appellerait ça un boss final.",
+   "sobre": true,
+   "action": {
+    "lulu": "pointe"
+   },
+   "panneau": "BOSS FINAL",
+   "emoji": "🎮"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu",
+    "judoka"
+   ],
+   "cadre": "lulu",
+   "texte": "Entre 2010 et 2020, il devient presque une légende : invaincu.",
+   "sobre": true,
+   "action": {
+    "lulu": "sursaut"
+   }
+  },
+  {
+   "decor": "tatami",
+   "qui": "recit",
+   "persos": [
+    "judoka"
+   ],
+   "cadre": "judoka",
+   "texte": "Jusqu'au jour où tout s'arrête. Paris, 2020.",
+   "sobre": true,
+   "effet": "coeur",
+   "panneau": "PARIS 2020",
+   "plan": "gros"
+  },
+  {
+   "decor": "tatami",
+   "qui": "recit",
+   "persos": [
+    "judoka"
+   ],
+   "cadre": "judoka",
+   "texte": "Un Japonais, Kokoro Kageura, met fin à la série.",
+   "sobre": true,
+   "effet": "boom",
+   "action": {
+    "judoka": "penche"
+   },
+   "panneau": "SÉRIE TERMINÉE"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Beaucoup pensent que c'est fini.",
+   "sobre": true,
+   "plan": "gros",
+   "action": {
+    "lulu": "hoche"
+   }
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu",
+    "judoka"
+   ],
+   "cadre": "judoka",
+   "texte": "En 2024, à Paris, il allume la vasque olympique avec Marie-José Pérec.",
+   "sobre": true,
+   "objets": [
+    "vasque"
+   ],
+   "effet": "montee"
+  },
+  {
+   "decor": "tatami",
+   "qui": "recit",
+   "persos": [
+    "judoka"
+   ],
+   "cadre": "judoka",
+   "texte": "Et il repart avec encore deux médailles d'or.",
+   "sobre": true,
+   "objets": [
+    "medailles",
+    "foule"
+   ],
+   "effet": "boom",
+   "panneau": "5 OR OLYMPIQUES",
+   "action": {
+    "judoka": "sursaut"
+   }
+  },
+  {
+   "decor": "tatami",
+   "qui": "recit",
+   "persos": [
+    "judoka"
+   ],
+   "cadre": "judoka",
+   "texte": "Lors de la finale par équipes, contre le Japon, tout se joue sur un dernier combat.",
+   "sobre": true,
+   "panneau": "FRANCE · JAPON",
+   "effet": "coeur",
+   "objets": [
+    "foule"
+   ]
+  },
+  {
+   "decor": "tatami",
+   "qui": "recit",
+   "persos": [
+    "judoka"
+   ],
+   "cadre": "judoka",
+   "texte": "Et c'est lui qui le gagne.",
+   "sobre": true,
+   "effet": "boom",
+   "action": {
+    "judoka": "sursaut"
+   },
+   "objets": [
+    "foule",
+    "medailles"
+   ]
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "judoka"
+   ],
+   "cadre": "judoka",
+   "texte": "En novembre 2026, nouveau combat : il se déclare candidat à la présidentielle.",
+   "sobre": true,
+   "objets": [
+    "urne"
+   ],
+   "panneau": "CANDIDAT 2027",
+   "marche": {
+    "judoka": [
+     -3,
+     0
+    ]
+   }
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "judoka"
+   ],
+   "cadre": "judoka",
+   "texte": "Sans parti, avec un slogan : la France qu'on veut.",
+   "sobre": true,
+   "panneau": "LA FRANCE QU'ON VEUT"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu",
+    "judoka"
+   ],
+   "cadre": "judoka",
+   "texte": "Pour être officiellement candidat, il lui faut 500 signatures d'élus avant le 12 mars 2027.",
+   "sobre": true,
+   "objets": [
+    "urne"
+   ],
+   "panneau": "500 SIGNATURES"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "judoka"
+   ],
+   "cadre": "judoka",
+   "texte": "Sur un tatami, il savait comment gagner. En politique, tout reste à prouver.",
+   "sobre": true,
+   "panneau": "NOUVEAU COMBAT",
+   "plan": "contre"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu",
+    "judoka"
+   ],
+   "cadre": "lulu",
+   "texte": "Et toi, tu connaissais sa série ? Dis-le en commentaire.",
+   "sobre": true,
+   "effet": "boom",
+   "emoji": "👇"
+  }
+ ]
+}

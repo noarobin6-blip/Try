@@ -1,0 +1,366 @@
+{
+ "numero": 3,
+ "titre": "La voix à minuit",
+ "ambiance": "",
+ "accroche": [
+  "À MINUIT, LE MOINS APPLAUDI",
+  "PERD SA VOIX"
+ ],
+ "legende": "Dans ma ville, à minuit, le moins applaudi perd sa voix. Tu aurais applaudi qui ? #danscetteville #histoire #roblox #animation · Voix : SIWIS (CC-BY 4.0)",
+ "ciel": "soir",
+ "scenes": [
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "biquette"
+   ],
+   "cadre": "biquette",
+   "texte": "Dans ma ville, à minuit, le moins applaudi de la journée perd sa voix.",
+   "sobre": true,
+   "effet": "boom",
+   "panneau": "APPLAUDIS OU TAIS-TOI",
+   "objets": [
+    "cle_geante"
+   ]
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "jeanmi"
+   ],
+   "cadre": "jeanmi",
+   "texte": "Le boulanger chante en faisant le pain.",
+   "sobre": true,
+   "marche": {
+    "jeanmi": [
+     2,
+     0
+    ]
+   },
+   "action": {
+    "jeanmi": "hoche"
+   }
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "La factrice jongle avec les colis.",
+   "sobre": true,
+   "objets": [
+    "colis"
+   ],
+   "action": {
+    "lulu": "tourne_cle"
+   }
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "gerard"
+   ],
+   "cadre": "gerard",
+   "texte": "Et mon voisin a appris à marcher sur les mains. À soixante-douze ans.",
+   "sobre": true,
+   "action": {
+    "gerard": "sursaut"
+   },
+   "effet": "zoom"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Parce qu'ici, l'aura, ça se compte en bravos. Zéro bravo, zéro voix.",
+   "sobre": true,
+   "panneau": "0 BRAVO = 0 VOIX",
+   "effet": "secousse"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "biquette"
+   ],
+   "cadre": "biquette",
+   "texte": "Madame Biquette, la maire, vérifie elle-même à minuit.",
+   "sobre": true,
+   "objets": [
+    "horloge"
+   ],
+   "action": {
+    "biquette": "pointe"
+   }
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Moi, je m'appelle Lulu. Et je suis beaucoup trop timide.",
+   "sobre": true,
+   "plan": "gros",
+   "action": {
+    "lulu": "penche"
+   }
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu",
+    "jeanmi"
+   ],
+   "cadre": "jeanmi",
+   "texte": "Heureusement, il y a Papi Jean-Mi. Chaque soir, il m'applaudit.",
+   "sobre": true,
+   "action": {
+    "jeanmi": "tourne_cle"
+   }
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu",
+    "jeanmi"
+   ],
+   "cadre": "lulu",
+   "texte": "Et moi, je l'applaudis. Comme ça, on reste tous les deux au-dessus de zéro.",
+   "sobre": true,
+   "action": {
+    "lulu": "tourne_cle"
+   }
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "gerard"
+   ],
+   "cadre": "gerard",
+   "texte": "Jusqu'au jour où Gérard le pigeon a acheté une machine.",
+   "sobre": true,
+   "objets": [
+    "machine"
+   ],
+   "effet": "boom",
+   "panneau": "APPLAUDIMAX 3000"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "gerard"
+   ],
+   "cadre": "gerard",
+   "texte": "Mille applaudissements à la seconde. Rien que pour lui.",
+   "sobre": true,
+   "objets": [
+    "machine",
+    "foule"
+   ],
+   "effet": "secousse"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "gerard"
+   ],
+   "cadre": "gerard",
+   "texte": "Il est devenu maître de la ville. Et il a interdit d'applaudir les autres.",
+   "sobre": true,
+   "panneau": "INTERDIT D'APPLAUDIR",
+   "plan": "contre",
+   "effet": "montee"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu",
+    "gerard"
+   ],
+   "cadre": "gerard",
+   "texte": "Les gens ont eu peur. Alors tout le monde a applaudi Gérard.",
+   "sobre": true,
+   "objets": [
+    "foule"
+   ],
+   "action": {
+    "gerard": "hoche"
+   }
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Même moi, j'ai failli. Vraiment failli.",
+   "sobre": true,
+   "plan": "gros",
+   "action": {
+    "lulu": "penche"
+   },
+   "effet": "coeur"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu",
+    "jeanmi"
+   ],
+   "cadre": "jeanmi",
+   "texte": "Ce soir-là, Papi n'a reçu aucun applaudissement.",
+   "sobre": true,
+   "effet": "coeur",
+   "panneau": "23 H 58"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "jeanmi"
+   ],
+   "cadre": "jeanmi",
+   "texte": "Il ne lui restait que deux minutes.",
+   "sobre": true,
+   "plan": "gros",
+   "effet": "coeur",
+   "objets": [
+    "horloge"
+   ]
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Moi, toute seule, je ne faisais pas assez de bruit.",
+   "sobre": true,
+   "plan": "gros",
+   "action": {
+    "lulu": "tourne_cle"
+   }
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Alors j'ai fait la chose la plus dure de ma vie. J'ai chanté. Devant tout le monde.",
+   "sobre": true,
+   "objets": [
+    "foule"
+   ],
+   "effet": "montee",
+   "plan": "contre"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu",
+    "jeanmi"
+   ],
+   "cadre": "lulu",
+   "texte": "La chanson préférée de Papi. Celle de mon enfance.",
+   "sobre": true,
+   "action": {
+    "lulu": "tourne_cle"
+   },
+   "emoji": "🎵"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu",
+    "gerard"
+   ],
+   "cadre": "lulu",
+   "texte": "C'était faux. Vraiment très faux.",
+   "sobre": true,
+   "emoji": "😬",
+   "effet": "zoom"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Mais toute la ville a applaudi. Pas moi : mon courage.",
+   "sobre": true,
+   "objets": [
+    "foule"
+   ],
+   "action": {
+    "lulu": "sursaut"
+   },
+   "effet": "boom"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "gerard"
+   ],
+   "cadre": "gerard",
+   "texte": "Et la machine de Gérard ? Elle a explosé. On ne fabrique pas de vrais bravos.",
+   "sobre": true,
+   "objets": [
+    "machine"
+   ],
+   "effet": "boom",
+   "action": {
+    "gerard": "sursaut"
+   },
+   "emoji": "💥"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu",
+    "jeanmi"
+   ],
+   "cadre": "jeanmi",
+   "texte": "Depuis, à minuit, plus personne ne perd sa voix. Sauf un.",
+   "sobre": true
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "gerard"
+   ],
+   "cadre": "gerard",
+   "texte": "Gérard. Toi, tu aurais applaudi qui ?",
+   "sobre": true,
+   "plan": "gros",
+   "effet": "boom",
+   "emoji": "👇"
+  }
+ ]
+}

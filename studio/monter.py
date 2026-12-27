@@ -146,7 +146,7 @@ def habiller(cadre: Image.Image, scene: dict, etat: dict, total: float, episode:
     if etat["effet"] == "boom" and t < 0.1:
         cadre.paste(Image.blend(cadre, Image.new("RGB", (W, H), "white"), 0.6 * (1 - t / 0.1)))
     d = ImageDraw.Draw(cadre)
-    if temps < 2.3:
+    if temps < 2.3:  # accroche
         grossi = int(96 * (1 + 0.25 * max(0, 1 - temps / 0.25)))
         for rang, ligne in enumerate(episode["accroche"]):
             corps = grossi

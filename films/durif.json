@@ -1,0 +1,338 @@
+{
+ "numero": 1,
+ "titre": "Le candidat venu de Bugarach",
+ "ambiance": "mystere",
+ "accroche": [
+  "IL DIT ÊTRE LE CHRIST COSMIQUE",
+  "ET IL VEUT L'ÉLYSÉE"
+ ],
+ "legende": "Il se présente comme le « Christ cosmique » et il est candidat en 2027. Tout est vrai, sources en commentaire. Tu connaissais ? #presidentielle2027 #durif #bugarach #histoirevraie #animation · Voix : SIWIS (CC-BY 4.0)",
+ "ciel": "nuit",
+ "scenes": [
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "roi"
+   ],
+   "cadre": "roi",
+   "texte": "Cet homme se présente comme le Christ cosmique. Et il veut devenir président.",
+   "sobre": true,
+   "effet": "boom",
+   "objets": [
+    "halo"
+   ],
+   "plan": "contre"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Ce n'est pas un personnage de jeu vidéo. Il existe vraiment.",
+   "sobre": true,
+   "effet": "zoom",
+   "action": {
+    "lulu": "sursaut"
+   }
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "roi"
+   ],
+   "cadre": "roi",
+   "texte": "Il s'appelle Sylvain Durif. Il est né en 1969, à Nantua, dans l'Ain.",
+   "sobre": true,
+   "panneau": "NANTUA · 1969"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Pour comprendre, il faut remonter à décembre 2012.",
+   "sobre": true,
+   "panneau": "DÉCEMBRE 2012",
+   "effet": "montee"
+  },
+  {
+   "decor": "montagne",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Le calendrier maya s'arrêtait, et certains pensaient que tout allait s'arrêter avec lui.",
+   "sobre": true,
+   "panneau": "CALENDRIER MAYA",
+   "action": {
+    "lulu": "sursaut"
+   }
+  },
+  {
+   "decor": "montagne",
+   "qui": "recit",
+   "persos": [],
+   "cadre": "",
+   "texte": "À l'époque, des millions de gens parlent de la fin du monde.",
+   "sobre": true,
+   "objets": [
+    "ovni"
+   ],
+   "effet": "boom"
+  },
+  {
+   "decor": "montagne",
+   "qui": "recit",
+   "persos": [],
+   "cadre": "",
+   "texte": "Une rumeur dit qu'un seul endroit sera épargné : le pic de Bugarach, dans l'Aude.",
+   "sobre": true,
+   "panneau": "PIC DE BUGARACH",
+   "objets": [
+    "ovni"
+   ]
+  },
+  {
+   "decor": "montagne",
+   "qui": "recit",
+   "persos": [],
+   "cadre": "",
+   "texte": "Des journalistes du monde entier débarquent. L'accès au pic est même interdit.",
+   "sobre": true,
+   "panneau": "ACCÈS INTERDIT",
+   "objets": [
+    "ovni"
+   ],
+   "effet": "secousse"
+  },
+  {
+   "decor": "montagne",
+   "qui": "recit",
+   "persos": [
+    "roi"
+   ],
+   "cadre": "roi",
+   "texte": "C'est là que les caméras le découvrent.",
+   "sobre": true,
+   "objets": [
+    "ovni"
+   ],
+   "marche": {
+    "roi": [
+     0,
+     -3
+    ]
+   },
+   "effet": "zoom"
+  },
+  {
+   "decor": "montagne",
+   "qui": "recit",
+   "persos": [
+    "lulu",
+    "roi"
+   ],
+   "cadre": "roi",
+   "texte": "La fin du monde n'a pas eu lieu. Sa célébrité, elle, est restée.",
+   "sobre": true
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "On dirait le début d'une saga. Sauf que ce n'est pas une série.",
+   "sobre": true,
+   "plan": "gros",
+   "action": {
+    "lulu": "hoche"
+   },
+   "emoji": "🍿"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu",
+    "roi"
+   ],
+   "cadre": "roi",
+   "texte": "Sur internet, ses vidéos sont reprises, montées et remixées, encore et encore.",
+   "sobre": true,
+   "objets": [
+    "foule"
+   ]
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "roi"
+   ],
+   "cadre": "roi",
+   "texte": "Depuis, il se fait aussi appeler le Grand Monarque.",
+   "sobre": true,
+   "objets": [
+    "couronne"
+   ],
+   "effet": "boom",
+   "plan": "contre",
+   "panneau": "LE GRAND MONARQUE"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "roi"
+   ],
+   "cadre": "roi",
+   "texte": "En 2017, il avait déjà annoncé une candidature. Elle n'est pas allée plus loin.",
+   "sobre": true,
+   "panneau": "2017",
+   "action": {
+    "roi": "hoche"
+   }
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "roi"
+   ],
+   "cadre": "roi",
+   "texte": "Puis, le 23 août 2026, il l'annonce de nouveau, sans étiquette de parti.",
+   "sobre": true,
+   "objets": [
+    "urne"
+   ],
+   "panneau": "23 AOÛT 2026",
+   "marche": {
+    "roi": [
+     -3,
+     0
+    ]
+   }
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu",
+    "roi"
+   ],
+   "cadre": "roi",
+   "texte": "Son idée : une monarchie absolue de droit divin.",
+   "sobre": true,
+   "objets": [
+    "couronne"
+   ],
+   "effet": "secousse"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "roi"
+   ],
+   "cadre": "roi",
+   "texte": "En clair : un roi à la tête du pays, et plus d'élection présidentielle.",
+   "sobre": true,
+   "objets": [
+    "couronne"
+   ],
+   "panneau": "UN ROI ?",
+   "plan": "contre"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Il dit aussi vouloir interdire le wifi.",
+   "sobre": true,
+   "panneau": "WIFI INTERDIT ?",
+   "action": {
+    "lulu": "sursaut"
+   },
+   "effet": "boom",
+   "emoji": "📵"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "roi"
+   ],
+   "cadre": "roi",
+   "texte": "Dans les sondages, pour l'instant, il n'apparaît pas.",
+   "sobre": true,
+   "panneau": "SONDAGES : ABSENT"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "roi"
+   ],
+   "cadre": "roi",
+   "texte": "Et pour être officiellement candidat, il lui faut 500 signatures d'élus.",
+   "sobre": true,
+   "panneau": "500 SIGNATURES",
+   "objets": [
+    "urne"
+   ]
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Il a jusqu'au 12 mars 2027.",
+   "sobre": true,
+   "panneau": "12 MARS 2027",
+   "effet": "coeur"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "roi"
+   ],
+   "cadre": "roi",
+   "texte": "Sans ces signatures, son nom ne sera pas sur le bulletin.",
+   "sobre": true,
+   "objets": [
+    "urne"
+   ],
+   "action": {
+    "roi": "penche"
+   }
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu",
+    "roi"
+   ],
+   "cadre": "lulu",
+   "texte": "Et toi, tu le connaissais ? Dis-le en commentaire.",
+   "sobre": true,
+   "effet": "boom",
+   "emoji": "👇"
+  }
+ ]
+}

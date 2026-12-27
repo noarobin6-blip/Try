@@ -46,7 +46,7 @@ else:
     CONFIGS = os.environ["LTX_CONFIGS"]  # dossiers vae/ et transformer/ du dépôt Lightricks/LTX-Video-0.9.5
     poids = str(MODELE / "ltxv-2b-0.9.8-distilled.safetensors")
     film = LTXConditionPipeline(
-        scheduler=FlowMatchEulerDiscreteScheduler.from_pretrained(MODELE / "scheduler"), text_encoder=None, tokenizer=None,
+        scheduler=FlowMatchEulerDiscreteScheduler.from_pretrained(MODELE / "scheduler", use_dynamic_shifting=False, shift=1.0), text_encoder=None, tokenizer=None,
         vae=AutoencoderKLLTXVideo.from_single_file(poids, config=CONFIGS, subfolder="vae", torch_dtype=torch.bfloat16),
         transformer=LTXVideoTransformer3DModel.from_single_file(poids, config=CONFIGS, subfolder="transformer", torch_dtype=torch.bfloat16))
     film.vae.enable_tiling()

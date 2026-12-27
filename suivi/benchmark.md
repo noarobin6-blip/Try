@@ -75,3 +75,9 @@ TikTok, 10 dernières vidéos : 125 k à 1,9 M de vues. YouTube « moussa » : 7
 À reprendre : série numérotée, héros fixe, indice planté, question finale.
 À ne pas reprendre : ses histoires, ses personnages, les univers de mangas existants.
 Notre retard : effets de combat, variété des décors, voix jouée par personnage, durée.
+
+## Référence montrée par la personne propriétaire : @novembreville (237 s)
+https://vm.tiktok.com/ZGdVBDmXm/ — maquette de ville la nuit, vue en plongée, fenêtres chaudes, héros enfant.
+Codes : règle à enjeu vital dès la première phrase · « Moi, je m'appelle… » · un objet concret (casserole et cuillère) ·
+un détail visible dès la première image qui devient la clé (le sans-abri) · retournement émouvant · dénouement ·
+message dans la vie réelle avec chiffres sourcés et numéro utile · narration calme, musique douce, plans lents (2 à 4 s).

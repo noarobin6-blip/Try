@@ -20,6 +20,10 @@ REFS = RACINE / "univers" / "voix"
 CACHE = RACINE / "studio" / "modeles" / "cache"
 
 PERSONNAGES = {  # texte de l'extrait modèle, description de la voix
+    "raconteur": ("Attends, attends, je t'explique ! Dans ma ville, personne n'a le droit de se retourner. Et devine quoi ? Moi, je me suis retourné !",
+                  "Voix d'un jeune homme français de vingt-deux ans, vive, énergique et complice, qui raconte une histoire incroyable à ses potes, débit rapide, intonations très expressives, suspense, sourire dans la voix, très naturelle."),
+    "raconteur2": ("Attends, attends, je t'explique ! Dans ma ville, personne n'a le droit de se retourner. Et devine quoi ? Moi, je me suis retourné !",
+                   "Voix d'un homme français de vingt-huit ans, grave et percutante, intense et captivante, débit rapide et rythmé, comme un narrateur de vidéo à suspense, très naturelle."),
     "conteur": ("Dans ma ville, si tout le monde dort en même temps, plus personne ne se réveille. Jamais. Alors chaque nuit, quelqu'un reste éveillé.",
                 "Voix d'un conteur français adulte, chaude, grave et douce, calme et posée, proche du micro, débit lent avec de vraies pauses, très naturelle."),
     "papi": ("Ah, te voilà. Assieds-toi, j'ai fait du chocolat chaud. Raconte-moi ta journée.",

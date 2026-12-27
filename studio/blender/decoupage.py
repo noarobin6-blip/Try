@@ -224,4 +224,76 @@ def chaise():
     ]
 
 
-HISTOIRES = {"couleurs": couleurs, "pardon": pardon, "chaise": chaise}
+def gomme():
+    """La gomme géante. Les plans C(n) viennent de « Couleurs » : déjà calculés, ils ne coûtent rien."""
+    anciens = [v for l in couleurs() for v in l]
+
+    def C(n, part=1.0, **k):
+        return {**anciens[n], "part": part, "pause": 0, **k}
+
+    def G(x, y, z, e=1.0, quoi="gomme", **k):
+        return O(quoi, x, y, z, e=e, **k)
+    noe = lambda x, y, cap=0, anim="calme", hum="neutre", **k: P("noe", x, y, cap, anim, hum, **k)
+    gris = lambda q, x, y, cap=0, anim="baisse", hum="triste", **k: P(q, x, y, cap, anim, hum, gris=1, **k)
+    foule = [P("h1", -1.0, 3.0, 25, "leve", "content"), P("h7", 1.0, 3.2, -25, "leve", "content"), P("h5", -1.8, 4.4, 20, "leve", "content"), P("h9", 1.7, 4.8, -20, "leve", "content"), P("facteur", 0.1, 4.6, 0, "leve", "content")]
+    BANCS = [0.9, -0.6, 1.4, -1.9, 2.6, 1.2, 33]
+    return [
+        [V("rue", "soir", [0.2, -3.6, 0.45, 0, 4.2, 3.7, 21], noe(0.0, 0.2, 180, "leve", gris=0.9), objets=[G(0, 6.4, 8.0, 1.6, vers=[0, 5.8, 2.6])], part=1.5, ouv=8, fx={"secousse": 26}),
+         V("rue", "soir", [0, -0.6, 1.6, 0, 5.4, 3.3, 30], objets=[G(0, 5.4, 2.1)], part=1.1, ouv=8, fx={"secousse": 18}),
+         V("rue", "soir", "tresgros:noe", noe(0, 2.0, 0, "tremble", "peur", gris=0.9), part=1.0, fx={"petales": [0.5, 0.6]})],
+        [V("rue", "jour", [0, -4.0, 2.0, 0, 3.6, 1.3, 30], *foule, part=1.6, fx={"fete": [0.5, 0.5], "rayons": 1}),
+         C(9, 1.0, fx={"retour": [0.5, 0.55], "rayons": 1})],
+        [C(6, 1.3), V("rue", "jour", "tresgros:facteur", P("facteur", 0, 2.0, 8, "parle", "content"), part=1.0, fx={"aura": [0.35, 0.85, 1.0], "rayons": 1})],
+        [C(3, 1.0), C(4, 0.7),
+         V("rue", "jour", [0, -3.4, 1.4, 0, 2.4, 1.6, 31], gris("h1", 0, 2.4, 0, "parle"), P("h7", -2.3, 3.3, 90, "marche", vers=[1.9, 3.3]), P("h5", 2.3, 3.9, -90, "marche", vers=[-1.9, 3.9]), objets=[O("pnj", 0, 2.2, 3.0)], part=2.0, fx={"son": "jeu"})],
+        [V("rue", "nuit", [0.3, -4.6, 1.0, 0, 4.2, 2.6, 24], gris("h3", -1.0, 2.6), gris("h1", 0.0, 2.9), gris("h11", 1.0, 2.6), objets=[G(0, 6.0, 3.4, 1.1)], part=1.3, ouv=8, fx={"secousse": 16}),
+         V("rue", "nuit", "moyen:h1", gris("h1", 0, 2.2, 0, "leve", "peur"), part=1.0, fx={"efface": [0.05, 0.85]}),
+         V("rue", "nuit", "gros:h11", gris("h11", 0, 2.2, 0, "calme", "peur"), part=0.8, fx={"efface": [0.05, 0.75]})],
+        [C(7, 1.0), C(8, 1.0),
+         V("rue", "nuit", [1.5, -2.4, 0.8, -1.4, 3.6, 2.1, 25], odette("assis", "triste"), objets=[G(-0.6, 5.2, 3.0, 0.9, "gommeperdue")], part=1.5, ouv=8)],
+        [C(9, 0.8), C(10, 0.9), C(11, 1.1)],
+        [C(12, 0.8), C(13, 0.8), C(14, 1.0), C(15, 1.3)],
+        [C(2, 1.4), V("cuisine", "matin", "tresgros:noe", noe(0, 0.8, 0, "tremble", "peur"), part=0.8, fx={"secousse": 10})],
+        [C(19, 1.0)],
+        [C(17, 0.7),
+         V("rue", "soir", [0, -2.9, 1.0, 0, 2.3, 1.3, 33], noe(-0.75, 2.2, 70, "calme", "mechant", gris=0.4), P("copain", 0.75, 2.2, -70, "calme", "mechant"), part=0.9, fx={"aura": [1.0, 0.45, 0.2], "secousse": 14}),
+         V("rue", "soir", "contre:copain", P("copain", 0, 2.2, 0, "leve", "content"), part=1.2, fx={"aura": [1.0, 0.75, 0.15], "texte": ["-1000", "AURA"], "secousse": 14})],
+        [C(18, 1.0)],
+        [C(20, 1.1),
+         V("rue", "jour", [0.2, -3.0, 1.4, 0, 2.2, 1.1, 34], P("facteur", 1.9, 2.0, -90, "marche", "content", vers=[-0.1, 2.1]), noe(-0.55, 2.1, -80, "trebuche", "surpris", gris=0.85), part=1.1, fx={"secousse": 12})],
+        [C(21, 1.0),
+         V("rue", "soir", [0.3, -4.4, 3.4, 0, 3.4, 1.0, 26], noe(0, 6.4, 0, "court", "peur", gris=0.9, vers=[0, 0.8]), part=1.1)],
+        [C(22, 0.7), C(23, 1.3)],
+        [C(24)],
+        [C(25, pause=0.7)],
+        [C(27, 1.5), C(28, 1.2)],
+        [V("rue", "soir", [-0.5, -4.8, 0.5, 0, 3.6, 3.3, 22], noe(-0.5, 0.0, 170, "tremble", gris=0.95), objets=[G(0.2, 4.6, 3.3, 1.1)], part=1.2, ouv=8, fx={"secousse": 20}),
+         V("rue", "soir", [0, 1.2, 2.5, 0, 5.4, 3.1, 34], objets=[G(0, 5.4, 2.1)], part=1.0, ouv=8, fx={"secousse": 18})],
+        [C(20, 0.9), C(22, 0.9)],
+        [C(31, 0.8), C(32, 1.0)],
+        [V("rue", "soir", [0.6, -2.4, 0.35, 0, 2.4, 2.4, 20], noe(0, 1.8, 0, "tremble", "peur", gris=0.95), objets=[G(0, 2.2, 5.2, 0.9, vers=[0, 2.2, 2.35])], part=1.7, ouv=8, fx={"secousse": 24}),
+         V("rue", "soir", "tresgros:noe", noe(0, 2.0, 0, "tremble", "ferme", gris=0.95), part=0.8, fx={"secousse": 10})],
+        [C(33, pause=0.3)],
+        [C(34)],
+        [C(35, 1.2),
+         V("rue", "soir", [0.3, -2.6, 1.25, 0, 2.2, 1.9, 27], noe(0, 1.9, 0, "calme", "surpris"), objets=[G(0, 2.1, 2.32, 0.8, "gommeperdue")], part=1.3, ouv=8, fx={"rayons": 1})],
+        [C(36, 0.7), C(37, 0.7), C(39, 1.7), C(40, 0.9)],
+        [V("rue", "nuit", [1.0, -0.6, 1.35, -1.9, 2.6, 1.2, 36], odette("assis", "triste"), part=1.0),
+         V("rue", "nuit", [0.5, -3.0, 1.4, 0, 4.4, 1.3, 32], P("papi", 0.2, 3.4, 180, "marche", vers=[0.0, 6.2]), noe(-0.8, 0.8, 175, "marche", vers=[-0.7, 2.8]), part=1.3)],
+        [V("rue", "nuit", "gros:papi", P("papi", 0.2, 2.2, 6, "calme", "triste"), part=1.2, fx={"petales": [0.5, 0.35]}),
+         V("rue", "nuit", [1.1, -1.5, 1.45, -1.7, 2.6, 1.2, 32], P("papi", 0.8, 3.0, -90, "marche", "neutre", vers=[-1.1, 2.75]), odette(), part=1.4)],
+        [V("rue", "nuit", "gros:papi", P("papi", -1.1, 2.7, -35, "parle", "content"))],
+        [V("rue", "nuit", [-0.35, 1.2, 1.3, -2.45, 2.6, 1.28, 46], odette("assis parle", "content", 1), pause=0.5)],
+        [V("rue", "nuit", [1.5, -2.4, 0.8, -1.4, 3.6, 2.1, 25], P("papi", -1.05, 2.75, -80, "calme", "content"), odette("assis", "content"), objets=[G(-0.6, 5.2, 3.0, 0.9, "gommeperdue")], part=1.3, ouv=8),
+         V("rue", "nuit", [-1.3, -1.9, 1.45, -1.8, 2.5, 1.2, 40], P("papi", -1.15, 2.6, -70, "calme", "content"), odette("assis", "content"), part=1.2, fx={"rayons": 1})],
+        [C(41, 0.8), C(42, 0.8),
+         V("rue", "matin", [1.4, -2.2, 1.9, -1.35, 3.1, 1.15, 30], odette("assis", "content"), noe(-1.5, 3.75, -30, "leve", "content"), P("papi", -0.85, 4.0, -25, "calme", "content"), P("copain", -0.15, 4.2, -25, "leve", "content"), P("maitresse", -1.6, 5.0, -10, "leve", "content"), P("facteur", 0.65, 4.7, -30, "leve", "content"), P("h7", -0.5, 5.6, -20, "leve", "content"), P("h5", 1.2, 5.8, -30, "leve", "content"), part=1.3)],
+        [C(44, pause=0.4)],
+        [C(45, 1.2),
+         V("rue", "nuit", [0, -4.8, 1.0, 0, 4.2, 2.7, 23], *[{**q, "cap": 180 + (15 if q["p"][0] > 0 else -15)} for q in foule], noe(-0.4, 2.0, 180, "leve"), P("papi", 0.5, 2.1, 180, "leve"), objets=[G(0, 7.4, 3.6, 1.15, "gommeperdue"), O("lanternes", 0, 0)], part=1.6, ouv=8, fx={"rayons": 1, "fete": [0.5, 0.5]}),
+         V("rue", "nuit", [0, 1.2, 2.5, 0, 5.4, 3.1, 32], objets=[G(0, 5.4, 2.1, 1.0, "gommeperdue")], part=1.0, ouv=8, fx={"secousse": 8})],
+        [C(47, 1.8), V("rue", "matin", [-1.3, -1.9, 1.45, -1.8, 2.5, 1.2, 40], P("papi", -1.15, 2.6, -50, "calme", "content"), odette("assis", "content", 0), part=1.1, fx={"rayons": 1})],
+    ]
+
+
+HISTOIRES = {"gomme": gomme, "couleurs": couleurs, "pardon": pardon, "chaise": chaise}

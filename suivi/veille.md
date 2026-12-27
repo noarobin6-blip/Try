@@ -21,3 +21,14 @@ Ne pas reprendre une prémisse existante (mensonge qui fait grandir, lecture int
 ## Comparaison visuelle (TikTok @jacksworldtv, 428 k vues)
 Ce qu'il a et que nous n'avons pas encore : textures (pierre, herbe), personnages qui marchent et agissent (lancer, grimper),
 objets d'action, ciel en dégradé, voix humaine grave et calme.
+
+## Références jeunes : sens et bon usage (relevé du 27/12/2026)
+Règle : une ou deux par vidéo, seulement si l'expression **fait avancer l'histoire** ; jamais expliquée, jamais empilée. Vérifier le sens avant usage.
+- **PNJ** : personnage passif de jeu vidéo ; par extension, quelqu'un d'effacé que personne ne remarque. Bon pour : l'invisible, l'habitude, l'obéissance.
+- **Battle d'aura** : duel de poses et de regards, on gagne ou on perd des points d'« aura ». Bon pour : rivalité, humiliation comique (« moins mille »).
+- **Cooked** : fichu, foutu. Bon pour : le moment où le piège se referme.
+- **Delulu** : qui se fait des films. Bon pour : un héros qui y croit seul.
+- **Six seven** : cri de ralliement sans sens. À garder pour un clin d'œil visuel, sinon creux.
+- **Goumin** : chagrin d'amour (mot jeune 2026 en Suisse romande). **Yomb** : agacement. **Glaze** : encenser à l'excès. **Mid** : moyen.
+- « Bismillah, c'est les ténèbres » : cité expression de l'année, lié au mouvement lycéen et à la religion : à éviter.
+Sources : rts.ch (mots jeunes 2026), presse-citron.net (six-seven, cooked), sudradio.fr (rétro 2026), dramalibre.fr et pointcontrepoint.fr (lexiques).

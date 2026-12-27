@@ -25,6 +25,9 @@ Un visage ou un objet géant lisible, 2 à 5 mots, texte dans le carré central,
 YouTube : envoyer via `thumbnailImageId`. TikTok : la couverture est la première image de la vidéo ; la placer en tête du montage.
 
 ## Format actuel : histoires complètes (décision du 27/12/2026)
+**Consignes du 27/12/2026 au soir** : durée 2 à 3 min, plan toutes les 2 s environ, narrateur `raconteur` (jeune, vif), musique rythmée qui suit l'histoire
+(`CLIMATS` dans `studio/assembler.py`), image choc dès la première seconde, une ou deux références jeunes choisies dans `suivi/veille.md`.
+Aller vite : `cle_vue` réutilise tout plan déjà rendu ; reprendre des plans existants (`C(n)` dans `decoupage.gomme`) avant d'en créer.
 **Une seule vidéo par jour, la plus aboutie possible** (demande de la personne propriétaire, 27/12/2026 ; remplace les rythmes de 3 et 6).
 Ordre : `couleurs`, puis `pardon`, puis `chaise` (à enrichir d'abord), puis de nouvelles histoires. Chaque vidéo doit avoir au moins quatre images
 spectaculaires liées au sens (`fx` et décors du découpage) : géant, foule de lumières, transformation de la ville. Contrôler la planche avant envoi.

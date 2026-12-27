@@ -1,0 +1,151 @@
+{
+ "titre": "La gomme géante",
+ "accroche": [
+  "CETTE GOMME",
+  "EFFACE LES GENS"
+ ],
+ "legende": "Dans ma ville, si tout le monde t'oublie, la gomme géante t'efface. Regarde bien la dame du banc… Tu vas appeler qui ce soir ? #danscetteville #histoire #animation #famille #pnj",
+ "ambiance": "rythme",
+ "scenes": [
+  {
+   "voix": "raconteur",
+   "texte": "Dans ma ville, si tout le monde t'oublie, une gomme géante descend du ciel, et elle t'efface. Et ce soir, elle est là pour moi."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Je t'explique. Ici, tes couleurs, c'est les autres qui te les donnent. Quelqu'un pense à toi ? Tu brilles."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Le facteur, par exemple. Toute la ville l'attend. Il brille tellement qu'on le voit depuis la lune."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Mais si on t'oublie, tu deviens gris. D'abord les mains. Puis les joues. Et là, t'es officiellement un PNJ. Tu parles, personne ne répond."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Et le dimanche, à minuit, la gomme passe. Elle efface tous les gris. Un par un."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Sauf elle. La dame du banc. Dix ans qu'elle est grise. Dix ans que la gomme l'évite. Et personne ne sait pourquoi."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Moi, c'est Noé. Neuf ans. Jamais eu un seul doigt gris. Parce que moi, j'ai Papi Marcel."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Papi, il sait tout de moi. Ma dent perdue. Mon but contre les grands. Et le nom de mon doudou, qu'il a juré de ne jamais révéler."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Et puis un mardi, au petit-déjeuner, je regarde mes mains. Grises."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Quelqu'un était en train de m'oublier. Alors j'ai enquêté."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Mon meilleur copain ? Non. Il venait de me mettre moins mille dans une battle d'aura. Il pensait très bien à moi."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Ma maîtresse ? Elle réclamait mon cahier depuis lundi. Donc non plus."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Mercredi, les bras. Jeudi, les joues. Vendredi, le facteur m'est rentré dedans. Sans même me voir."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Dimanche soir. Il me restait dix minutes. J'ai couru chez la seule personne qui ne m'oublierait jamais."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Il a ouvert la porte. Il m'a regardé. Longtemps."
+  },
+  {
+   "voix": "papi",
+   "texte": "Bonjour, petit. Tu es perdu ?"
+  },
+  {
+   "voix": "raconteur",
+   "texte": "C'était lui."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Papi m'aime toujours. Mais dans sa tête, les souvenirs s'éteignent. Un par un. Et le mien venait de s'éteindre."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Minuit moins une. Le ciel est devenu rose. Et la gomme était juste au-dessus de moi."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "J'aurais pu courir. J'ai frappé."
+  },
+  {
+   "voix": "garcon",
+   "texte": "Bonjour ! Je m'appelle Noé ! J'ai neuf ans, et j'ai marqué un but contre les grands !"
+  },
+  {
+   "voix": "raconteur",
+   "texte": "La gomme descendait. Dix mètres. Cinq mètres. Un mètre."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Et là, Papi a souri."
+  },
+  {
+   "voix": "papi",
+   "texte": "Contre les grands ? Oh... Raconte-moi ça."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "D'un coup, mes mains sont redevenues roses. Et la gomme s'est arrêtée. À un centimètre de mes cheveux."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Depuis, chaque soir, il m'oublie. Et chaque matin, je recommence. Deux cents matins. Deux cents lanternes."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Mais il restait un mystère. La dame du banc. Alors un soir, j'ai suivi Papi."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Il oublie mon nom. Il oublie sa maison. Mais tous les soirs, à la même heure, il s'arrête devant ce banc."
+  },
+  {
+   "voix": "papi",
+   "texte": "Bonsoir, Odette."
+  },
+  {
+   "voix": "odette",
+   "texte": "Bonsoir, Marcel."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Voilà pourquoi la gomme ne l'a jamais touchée. Une seule personne pensait encore à elle. Une seule, ça suffit."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Alors le lendemain, on est venus à deux. Puis à dix. Puis toute la rue."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Et son manteau, en fait... il était rouge."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Le dimanche suivant, à minuit, la gomme est redescendue. Elle a cherché un gris. N'importe lequel. Elle n'en a pas trouvé un seul."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Et toi ? Qui est en train de devenir gris, là, maintenant, parce que tu n'as pas appelé ?"
+  }
+ ]
+}

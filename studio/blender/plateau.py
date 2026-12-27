@@ -459,6 +459,45 @@ def o_fourchette():
         bloc((0.026, 0.24, 0.026), (-0.066 + k * 0.044, 0.44, 0.03), m, arrondi=0.008)
 
 
+def gomme(fache):
+    """La gomme géante : fourreau rayé en haut, visage sur la partie rose qui efface."""
+    bloc((3.2, 1.5, 2.1), (0, 0, 0.95), mat("#ff6f9f", 0.7, grain=0.35), arrondi=0.42)
+    bloc((3.34, 1.62, 2.3), (0, 0, 2.75), mat("#f4efe6", 0.55), arrondi=0.1)
+    for z, c in ((2.0, "#2a4fd0"), (3.55, "#2a4fd0")):
+        bloc((3.38, 1.66, 0.5), (0, 0, z), mat(c, 0.5), arrondi=0.08)
+    ecrire("GOMME", (0, -0.84, 2.77), 0.66, mat("#14122a", 0.6))
+    for c in (-1, 1):
+        rond("uv_sphere", (c * 0.62, -0.68, 1.05), mat("#ffffff", 0.2, 0, 0.6), radius=0.4, segments=40, ring_count=20)
+        rond("uv_sphere", (c * 0.57, -1.0, 0.93), mat("#0b0812", 0.12), radius=0.19)
+        bloc((0.85, 0.16, 0.19), (c * 0.62, -0.99, 1.5), mat("#4a1230", 0.6), rot=(0, c * (-0.42 if fache else 0.34), 0))
+    if fache:
+        bloc((1.15, 0.12, 0.13), (0, -0.78, 0.42), mat("#4a1230", 0.6))
+    else:
+        rond("torus", (0, -0.77, 0.4), mat("#4a1230", 0.6), rot=(math.pi / 2, 0, 0), major_radius=0.13, minor_radius=0.05)
+    random.seed(3)
+    for _ in range(46):
+        a, d = random.uniform(0, 6.3), random.uniform(1.2, 3.0)
+        t = random.uniform(0.05, 0.15)
+        bloc((t * 2, t, t), (math.cos(a) * d, math.sin(a) * d * 0.6 - 0.3, random.uniform(-1.6, 1.0)), mat("#ff8fb4", 0.8),
+             rot=tuple(random.uniform(0, 3) for _ in range(3)), arrondi=0.02)
+    lampe((0, -1.6, -0.9), 420, (1.0, 0.35, 0.6), 1.0)
+
+
+def o_gomme():
+    gomme(True)
+
+
+def o_gommeperdue():
+    gomme(False)
+
+
+def o_pnj():
+    """Étiquette de jeu vidéo au-dessus d'une tête."""
+    bloc((1.0, 0.09, 0.42), (0, 0, 0), mat("#17142b", 0.4), arrondi=0.05)
+    ecrire("PNJ", (0, -0.06, 0), 0.33, mat("#ffe14d", 0.5, 0, 2.2))
+    rond("cone", (0, 0, -0.33), mat("#ffe14d", 0.4, 0, 2.2), rot=(math.pi, 0, 0), vertices=4, radius1=0.12, radius2=0, depth=0.2)
+
+
 def o_canne():
     bloc((0.05, 0.05, 1.2), (0, 0, 0.6), mat("#3a2416", 0.3), arrondi=0.02)
     rond("uv_sphere", (0, 0, 1.22), OR, radius=0.075)
@@ -844,7 +883,8 @@ def rendre(i, v):
     t0 = time.time()
     v["i"] = i
     os.makedirs(DOSSIER, exist_ok=True)
-    fiche = os.path.join(DOSSIER, f"v{i:03d}.json")
+    nom_vue = v.get("cle") or f"v{i:03d}"  # la clé dépend du contenu : un plan déjà rendu n'est jamais refait
+    fiche = os.path.join(DOSSIER, f"{nom_vue}.json")
     if os.path.exists(fiche):
         return
     ciel_actif(v.get("ciel", "jour"))
@@ -874,7 +914,7 @@ def rendre(i, v):
     duree = v["duree"]
     boucle = not any("vers" in d or d.get("anim") in ("marche", "court", "trebuche") or isinstance(d.get("gris"), list) for d, _ in acteurs) and not mobiles
     total = max(1, math.ceil(duree * CADENCE))
-    n = 10 if boucle else total  # les boucles ne dépendent pas de la durée du plan
+    n = 8 if boucle else total  # les boucles ne dépendent pas de la durée du plan
     if not acteurs and not mobiles:
         n = 0
 
@@ -935,9 +975,9 @@ def rendre(i, v):
             o.hide_render = True
     scene.cycles.samples = 10 if APERCU else 24
     scene.cycles.adaptive_threshold = 0.04
-    r.filepath = os.path.join(DOSSIER, f"v{i:03d}.png")
+    r.filepath = os.path.join(DOSSIER, f"{nom_vue}.png")
     bpy.ops.render.render(write_still=True)
-    rendre_profondeur(os.path.join(DOSSIER, f"v{i:03d}_z.png"))
+    rendre_profondeur(os.path.join(DOSSIER, f"{nom_vue}_z.png"))
     t1 = time.time()
     infos = {"n": n, "boucle": boucle, "cadence": CADENCE, "duree": duree, "distance": (Vector(cible) - Vector(pos)).length, "focale": foc}
     if n:
@@ -979,7 +1019,7 @@ def rendre(i, v):
         cam.dof.use_dof = False
         for k in ([n // 2] if APERCU else range(n)):
             pose(k)
-            r.filepath = os.path.join(DOSSIER, f"v{i:03d}_{k:02d}.png")
+            r.filepath = os.path.join(DOSSIER, f"{nom_vue}_{k:02d}.png")
             bpy.ops.render.render(write_still=True)
         cam.dof.use_dof = True
         r.use_border = False

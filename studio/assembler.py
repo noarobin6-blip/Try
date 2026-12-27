@@ -7,6 +7,8 @@
 """
 
 import difflib
+import hashlib
+import os
 import json
 import re
 import subprocess
@@ -25,8 +27,28 @@ import decoupage  # noqa: E402
 import voix_qwen  # noqa: E402
 
 SR, IPS, W, H = bande.SR, 30, 1080, 1920
-VITESSE = {"conteur": 1.14, "papi": 1.0, "odette": 1.0, "victor": 1.05, "lulu": 1.0, "maman": 1.0, "garcon": 1.05, "fille": 1.05}
+VITESSE = {"raconteur": 1.12, "raconteur2": 1.12, "conteur": 1.14, "papi": 1.0, "odette": 1.0, "victor": 1.05, "lulu": 1.0, "maman": 1.0, "garcon": 1.05, "fille": 1.05}
+CACHE_VUES = RACINE / "sorties/cache_vues"
+MONTEURS = 3  # morceaux montés en parallèle
+# climat musical à partir de chaque réplique
+CLIMATS = {"gomme": [(0, "danger"), (1, "vif"), (4, "danger"), (6, "vif"), (8, "enquete"), (13, "tension"), (14, "vide"), (17, "tendre"), (18, "tension"),
+                     (22, "vide"), (24, "triomphe"), (25, "tendre"), (26, "enquete"), (28, "tendre"), (31, "vif"), (32, "triomphe"), (34, "fin")]}
+
+
+def cle_vue(v):
+    """Empreinte de ce qui change l'image : deux plans identiques partagent le même rendu, d'une vidéo à l'autre."""
+    utile = {k: v[k] for k in ("set", "ciel", "cam", "acteurs", "objets", "nette", "ouv", "rempl", "eteint") if k in v}
+    return hashlib.sha1(json.dumps(utile, sort_keys=True).encode()).hexdigest()[:14]
+
+
 SONS = {  # n° de réplique : bruitages (nom, position 0-1 dans la réplique, gain)
+    "gomme": {0: [("grondement", 0, 1), ("boum", 0, 1), ("boum", .42, .9), ("coeur", .75, .8)], 1: [("eclat", .55, .8)], 2: [("eclat", .5, .9)], 3: [("montee", .05, .7), ("jeu", .55, 1)],
+              4: [("grondement", 0, .9), ("boum", .02, .9), ("gommage", .4, 1), ("gommage", .72, 1)], 5: [("souffle", .02, .8)], 6: [("souffle", 0, .8), ("eclat", .7, .6)],
+              8: [("montee", .1, .9), ("boum", .84, 1)], 10: [("boum", .3, .8), ("jeu", .55, 1)], 11: [("souffle", 0, .8)], 12: [("souffle", .25, .8), ("boum", .72, .8)],
+              13: [("souffle", 0, .8), ("coeur", .3, .8)], 14: [("toc", 0, .9)], 16: [("boum", 0, 1), ("coeur", .3, .9)], 17: [("eclat", .3, .5)], 18: [("grondement", .1, 1), ("boum", .5, 1)],
+              19: [("toc", .62, 1)], 21: [("grondement", 0, 1), ("boum", .33, .8), ("boum", .6, .9), ("boum", .88, 1)], 24: [("eclat", .05, 1), ("boum", .5, 1)], 25: [("eclat", .55, .8)],
+              26: [("souffle", 0, .7)], 28: [("eclat", 0, .4)], 30: [("eclat", .55, .7)], 31: [("souffle", .3, .7), ("souffle", .55, .7), ("souffle", .8, .8)],
+              32: [("montee", 0, .9), ("eclat", .55, 1)], 33: [("boum", 0, .9), ("grondement", .3, .9)], 34: [("coeur", .3, .6)]},
     "couleurs": {0: [("boum", 0, .7)], 1: [("montee", .2, .8)], 2: [("eclat", .05, .8)], 7: [("boum", .45, .8)], 9: [("coeur", .1, .7)],
                  10: [("souffle", 0, .8)], 11: [("toc", .02, .9)], 13: [("coeur", 0, .9)], 14: [("boum", .42, .8)], 22: [("eclat", .3, .8)], 16: [("toc", .5, 1)], 20: [("eclat", .1, 1)],
                  21: [("toc", .55, .8)], 26: [("montee", 0, .9), ("eclat", .55, 1)], 27: [("boum", 0, .8), ("eclat", .02, 1), ("souffle", .1, 1)]},
@@ -95,6 +117,15 @@ def controler(nom, seuil=0.84):
     raise SystemExit(refaire and 3)
 
 
+def manquants(nom):
+    """Liste les plans jamais rendus ; les mouvements sont calculés sur 2,2 s puis étirés à la durée parlée."""
+    CACHE_VUES.mkdir(parents=True, exist_ok=True)
+    vues = {cle_vue(v): v for plans in decoupage.HISTOIRES[nom]() for v in plans}
+    reste = [{**v, "cle": c, "duree": 2.2} for c, v in vues.items() if not (CACHE_VUES / f"{c}.json").exists()]
+    (RACINE / f"sorties/rendu-{nom}.json").write_text(json.dumps({"vues": reste}))
+    print(len(reste))
+
+
 def preparer(nom):
     from faster_whisper import WhisperModel
     modele = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=4)
@@ -107,12 +138,12 @@ def preparer(nom):
         if accord < 0.84:
             print(f"  à vérifier, réplique {i} ({accord:.2f}) : {s['texte']!r} entendu {entendu!r}", flush=True)
         pause = sum(p.get("pause", 0) for p in plans)
-        duree = x.size / SR + 0.2 + pause
+        duree = x.size / SR + (0.1 if h["ambiance"] == "rythme" else 0.2) + pause
         total = sum(p["part"] for p in plans)
         u = t
         for p in plans:
             d = duree * p["part"] / total
-            vues.append({**p, "debut": u, "duree": d, "replique": i})
+            vues.append({**p, "debut": u, "duree": d, "replique": i, "cle": cle_vue(p)})
             u += d
         repliques.append({"debut": t, "duree": duree, "voix": x.size / SR, "mots": s["texte"].split(), "instants": debuts})
         sons.append(x)
@@ -126,7 +157,10 @@ def preparer(nom):
             bande.poser(effets, bande.bruit(nom_s), q["debut"] + place * q["voix"], gain * 0.55)
     n = int(fin * SR)
     voix, effets = voix[:n], bande.reverb(effets[:n], 1.6, 0.16)
-    musique = bande.musique(h["ambiance"], fin)[:n]
+    if nom in CLIMATS:
+        musique = 1.25 * bande.musique_rythmee([(repliques[i]["debut"], c) for i, c in CLIMATS[nom]], fin)[:n]
+    else:
+        musique = bande.musique(h["ambiance"], fin)[:n]
     fenetre = np.ones(4410) / 4410
     presence = np.clip(np.sqrt(np.convolve(voix ** 2, fenetre, "same")) * 9, 0, 1)
     presence = np.convolve(presence, np.ones(8820) / 8820, "same")
@@ -137,8 +171,9 @@ def preparer(nom):
 
 
 # ---------------------------------------------------------------- image
-def monter(nom):
+def monter_morceau(nom, morceau):
     import cv2
+    cv2.setNumThreads(2)
     from PIL import Image, ImageDraw, ImageFont
     dossier = RACINE / "sorties/histoires" / nom
     plan = json.loads((dossier / "plan.json").read_text())
@@ -150,7 +185,7 @@ def monter(nom):
 
     @lru_cache(maxsize=4)
     def fond(i):
-        im = cv2.imread(str(dossier / f"vues/v{i:03d}.png")).astype(np.float32) / 255
+        im = cv2.imread(str(CACHE_VUES / f"{cles[i]}.png")).astype(np.float32) / 255
         im = cv2.resize(im, (W, H), interpolation=cv2.INTER_LANCZOS4)
         clair = np.clip(im - 0.72, 0, 1)
         halo = cv2.GaussianBlur(cv2.resize(clair, (W // 4, H // 4)), (0, 0), 16) + 0.6 * cv2.GaussianBlur(cv2.resize(clair, (W // 4, H // 4)), (0, 0), 5)
@@ -158,7 +193,7 @@ def monter(nom):
 
     @lru_cache(maxsize=40)
     def perso(i, k):
-        im = cv2.imread(str(dossier / f"vues/v{i:03d}_{k:02d}.png"), cv2.IMREAD_UNCHANGED).astype(np.float32) / 255
+        im = cv2.imread(str(CACHE_VUES / f"{cles[i]}_{k:02d}.png"), cv2.IMREAD_UNCHANGED).astype(np.float32) / 255
         im[..., :3] *= im[..., 3:]
         x0, y0, x1, y1 = infos[i]["cadre"]
         gx, gy = round(x0 * W), round((1 - y1) * H)
@@ -170,12 +205,13 @@ def monter(nom):
     @lru_cache(maxsize=4)
     def relief(i):
         """Écart de proximité au sujet : 0 = même distance que lui, négatif = plus loin."""
-        z = cv2.imread(str(dossier / f"vues/v{i:03d}_z.png"), cv2.IMREAD_UNCHANGED).astype(np.float32) / 65535
+        z = cv2.imread(str(CACHE_VUES / f"{cles[i]}_z.png"), cv2.IMREAD_UNCHANGED).astype(np.float32) / 65535
         z = cv2.GaussianBlur(cv2.dilate(z, np.ones((5, 5))), (0, 0), 1.6)
         return np.clip(cv2.resize(z, (W, H)) * infos[i]["distance"] - 1, -1, 1.2)
 
     gx, gy = np.meshgrid(np.arange(W, dtype=np.float32), np.arange(H, dtype=np.float32))
-    infos = [json.loads((dossier / f"vues/v{i:03d}.json").read_text()) for i in range(len(plan["vues"]))]
+    infos = [json.loads((CACHE_VUES / f"{v['cle']}.json").read_text()) for v in plan["vues"]]
+    cles = [v["cle"] for v in plan["vues"]]
 
     @lru_cache(maxsize=400)
     def etiquette(mots, actif, taille=96):
@@ -256,11 +292,20 @@ def monter(nom):
         return sortie + ([courant] if courant else [])
 
     ffmpeg = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(IPS), "-i", "-",
-                               "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", str(dossier / "son.f32"), "-af", "loudnorm=I=-14:TP=-1.2", "-ar", "48000",
-                               "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
-                               "-movflags", "+faststart", "-shortest", str(dossier / f"{nom}.mp4")], stdin=subprocess.PIPE)
-    vignettes, v, q = [], 0, 0
-    for n in range(int(plan["duree"] * IPS)):
+                               "-c:v", "libx264", "-preset", "fast", "-crf", "18", "-pix_fmt", "yuv420p", str(dossier / f"morceau{morceau}.mp4")], stdin=subprocess.PIPE)
+
+    @lru_cache(maxsize=8)
+    def pancarte(lignes, cran):
+        im = Image.new("RGBA", (W, 560))
+        d = ImageDraw.Draw(im)
+        for q, ligne in enumerate(lignes):
+            police = ImageFont.truetype(noir, int((230 if q == 0 else 170) * (1 + 0.5 * (1 - cran / 5))))
+            d.text((W / 2, 150 + q * 210), ligne, font=police, anchor="mm", fill="#ff4d4d" if q == 0 else "#ffd93d", stroke_width=18, stroke_fill="#0d0812")
+        a = np.asarray(im).astype(np.float32) / 255
+        return a[..., [2, 1, 0]] * a[..., 3:], a[..., 3:]
+
+    v, q, total = 0, 0, int(plan["duree"] * IPS)
+    for n in range(total * morceau // MONTEURS, total * (morceau + 1) // MONTEURS):
         t = n / IPS
         while v + 1 < len(plan["vues"]) and t >= plan["vues"][v + 1]["debut"]:
             v += 1
@@ -272,7 +317,10 @@ def monter(nom):
         sens = {"avant": u, "arriere": 1 - u, "fixe": 0.3}[vue["mv"]]
         elan = 0.028 * max(0, 1 - tv / 0.16) ** 2  # petit à-coup à chaque coupe
         zp = 1.035 + 0.075 * sens + elan
-        ox, oy = 3 * np.sin(t * 1.1), 4 * np.sin(t * 0.83 + 1)
+        fx = vue.get("fx", {})
+        choc = fx.get("secousse", 0) * (np.exp(-tv * 2.6) + 0.12)
+        ox = 3 * np.sin(t * 1.1) + choc * np.sin(t * 47)
+        oy = 4 * np.sin(t * 0.83 + 1) + choc * np.sin(t * 59 + 1)
 
         def bouger(im, z, dx, dy):
             m = np.float32([[z, 0, W / 2 * (1 - z) + dx], [0, z, H * 0.52 * (1 - z) + dy]])
@@ -286,7 +334,6 @@ def monter(nom):
         mx = (gx - W / 2 - ox) * ech + W / 2 - glisse * rel
         my = (gy - H * 0.52 - oy) * ech + H * 0.52
         im = cv2.remap(fond(v), mx.astype(np.float32), my.astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT_101)
-        fx = vue.get("fx", {})
         if "gris" in fx or "onde" in fx:  # la ville perd ou retrouve ses couleurs
             terne = im.mean(axis=2, keepdims=True) * np.float32([1.03, 0.98, 0.95]) * 0.86
             if "onde" in fx:
@@ -303,12 +350,23 @@ def monter(nom):
             im = im * (1 - part_grise) + terne * part_grise + anneau * np.float32([0.35, 0.7, 1.0]) * 0.8
         if info["n"]:
             k = int(tv * info["cadence"])
-            k = k % info["n"] if info["boucle"] else min(k, info["n"] - 1)
+            k = k % info["n"] if info["boucle"] else min(int(u * info["n"]), info["n"] - 1)
             p = bouger(perso(v, k), zp, ox, oy)
             for mx_, my_ in fx.get("mains", []):  # les mains grisent en premier
                 d = np.hypot(gx - mx_ * W, gy - my_ * H) / W
                 g = (np.clip((0.125 - d) / 0.03, 0, 1) * np.clip(u * 2.2, 0, 1))[..., None]
                 p[..., :3] = p[..., :3] * (1 - g) + p[..., :3].mean(axis=2, keepdims=True) * np.float32([0.98, 0.94, 0.92]) * 0.8 * g
+            if "efface" in fx:  # la gomme frotte de haut en bas : le personnage disparaît en miettes
+                h0, h1 = fx["efface"]
+                front = (h0 + (h1 - h0) * np.clip((u - 0.12) / 0.75, 0, 1)) * H + 46 * np.sin(gx / 62 + t * 24) + 22 * np.sin(gx / 19)
+                p = p * np.clip((gy - front) / 14, 0, 1)[..., None]
+                bord = np.exp(-((gy - front) / 34) ** 2)[..., None] * (cv2.GaussianBlur(p[..., 3], (0, 0), 30)[..., None] > 0.03)
+                im = im + bord * np.float32([0.8, 0.55, 1.0]) * 0.9
+            if "aura" in fx:
+                petit = cv2.resize(p[..., 3], (W // 8, H // 8))
+                flamme = sum(cv2.warpAffine(petit, np.float32([[1 + 0.05 * e_, 0, -0.05 * e_ * W / 16 + 2.4 * np.sin(t * 9 + e_ * 1.7)], [0, 1 + 0.05 * e_, -6.5 * e_]]), (W // 8, H // 8)) for e_ in range(1, 7)) / 4
+                flamme = cv2.resize(cv2.GaussianBlur(np.clip(flamme, 0, 1.2), (0, 0), 4), (W, H))[..., None] * (0.85 + 0.15 * np.sin(t * 31))
+                im = im + flamme * np.float32(fx["aura"][::-1]) * 0.85
             im = im * (1 - p[..., 3:]) + p[..., :3]
         for nature in ("petales", "retour", "fete"):
             if nature in fx:
@@ -331,6 +389,8 @@ def monter(nom):
             if zone.size:
                 yy, xx = np.ogrid[: zone.shape[0], : zone.shape[1]]
                 zone += (force * np.exp(-((yy - zone.shape[0] / 2) ** 2 + (xx - zone.shape[1] / 2) ** 2) / (r * r * 1.1)))[..., None] * np.float32([0.7, 0.88, 1])
+        if v and v % 3 == 0 and tv < 0.12:  # raccord filé
+            im = cv2.blur(im, (1 + 2 * int(110 * (1 - tv / 0.12)), 1))
         gris = im.mean(axis=2, keepdims=True)
         im = np.clip(gris + (im - gris) * 1.12, 0, 1) ** 0.86
         im = im * vignette
@@ -346,19 +406,43 @@ def monter(nom):
                     coller(im, etiquette(tuple(bloc), actif - base), 1290)
                     break
                 base += len(bloc)
+        if "texte" in fx and u > 0.25:
+            coller(im, pancarte(tuple(fx["texte"]), min(5, int((u - 0.25) * vue["duree"] * 30))), 150)
         if t < 2.4:
             coller(im, accroche(min(6, int(t * 30))), 190)
         ffmpeg.stdin.write((np.clip(im, 0, 1) * 255).astype(np.uint8).tobytes())
-        if len(vignettes) == v and u >= 0.5:
-            vignettes.append(cv2.resize((np.clip(im, 0, 1) * 255).astype(np.uint8), (216, 384), interpolation=cv2.INTER_AREA))
     ffmpeg.stdin.close()
     if ffmpeg.wait():
         raise SystemExit("ffmpeg a échoué")
-    col = 10
-    vignettes += [np.zeros((384, 216, 3), np.uint8)] * (-len(vignettes) % col)
-    cv2.imwrite(str(dossier / "planche.jpg"), np.vstack([np.hstack(vignettes[k: k + col]) for k in range(0, len(vignettes), col)]))
-    print(dossier / f"{nom}.mp4", f"{plan['duree']:.1f} s")
+
+
+def monter(nom):
+    dossier = RACINE / "sorties/histoires" / nom
+    taches = [subprocess.Popen([sys.executable, __file__, "morceau", nom, str(k)]) for k in range(MONTEURS)]
+    if any([q.wait() for q in taches]):
+        raise SystemExit("un morceau a échoué")
+    (dossier / "morceaux.txt").write_text("".join(f"file morceau{k}.mp4\n" for k in range(MONTEURS)))
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-i", str(dossier / "morceaux.txt"), "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", str(dossier / "son.f32"),
+                    "-af", "loudnorm=I=-14:TP=-1.2", "-ar", "48000", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", str(dossier / f"{nom}.mp4")], check=True)
+    planche(nom)
+    print(dossier / f"{nom}.mp4", flush=True)
+
+
+def planche(nom, col=12):
+    """Une image au milieu de chaque plan, pour contrôler d'un coup d'œil."""
+    import cv2
+    dossier = RACINE / "sorties/histoires" / nom
+    film, images = cv2.VideoCapture(str(dossier / f"{nom}.mp4")), []
+    for v in json.loads((dossier / "plan.json").read_text())["vues"]:
+        film.set(cv2.CAP_PROP_POS_FRAMES, int((v["debut"] + v["duree"] * 0.55) * IPS))
+        ok, im = film.read()
+        images.append(cv2.resize(im, (180, 320), interpolation=cv2.INTER_AREA) if ok else np.zeros((320, 180, 3), np.uint8))
+    images += [np.zeros((320, 180, 3), np.uint8)] * (-len(images) % col)
+    cv2.imwrite(str(dossier / "planche.jpg"), np.vstack([np.hstack(images[k: k + col]) for k in range(0, len(images), col)]))
 
 
 if __name__ == "__main__":
-    {"controler": controler, "preparer": preparer, "monter": monter}[sys.argv[1]](sys.argv[2])
+    if sys.argv[1] == "morceau":
+        monter_morceau(sys.argv[2], int(sys.argv[3]))
+    else:
+        {"manquants": manquants, "controler": controler, "preparer": preparer, "monter": monter, "planche": planche}[sys.argv[1]](sys.argv[2])

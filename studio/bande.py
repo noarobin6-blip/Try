@@ -126,6 +126,96 @@ def musique(ambiance, duree):
     return y
 
 
+def grosse_caisse():
+    t = np.arange(int(0.34 * SR)) / SR
+    return np.sin(2 * np.pi * np.cumsum(48 + 150 * np.exp(-t * 34)) / SR) * np.exp(-t * 9)
+
+
+def claquement():
+    n = int(0.2 * SR)
+    x = rng.standard_normal(n)
+    x = x - np.convolve(x, np.ones(14) / 14, "same")
+    return 0.5 * x * (np.exp(-np.arange(n) / 1500) + 0.6 * (np.arange(n) % 420 < 200) * (np.arange(n) < 1260))
+
+
+def charley(ouvert=False):
+    n = int((0.16 if ouvert else 0.045) * SR)
+    return 0.22 * np.diff(rng.standard_normal(n), prepend=0) * np.exp(-np.arange(n) / (n * 0.3))
+
+
+def basse(midi, duree):
+    t = np.arange(int(duree * SR)) / SR
+    y = np.tanh(1.9 * np.sin(2 * np.pi * np.cumsum(f(midi) * (1 + 0.7 * np.exp(-t * 32))) / SR)) * np.exp(-t * 1.7)
+    y[-500:] *= np.linspace(1, 0, min(500, y.size))
+    return y
+
+
+def musique_rythmee(sections, duree, bpm=138):
+    """Une bande qui suit l'histoire : `sections` = [(début en s, climat)]. Batterie seulement quand ça avance."""
+    y, temps = np.zeros(int((duree + 2) * SR)), 60 / bpm
+    kick, clap, ch, cho = grosse_caisse(), claquement(), charley(), charley(True)
+    accords = {"vif": [(45, 57, 60, 64), (41, 57, 60, 65), (48, 55, 60, 64), (43, 55, 59, 62)],
+               "sombre": [(45, 57, 60, 64), (45, 57, 60, 65), (44, 56, 59, 64), (45, 57, 60, 64)]}
+    bornes = [*sections, (duree, "")]
+    for (debut, climat), (fin, _) in zip(bornes, bornes[1:]):
+        if climat == "vide":
+            poser(y, nappe([33, 45], max(1, fin - debut), 2), debut, 0.25)
+            continue
+        harmonie = accords["sombre" if climat in ("danger", "enquete", "tension") else "vif"]
+        nb = int((fin - debut) / temps) + 1
+        for b in range(nb):
+            t0 = debut + b * temps
+            if t0 > fin - 0.05:
+                break
+            grave, *acc = harmonie[(b // 4) % 4]
+            if climat in ("tendre", "fin"):
+                if b % 4 == 0:
+                    poser(y, piano(grave, 2.8, 0.55), t0)
+                    poser(y, nappe([grave + 12, *acc], 4.5 * temps, 2), t0, 0.2)
+                for k in range(2):
+                    poser(y, piano(acc[(b * 2 + k) % 3] + 12 * (b % 4 == 3), 1.5, 0.3), t0 + k * temps / 2)
+                if climat == "fin":
+                    poser(y, kick, t0, 0.45 if b % 2 == 0 else 0)
+                    poser(y, ch, t0 + temps / 2, 0.5)
+                continue
+            montee = b / max(1, nb)
+            # rythme : grosse caisse syncopée, claquement sur 3, charleys en croches ou en rafales
+            motif = [1, 0, 0.6, 0, 0, 0.9, 0, 0] if climat != "triomphe" else [1, 0, 1, 0, 1, 0, 1, 0]
+            for k in (0, 1):
+                force = motif[(b % 4) * 2 + k]
+                if force and not (climat == "tension" and montee > 0.85):
+                    poser(y, kick, t0 + k * temps / 2, 0.85 * force)
+            if b % 4 == 2 or (climat == "triomphe" and b % 2):
+                poser(y, clap, t0, 0.55)
+            rafale = 4 if climat in ("vif", "triomphe") and b % 8 == 7 or climat == "tension" and montee > 0.5 else 2
+            for k in range(rafale):
+                poser(y, cho if k == 1 and b % 4 == 1 else ch, t0 + k * temps / rafale, 0.8)
+            if b % 4 == 0 or b % 8 == 6:
+                poser(y, basse(grave - 12, temps * 2.6), t0, 0.5)
+            # riff pincé
+            dessin = {"danger": (0, None, 0, 1), "enquete": (0, None, 2, None), "tension": (0, 1, 2, 1)}.get(climat, (0, 1, 2, 1))
+            for k in range(4):
+                d = dessin[(k + b) % 4]
+                if d is not None:
+                    haut = 12 * (climat == "triomphe") + 12 * (climat == "tension" and montee > 0.6)
+                    poser(y, corde(acc[d] + 12 + haut, 0.26, 0.25, 0.982), t0 + k * temps / 4, 0.3)
+            if climat == "triomphe" and b % 2 == 0:
+                poser(y, piano((76, 79, 84, 81, 79, 76, 74, 72)[(b // 2) % 8], 1.4, 0.42), t0)
+            if climat == "danger" and b % 4 == 0:
+                poser(y, nappe([33, 34, 45], 4 * temps, 5), t0, 0.35)
+            if climat == "triomphe" and b % 4 == 0:
+                poser(y, nappe([grave, *acc], 4.4 * temps, 4), t0, 0.32)
+        if climat == "tension":  # montée de bruit jusqu'au choc
+            n = int((fin - debut) * SR)
+            souffle = np.convolve(rng.standard_normal(n), np.ones(5) / 5, "same") * np.linspace(0, 1, n) ** 2.5
+            poser(y, souffle, debut, 0.3)
+    y = np.tanh(1.25 * reverb(y, 1.4, 0.10)[: int(duree * SR)])
+    y /= np.abs(y).max() + 1e-9
+    n = int(1.0 * SR)
+    y[-n:] *= np.linspace(1, 0.1, n)
+    return y
+
+
 def bruit(nom):
     t = np.arange(int(2 * SR)) / SR
     if nom == "cling":
@@ -160,6 +250,14 @@ def bruit(nom):
     if nom == "verre":
         y = sum(np.sin(2 * np.pi * h * t + h) * np.exp(-t * rng.uniform(10, 26)) for h in rng.uniform(2500, 9000, 16))
         return 0.09 * y
+    if nom == "jeu":
+        return 0.12 * sum(np.sign(np.sin(2 * np.pi * h * t)) * ((t >= k * 0.09) & (t < k * 0.09 + 0.08)) for k, h in enumerate((660, 520, 390, 260)))
+    if nom == "gommage":
+        x = np.convolve(rng.standard_normal(t.size), np.ones(7) / 7, "same")
+        return 0.8 * x * np.clip(np.sin(2 * np.pi * 5.5 * t), 0, 1) ** 0.6 * (t < 1.1)
+    if nom == "grondement":
+        x = np.convolve(rng.standard_normal(t.size), np.ones(260) / 260, "same")
+        return 5.5 * x * np.sin(np.pi * np.clip(t / 2, 0, 1)) + 0.4 * np.sin(2 * np.pi * 38 * t) * np.sin(np.pi * t / 2)
     if nom == "eclat":
         return 0.16 * sum(np.sin(2 * np.pi * f(m) * np.clip(t - k * 0.07, 0, None)) * (t >= k * 0.07) * np.exp(-np.clip(t - k * 0.07, 0, None) * 3.5)
                           for k, m in enumerate((72, 76, 79, 84, 88)))

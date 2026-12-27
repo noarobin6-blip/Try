@@ -78,7 +78,12 @@ def lire(chemin, filtres=""):
         return np.fromfile(t.name, np.float32)
 
 
+NOMBRES = "zero un deux trois quatre cinq six sept huit neuf dix onze douze treize quatorze quinze seize".split()
+
+
 def nu(mot):
+    if mot.strip(" .,!?:").isdigit() and int(mot.strip(" .,!?:")) < len(NOMBRES):  # la reconnaissance écrit « 13 » pour « treize »
+        return NOMBRES[int(mot.strip(" .,!?:"))]
     m = unicodedata.normalize("NFD", mot.lower())
     return re.sub(r"[^a-z0-9]", "", "".join(c for c in m if unicodedata.category(c) != "Mn"))
 

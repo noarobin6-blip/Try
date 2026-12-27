@@ -136,9 +136,11 @@
    "geste": "The children raise their arms and point at each other, the lamp swings."
   },
   "p07c": {
-   "texte": "Interior of a dark classroom at night: children in yellow raincoats sit on the floor seen from behind, and behind the big window outside, one gigantic round white cracked moon face with pinhole eyes and a wide stitched smile looks in at them.",
-   "refs": [],
-   "graine": 3,
+   "texte": "Interior of a dark classroom at night: four children in yellow raincoats sit on the floor seen from behind, and behind the big window, outside in the snow, the enormous face of the Counter from image 1 (round cracked white moon head, wide black stitched smile, tall black top hat) presses against the glass and looks in at them.",
+   "refs": [
+    "ref_compteur"
+   ],
+   "graine": 33,
    "geste": "The giant moon face slowly rises behind the window and stares inside."
   },
   "p08a": {

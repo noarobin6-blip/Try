@@ -44,7 +44,7 @@ def morceau(nom, numero):
     gx, gy = np.meshgrid(np.arange(W, dtype=np.float32), np.arange(H, dtype=np.float32))
     coin = np.hypot((gx / W - .5) * 1.05, (gy / H - .5) * 1.0)
     vignette = (1 - 0.75 * np.clip(coin - 0.33, 0, 1) ** 1.25)[..., None].astype(np.float32)
-    grain = np.random.default_rng(2).normal(0, 0.016, (H + 64, W + 64, 1)).astype(np.float32)
+    grain = np.random.default_rng(2).normal(0, 0.006, (H + 64, W + 64, 1)).astype(np.float32)
     h_ = np.random.default_rng(5)
     neige = np.stack([h_.uniform(0, 1, 170), h_.uniform(0, 1, 170), h_.uniform(0, 1, 170) ** 2.6, h_.uniform(0, 6.3, 170)], 1)
 
@@ -107,7 +107,7 @@ def morceau(nom, numero):
         return sortie + ([courant] if courant else [])
 
     ffmpeg = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(IPS), "-i", "-",
-                               "-c:v", "libx264", "-preset", "fast", "-crf", "18", "-pix_fmt", "yuv420p", str(dossier / f"morceau{numero}.mp4")], stdin=subprocess.PIPE)
+                               "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-maxrate", "12M", "-bufsize", "24M", "-pix_fmt", "yuv420p", str(dossier / f"morceau{numero}.mp4")], stdin=subprocess.PIPE)
     v, q, total = 0, 0, int(plan["duree"] * IPS)
     for n in range(total * numero // MONTEURS, total * (numero + 1) // MONTEURS):
         t = n / IPS

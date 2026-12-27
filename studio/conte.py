@@ -124,6 +124,8 @@ def morceau(nom, numero):
         ox = 4 * np.sin(t * 1.3) + choc * np.sin(t * 47)
         oy = 5 * np.sin(t * 0.9 + 1) + choc * np.sin(t * 59 + 1)
         images = film(vue["img"])
+        if images and "jusque" in fx:  # on s'arrête avant que l'animation ne sorte du cadre
+            images = images[: int(len(images) * fx["jusque"])]
         if images:  # le film est étiré à la durée du plan, deux images voisines fondues
             pos = min(tv * 24, u * (len(images) - 1)) if vue["duree"] < len(images) / 24 else u * (len(images) - 1)
             k = int(pos)

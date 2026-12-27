@@ -32,7 +32,7 @@ CACHE_VUES = RACINE / "sorties/cache_vues"
 MONTEURS = 3  # morceaux montés en parallèle
 # climat musical à partir de chaque réplique
 CLIMATS = {"treize": [(0, "danger"), (1, "vif"), (2, "danger"), (4, "vide"), (5, "danger"), (6, "vif"), (8, "enquete"), (12, "enquete"), (13, "tension"), (15, "vide"),
-                      (16, "tendre"), (17, "tension"), (18, "vide"), (19, "danger"), (20, "tension"), (22, "vide"), (23, "tension"), (24, "vide"), (25, "tendre"), (26, "triomphe"), (27, "danger")],
+                      (16, "tendre"), (17, "tension"), (18, "vide"), (19, "danger"), (20, "tension"), (22, "vide"), (23, "tension"), (24, "vide"), (25, "tendre"), (26, "triomphe"), (27, "vide")],  # silence avant la dernière phrase
            "gomme": [(0, "danger"), (1, "vif"), (4, "danger"), (6, "vif"), (8, "enquete"), (13, "tension"), (14, "vide"), (17, "tendre"), (18, "tension"),
                      (22, "vide"), (24, "triomphe"), (25, "tendre"), (26, "enquete"), (28, "tendre"), (31, "vif"), (32, "triomphe"), (34, "fin")]}
 

@@ -1,5 +1,5 @@
 {
- "style": "Dark storybook cartoon illustration, bold black ink outlines, hand-painted gouache texture, dramatic chiaroscuro lighting, deep midnight blue palette with burning amber light, animated film key art, vertical composition, no text, no letters.",
+ "style": "Dark storybook cartoon illustration, bold black ink outlines, hand-painted gouache texture, dramatic chiaroscuro lighting, deep midnight blue palette with soft warm amber lantern light, no fire, no flames, animated film key art, vertical composition, no text, no letters.",
  "images": {
   "ref_compteur": {
    "texte": "Character portrait, waist up, of the Counter: a gigantic gaunt man in a long black coat and a very tall crooked black top hat. His head is a perfectly round pale porcelain moon, cracked, with two tiny black pinhole eyes, no nose, and one extremely wide thin black stitched smile from ear to ear. Rows of scratched black tally marks cover his white cheeks and forehead. Very long thin chalk-white fingers. Snowy night, amber lantern light from below.",
@@ -136,7 +136,7 @@
    "geste": "The children raise their arms and point at each other, the lamp swings."
   },
   "p07c": {
-   "texte": "Dark classroom window at night, outside the glass one gigantic round white moon face with pinhole eyes looks in, children in yellow raincoats inside have not noticed.",
+   "texte": "Interior of a dark classroom at night: children in yellow raincoats sit on the floor seen from behind, and behind the big window outside, one gigantic round white cracked moon face with pinhole eyes and a wide stitched smile looks in at them.",
    "refs": [],
    "graine": 3,
    "geste": "The giant moon face slowly rises behind the window and stares inside."
@@ -180,10 +180,10 @@
    "geste": "The girl smirks and taps her knee, the lamp flickers."
   },
   "p11b": {
-   "texte": "Golden memory: a girl with short curly hair flying over the handlebars of a bicycle on a summer dirt road, dust, dramatic action pose, nobody else on the road.",
-   "refs": [],
+   "texte": "Memory seen in soft golden light: a girl with short curly hair falls off her bicycle on an empty summer dirt road, tumbling over the handlebars, the bicycle upside down in the air, dust, dramatic action pose, she is completely alone.",
    "graine": 4,
-   "geste": "The girl flies over the handlebars of the bicycle, dust explodes."
+   "geste": "The girl flies over the handlebars of the bicycle, dust explodes.",
+   "refs": []
   },
   "p11c": {
    "texte": "Nino, the boy from image 1 (freckles, dark hair, yellow hooded raincoat, red scarf) frowns, confused, hand on his head, a doubt in his eyes, dark classroom behind.",

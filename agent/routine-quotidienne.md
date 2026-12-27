@@ -18,6 +18,11 @@ Calcul : rendu `studio/monter.py` (gratuit) tant que Kaggle refuse le compte ; M
 6. **Publication.** Via vidIQ (envoi du fichier, brouillon, puis publication ou programmation aux créneaux ci-dessus), sur les comptes reliés. Cocher la mention « contenu généré par IA ». Contrôler la planche avant : en cas de défaut visible, corriger ou ne pas publier. Ne jamais publier deux fois la même vidéo (vérifier `suivi/journal.md`).
 7. **Enregistrer.** Commit de l'épisode et du journal.
 
+## Miniature (chaque vidéo)
+`python3 studio/miniature.py image.jpg sortie.jpg "3 MOTS MAX" "UN MOT CHOC" "DANS MA VILLE"`
+Un visage ou un objet géant lisible, 2 à 5 mots, texte dans le carré central, même charte d'une vidéo à l'autre.
+YouTube : envoyer via `thumbnailImageId`. TikTok : la couverture est la première image de la vidéo ; la placer en tête du montage.
+
 ## Veille et idées
 Les exemples donnés par la personne propriétaire (« clock it », Harry Potter, présidentielle, Teddy Riner) montrent la
 démarche : partir de ce dont les jeunes parlent **cette semaine**. Ne pas les recopier en boucle.

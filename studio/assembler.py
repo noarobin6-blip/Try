@@ -225,8 +225,11 @@ def monter(nom):
                 force = min(1, 4 * (1 - e))
             else:
                 a = e if nature == "petales" else 1 - e
-                x = centre[0] * W + np.cos(angle[q]) * (0.10 + 0.34 * a * vitesse[q]) * W + 40 * a * np.sin(e * 6 + q)
-                y = centre[1] * H + np.sin(angle[q]) * 0.05 * H - a ** 1.2 * 0.52 * vitesse[q] * H
+                mains = isinstance(centre[0], list)
+                cx, cy = centre[q % 2] if mains else centre
+                ouvre = 0.035 if mains else 0.10
+                x = cx * W + np.cos(angle[q]) * (ouvre + 0.34 * a * vitesse[q]) * W + 40 * a * np.sin(e * 6 + q)
+                y = cy * H + np.sin(angle[q]) * ouvre * 0.5 * H - a ** 1.2 * 0.52 * vitesse[q] * H
                 force = np.sin(np.pi * min(1, e * 1.02)) ** 0.7
             r_ = taille[q] / 2
             tour = e * 9 + q
@@ -302,6 +305,10 @@ def monter(nom):
             k = int(tv * info["cadence"])
             k = k % info["n"] if info["boucle"] else min(k, info["n"] - 1)
             p = bouger(perso(v, k), zp, ox, oy)
+            for mx_, my_ in fx.get("mains", []):  # les mains grisent en premier
+                d = np.hypot(gx - mx_ * W, gy - my_ * H) / W
+                g = (np.clip((0.125 - d) / 0.03, 0, 1) * np.clip(u * 2.2, 0, 1))[..., None]
+                p[..., :3] = p[..., :3] * (1 - g) + p[..., :3].mean(axis=2, keepdims=True) * np.float32([0.98, 0.94, 0.92]) * 0.8 * g
             im = im * (1 - p[..., 3:]) + p[..., :3]
         for nature in ("petales", "retour", "fete"):
             if nature in fx:

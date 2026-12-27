@@ -358,6 +358,7 @@ def o_tasse():
 
 
 def o_piece():
+    rond("cylinder", (0, -0.012, 0), mat("#e8a51c", 0.3, 0.9), rot=(math.pi / 2, 0, 0), radius=0.095, depth=0.045, vertices=5)
     rond("cylinder", (0, 0, 0), mat("#ffc83d", 0.16, 1.0), rot=(math.pi / 2, 0, 0), radius=0.15, depth=0.04, vertices=40)
     rond("torus", (0, -0.02, 0), mat("#ffb21f", 0.2, 1.0), rot=(math.pi / 2, 0, 0), major_radius=0.13, minor_radius=0.018)
 
@@ -758,7 +759,7 @@ def rendre(i, v):
     v["i"] = i
     os.makedirs(DOSSIER, exist_ok=True)
     fiche = os.path.join(DOSSIER, f"v{i:03d}.json")
-    if os.path.exists(fiche) and not CHOIX:
+    if os.path.exists(fiche):
         return
     ciel_actif(v.get("ciel", "jour"))
     decor = decor_actif(v["set"])
@@ -785,7 +786,7 @@ def rendre(i, v):
     duree = v["duree"]
     boucle = not any("vers" in d or d.get("anim") in ("marche", "court", "trebuche") or isinstance(d.get("gris"), list) for d, _ in acteurs) and not mobiles
     total = max(1, math.ceil(duree * CADENCE))
-    n = min(total, 14) if boucle else total
+    n = 10 if boucle else total  # les boucles ne dépendent pas de la durée du plan
     if not acteurs and not mobiles:
         n = 0
 
@@ -838,12 +839,13 @@ def rendre(i, v):
     # 1. décor, avec les ombres des personnages mais sans eux
     fige = any("vers" in d for d, _ in acteurs)
     r.use_border, r.film_transparent = False, False
+    r.resolution_percentage = 100 if APERCU else 80
     caches = [o.hide_render for o in corps]
     for o in corps:
         o.visible_camera = False
         if fige:
             o.hide_render = True
-    scene.cycles.samples = 10 if APERCU else 28
+    scene.cycles.samples = 10 if APERCU else 24
     scene.cycles.adaptive_threshold = 0.04
     r.filepath = os.path.join(DOSSIER, f"v{i:03d}.png")
     bpy.ops.render.render(write_still=True)
@@ -879,9 +881,11 @@ def rendre(i, v):
         bx0, bx1 = max(0, min(xs) - m), min(1, max(xs) + m)
         by0, by1 = max(0, min(ys) - m), min(1, max(ys) + m)
         r.use_border = True
-        r.use_crop_to_border = False
+        r.use_crop_to_border = True
+        r.resolution_percentage = 75
+        infos["cadre"] = [bx0, by0, bx1, by1]
         r.border_min_x, r.border_max_x, r.border_min_y, r.border_max_y = bx0, bx1, by0, by1
-        scene.cycles.samples = 6 if APERCU else 12
+        scene.cycles.samples = 6 if APERCU else 9
         scene.cycles.adaptive_threshold = 0.08
         cam.dof.use_dof = False
         for k in ([n // 2] if APERCU else range(n)):
@@ -890,6 +894,7 @@ def rendre(i, v):
             bpy.ops.render.render(write_still=True)
         cam.dof.use_dof = True
         r.use_border = False
+        r.resolution_percentage = 100
         for o in gardes:
             o.is_holdout = False
         for o, h in etat + astres:

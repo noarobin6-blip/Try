@@ -11,6 +11,7 @@ puis pip install qwen-tts soundfile
 
 import hashlib
 import json
+import os
 import sys
 from pathlib import Path
 
@@ -74,7 +75,7 @@ def main(chemin: str) -> None:
     for i, (p, texte) in enumerate(repliques):
         if cle(p, texte).exists():
             continue
-        torch.manual_seed(7)
+        torch.manual_seed(int(os.environ.get("GRAINE", 7)))
         ondes, frequence = imitateur.generate_voice_clone(text=texte, language="French", voice_clone_prompt=modeles_voix[p])
         sf.write(cle(p, texte), ondes[0], frequence)
         print(f"{i + 1}/{len(repliques)} {p} {len(ondes[0]) / frequence:.1f} s", flush=True)

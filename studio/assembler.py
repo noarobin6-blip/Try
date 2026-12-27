@@ -74,6 +74,21 @@ def replique(modele, s):
     return x, [float(d) for d in debuts], accord.ratio(), " ".join(e[0] for e in entendus)
 
 
+def controler(nom, seuil=0.78):
+    """Efface les répliques que la reconnaissance vocale ne retrouve pas : elles seront redites."""
+    from faster_whisper import WhisperModel
+    modele = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=4)
+    refaire = 0
+    for i, s in enumerate(json.loads((RACINE / f"histoires/{nom}.json").read_text())["scenes"]):
+        x, _, accord, entendu = replique(modele, s)
+        attendu = sum(len(m) + 1 for m in s["texte"].split()) / 14.5
+        if accord < seuil or x.size / SR > 2.4 * attendu + 1.6:
+            print(f"à redire {nom} {i} accord {accord:.2f} {x.size / SR:.1f} s : {s['texte']!r} -> {entendu!r}", flush=True)
+            voix_qwen.cle(s["voix"], s["texte"]).unlink()
+            refaire += 1
+    raise SystemExit(refaire and 3)
+
+
 def preparer(nom):
     from faster_whisper import WhisperModel
     modele = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=4)
@@ -138,9 +153,13 @@ def monter(nom):
     @lru_cache(maxsize=40)
     def perso(i, k):
         im = cv2.imread(str(dossier / f"vues/v{i:03d}_{k:02d}.png"), cv2.IMREAD_UNCHANGED).astype(np.float32) / 255
-        im = cv2.resize(im, (W, H), interpolation=cv2.INTER_CUBIC)
         im[..., :3] *= im[..., 3:]
-        return im
+        x0, y0, x1, y1 = infos[i]["cadre"]
+        gx, gy = round(x0 * W), round((1 - y1) * H)
+        l, h = min(W - gx, round(x1 * W) - gx), min(H - gy, round((1 - y0) * H) - gy)
+        plein = np.zeros((H, W, 4), np.float32)
+        plein[gy: gy + h, gx: gx + l] = np.clip(cv2.resize(im, (l, h), interpolation=cv2.INTER_CUBIC), 0, 1)
+        return plein
 
     infos = [json.loads((dossier / f"vues/v{i:03d}.json").read_text()) for i in range(len(plan["vues"]))]
 
@@ -255,4 +274,4 @@ def monter(nom):
 
 
 if __name__ == "__main__":
-    {"preparer": preparer, "monter": monter}[sys.argv[1]](sys.argv[2])
+    {"controler": controler, "preparer": preparer, "monter": monter}[sys.argv[1]](sys.argv[2])

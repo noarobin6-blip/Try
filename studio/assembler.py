@@ -66,15 +66,21 @@ def replique(modele, s):
     entendus = [(nu(w.word), w.start, w.end) for g in segments for w in g.words if nu(w.word)]
     poids = np.cumsum([0] + [len(m) + 2.5 for m in mots])
     debuts = poids[:-1] / poids[-1] * duree
-    accord = difflib.SequenceMatcher(None, [nu(m) for m in mots], [e[0] for e in entendus], autojunk=False)
-    ancres = [(b.a + k, entendus[b.b + k][1]) for b in accord.get_matching_blocks() for k in range(b.size)]
-    if ancres:
-        ix, tx = zip(*([(-0.01, 0.0)] + ancres + [(len(mots), duree)]))
-        debuts = np.interp(np.arange(len(mots)), ix, tx)
+    # alignement lettre à lettre : insensible aux apostrophes et aux petites fautes d'écoute
+    attendu = [(c, i) for i, m in enumerate(mots) for c in nu(m)]
+    entendu = [(c, d + (f - d) * k / len(m)) for m, d, f in entendus for k, c in enumerate(m)]
+    accord = difflib.SequenceMatcher(None, [c for c, _ in attendu], [c for c, _ in entendu], autojunk=False)
+    premiers = {}
+    for bloc in accord.get_matching_blocks():
+        for k in range(bloc.size if bloc.size > 1 else 0):
+            premiers.setdefault(attendu[bloc.a + k][1], entendu[bloc.b + k][1])
+    if premiers:
+        ix, tx = zip(*([(-0.01, 0.0)] + sorted(premiers.items()) + [(len(mots), duree)]))
+        debuts = np.maximum.accumulate(np.interp(np.arange(len(mots)), ix, tx))
     return x, [float(d) for d in debuts], accord.ratio(), " ".join(e[0] for e in entendus)
 
 
-def controler(nom, seuil=0.78):
+def controler(nom, seuil=0.84):
     """Efface les répliques que la reconnaissance vocale ne retrouve pas : elles seront redites."""
     from faster_whisper import WhisperModel
     modele = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=4)
@@ -98,7 +104,7 @@ def preparer(nom):
     vues, repliques, t, sons = [], [], 0.0, []
     for i, (s, plans) in enumerate(zip(h["scenes"], decoupage.HISTOIRES[nom](), strict=True)):
         x, debuts, accord, entendu = replique(modele, s)
-        if accord < 0.8:
+        if accord < 0.84:
             print(f"  à vérifier, réplique {i} ({accord:.2f}) : {s['texte']!r} entendu {entendu!r}", flush=True)
         pause = sum(p.get("pause", 0) for p in plans)
         duree = x.size / SR + 0.2 + pause
@@ -148,7 +154,7 @@ def monter(nom):
         im = cv2.resize(im, (W, H), interpolation=cv2.INTER_LANCZOS4)
         clair = np.clip(im - 0.72, 0, 1)
         halo = cv2.GaussianBlur(cv2.resize(clair, (W // 4, H // 4)), (0, 0), 16) + 0.6 * cv2.GaussianBlur(cv2.resize(clair, (W // 4, H // 4)), (0, 0), 5)
-        return np.clip(im + 1.15 * cv2.resize(halo, (W, H)), 0, 1)
+        return np.clip(im + 0.6 * cv2.resize(halo, (W, H)), 0, 1)
 
     @lru_cache(maxsize=40)
     def perso(i, k):
@@ -303,11 +309,11 @@ def monter(nom):
         if "rayons" in fx:
             petit = np.clip(cv2.resize(im, (W // 6, H // 6), interpolation=cv2.INTER_AREA) - 0.62, 0, 1)
             somme = petit.copy()
-            for q in range(1, 9):
-                z = 1 + 0.055 * q
+            for ecart in range(1, 9):
+                z = 1 + 0.055 * ecart
                 m = np.float32([[z, 0, W / 12 * (1 - z)], [0, z, H * 0.05 * (1 - z)]])
-                somme += cv2.warpAffine(petit, m, (W // 6, H // 6)) * (1 - q / 9)
-            im = im + 0.17 * cv2.resize(cv2.GaussianBlur(somme, (0, 0), 2), (W, H))
+                somme += cv2.warpAffine(petit, m, (W // 6, H // 6)) * (1 - ecart / 9)
+            im = im + 0.065 * cv2.resize(cv2.GaussianBlur(somme, (0, 0), 2), (W, H))
         for x0, y0, r0, v0, ph in poussiere:
             y = (y0 - t * (0.008 + 0.02 * v0)) % 1
             x = (x0 + 0.02 * np.sin(t * 0.7 + ph * 9)) % 1

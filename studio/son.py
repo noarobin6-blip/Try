@@ -58,12 +58,16 @@ def bruitage(effet: str) -> np.ndarray:
     return np.zeros(1)
 
 
-def musique(duree: float) -> np.ndarray:
+def musique(duree: float, ambiance: str = "") -> np.ndarray:
     """Petite boucle sautillante composée ici : aucune question de droits."""
     tempo = 132
     pas = int(SR * 60 / tempo / 2)
     melodie = [72, 0, 76, 79, 0, 76, 74, 0, 72, 0, 77, 81, 0, 77, 76, 74]
     basse = [48, 48, 55, 48, 53, 53, 55, 55]
+    if ambiance == "mystere":  # plus lent, en mineur
+        pas = int(SR * 60 / 84 / 2)
+        melodie = [69, 0, 0, 72, 0, 0, 71, 0, 69, 0, 0, 76, 0, 0, 75, 0]
+        basse = [45, 45, 45, 45, 41, 41, 44, 44]
     boucle = np.zeros(pas * len(melodie), dtype=np.float32)
     t = np.arange(pas) / SR
     for i, note in enumerate(melodie):

@@ -1,0 +1,294 @@
+{
+ "numero": 3,
+ "titre": "Jamais derrière la maire",
+ "ambiance": "mystere",
+ "accroche": [
+  "INTERDIT DE MARCHER",
+  "DERRIÈRE LA MAIRE"
+ ],
+ "legende": "Dans ma ville, il est interdit de marcher derrière la maire. Partie 2 demain. #danscetteville #histoire #mystere #3d #animation",
+ "scenes": [
+  {
+   "decor": "place",
+   "qui": "recit",
+   "persos": [
+    "biquette",
+    "lulu"
+   ],
+   "cadre": "biquette",
+   "texte": "Dans ma ville, il est interdit de marcher derrière la maire.",
+   "effet": "boom",
+   "foule": true,
+   "sobre": true
+  },
+  {
+   "decor": "place",
+   "qui": "recit",
+   "persos": [
+    "biquette"
+   ],
+   "cadre": "biquette",
+   "texte": "Personne ne sait pourquoi. Quand elle tourne, toute la rue tourne avec elle.",
+   "foule": true,
+   "sobre": true
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "gerard",
+    "lulu"
+   ],
+   "cadre": "gerard",
+   "texte": "Gérard le pigeon a essayé une fois. Depuis, il dit seulement bonjour.",
+   "emoji": "🐦",
+   "sobre": true
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "gerard"
+   ],
+   "cadre": "gerard",
+   "texte": "Bonjour, bonjour, bonjour. Toute la journée. À tout le monde.",
+   "effet": "secousse",
+   "sobre": true
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Moi, c'est Lulu. Maman me répète la règle chaque matin.",
+   "sobre": true
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Toujours devant, Lulu. Ou à côté. Jamais derrière.",
+   "effet": "zoom",
+   "emoji": "☝️",
+   "sobre": true
+  },
+  {
+   "decor": "place",
+   "qui": "recit",
+   "persos": [
+    "biquette"
+   ],
+   "cadre": "biquette",
+   "texte": "La mairie a même un règlement écrit. Une seule ligne, en rouge.",
+   "emoji": "📜",
+   "sobre": true
+  },
+  {
+   "decor": "bureau",
+   "qui": "recit",
+   "persos": [
+    "biquette",
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Personne ne l'a jamais demandé pourquoi. Personne, sauf moi.",
+   "sobre": true
+  },
+  {
+   "decor": "place",
+   "qui": "recit",
+   "persos": [
+    "biquette",
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Mercredi, mon ballon a roulé derrière la mairie.",
+   "emoji": "⚽",
+   "sobre": true
+  },
+  {
+   "decor": "place",
+   "qui": "recit",
+   "persos": [
+    "biquette"
+   ],
+   "cadre": "biquette",
+   "texte": "Et la maire était là, de dos, immobile.",
+   "effet": "zoom",
+   "dos": [
+    "biquette"
+   ],
+   "fige": true,
+   "sobre": true
+  },
+  {
+   "decor": "place",
+   "qui": "recit",
+   "persos": [
+    "biquette",
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Je devais fermer les yeux et reculer. Je me suis approchée.",
+   "emoji": "😬",
+   "sobre": true
+  },
+  {
+   "decor": "place",
+   "qui": "recit",
+   "persos": [
+    "biquette"
+   ],
+   "cadre": "biquette",
+   "texte": "Dans son dos, il y avait une grosse clé dorée.",
+   "effet": "boom",
+   "dos": [
+    "biquette"
+   ],
+   "cle": true,
+   "emoji": "🔑",
+   "sobre": true
+  },
+  {
+   "decor": "place_nuit",
+   "qui": "recit",
+   "persos": [
+    "biquette"
+   ],
+   "cadre": "biquette",
+   "texte": "Une clé qui tournait de moins en moins vite.",
+   "dos": [
+    "biquette"
+   ],
+   "cle": true,
+   "sobre": true
+  },
+  {
+   "decor": "place_nuit",
+   "qui": "recit",
+   "persos": [
+    "biquette"
+   ],
+   "cadre": "biquette",
+   "texte": "Puis elle s'est arrêtée.",
+   "effet": "boom",
+   "dos": [
+    "biquette"
+   ],
+   "cle": true,
+   "fige": true,
+   "sobre": true
+  },
+  {
+   "decor": "place_nuit",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Et toute la ville s'est arrêtée avec elle.",
+   "effet": "zoom",
+   "foule": true,
+   "fige": true,
+   "emoji": "😨",
+   "sobre": true
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "jeanmi",
+    "lulu"
+   ],
+   "cadre": "jeanmi",
+   "texte": "Le boulanger, les voisins, le chien. Plus personne ne bougeait.",
+   "fige": true,
+   "sobre": true
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Sauf moi.",
+   "effet": "zoom",
+   "emoji": "👀",
+   "sobre": true
+  },
+  {
+   "decor": "place_nuit",
+   "qui": "recit",
+   "persos": [
+    "biquette",
+    "lulu"
+   ],
+   "cadre": "biquette",
+   "texte": "J'ai attrapé la clé et j'ai tourné de toutes mes forces.",
+   "effet": "secousse",
+   "dos": [
+    "biquette"
+   ],
+   "cle": true,
+   "sobre": true
+  },
+  {
+   "decor": "place",
+   "qui": "recit",
+   "persos": [
+    "biquette",
+    "lulu"
+   ],
+   "cadre": "biquette",
+   "texte": "La ville est repartie. La maire m'a regardée et elle a murmuré.",
+   "sobre": true
+  },
+  {
+   "decor": "bureau",
+   "qui": "recit",
+   "persos": [
+    "biquette"
+   ],
+   "cadre": "biquette",
+   "texte": "Tu n'aurais pas dû pouvoir bouger.",
+   "effet": "zoom",
+   "emoji": "🤫",
+   "sobre": true
+  },
+  {
+   "decor": "bureau",
+   "qui": "recit",
+   "persos": [
+    "biquette",
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Le soir, maman m'a coiffée, et j'ai senti ses doigts s'arrêter dans mon dos.",
+   "dos": [
+    "lulu"
+   ],
+   "sobre": true
+  },
+  {
+   "decor": "place_nuit",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Sur le mien, il n'y a pas de clé. Juste le trou pour en mettre une. Partie deux demain.",
+   "effet": "boom",
+   "dos": [
+    "lulu"
+   ],
+   "emoji": "👇",
+   "sobre": true
+  }
+ ]
+}

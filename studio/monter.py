@@ -53,7 +53,7 @@ def preparer(episode: dict, bible: dict) -> tuple[list, np.ndarray]:
         debut += duree
     total = debut + 0.6
     piste = np.zeros(int(total * son.SR) + son.SR, dtype=np.float32)
-    piste[: int(total * son.SR)] += 0.09 * son.musique(total)
+    piste[: int(total * son.SR)] += 0.09 * son.musique(total, episode.get("ambiance", ""))
     for s in scenes:
         i = int(s["debut"] * son.SR)
         for x, decalage in ((son.bruitage(s.get("effet", "")), 0), (s["audio"] * 0.95, int(0.1 * son.SR))):
@@ -121,8 +121,10 @@ def etats_3d(scenes: list, total: float) -> list[dict]:
         i = int(max(t - 0.1, 0) * son.SR)
         morceau = s["audio"][i: i + son.SR // IPS]
         niveau = min(float(np.sqrt(np.mean(morceau ** 2))) * 5, 1.0) if morceau.size else 0.0
-        etats.append({"scene": k, "decor": s["decor"], "persos": s["persos"], "qui": s["qui"],
-                      "effet": s.get("effet", ""), "foule": bool(s.get("foule")), "t": t, "temps": temps,
+        etats.append({"sobre": s.get("sobre", False), "scene": k, "decor": s["decor"], "persos": s["persos"], "qui": s["qui"],
+                      "effet": s.get("effet", ""), "foule": bool(s.get("foule")), "tailles": s.get("tailles", {}),
+                      "cadre": s.get("cadre", ""), "dos": s.get("dos", []), "cle": bool(s.get("cle")),
+                      "fige": bool(s.get("fige")), "t": t, "temps": temps,
                       "u": min((t - plan * longueur) / longueur, 1.0), "niveau": niveau,
                       "plan": PLANS[(rang_plan + plan) % len(PLANS)]})
     return etats
@@ -137,7 +139,10 @@ def habiller(cadre: Image.Image, scene: dict, etat: dict, total: float, episode:
     if temps < 2.3:
         grossi = int(96 * (1 + 0.25 * max(0, 1 - temps / 0.25)))
         for rang, ligne in enumerate(episode["accroche"]):
-            d.text((540, 330 + rang * 125), ligne, font=police(grossi), anchor="mm",
+            corps = grossi
+            while d.textlength(ligne, font=police(corps)) > 960:
+                corps -= 4
+            d.text((540, 330 + rang * 125), ligne, font=police(corps), anchor="mm",
                    fill="#ffe81f" if rang else "#ffffff", stroke_width=14, stroke_fill="#d0105a")
     else:
         texte = f"{bible['serie'].upper()} · ÉP. {episode['numero']}"

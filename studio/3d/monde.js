@@ -59,6 +59,22 @@ function membre(parent, w, h, d, c, x, y, bout) {
   return pivot;
 }
 const FABRIQUES = {
+  lulu() {
+    const g = new THREE.Group(), corps = new THREE.Group(), tete = new THREE.Group();
+    const jambes = [-0.22, 0.22].map((x) => membre(g, 0.32, 0.65, 0.34, '#2449c9', x, 0.8, '#e8323c'));
+    bloc(corps, 0.9, 0.95, 0.55, '#ffd23f', 0, 1.25);
+    const bras = [-0.6, 0.6].map((x) => membre(corps, 0.24, 0.8, 0.3, '#ffd23f', x, 1.65, '#ffcf9e'));
+    bloc(tete, 1.15, 1.05, 0.95, '#ffcf9e', 0, 0.5);
+    bloc(tete, 1.25, 0.35, 1.05, '#7a3d1d', 0, 1.1);
+    bloc(tete, 1.25, 0.8, 0.2, '#7a3d1d', 0, 0.6, -0.55);
+    bloc(tete, 0.4, 0.4, 0.4, '#7a3d1d', 0.55, 1.35, 0);
+    const yeux = visage(tete, 0.5, 0.26, 0.6, 0.32);
+    const bouche = bloc(tete, 0.3, 0.07, 0.05, '#5a1030', 0, 0.22, 0.5);
+    tete.position.y = 1.72;
+    corps.add(tete);
+    g.add(corps);
+    return { g, corps, tete, bras, jambes, bouche, yeux, haut: 3.0, visee: 2.2 };
+  },
   biquette() {
     const g = new THREE.Group(), corps = new THREE.Group(), tete = new THREE.Group();
     const jambes = [-0.3, 0.3].map((x) => membre(g, 0.42, 0.8, 0.42, '#2a2140', x, 0.95, '#1c1420'));
@@ -80,9 +96,15 @@ const FABRIQUES = {
     bloc(tete, 0.25, 0.4, 0.2, '#fffaf3', 0, -0.2, 0.55);
     const bouche = bloc(tete, 0.34, 0.07, 0.06, '#5a1030', 0, 0.14, 0.8);
     tete.position.y = 2.22;
+    const cle = new THREE.Group();
+    bloc(cle, 0.18, 0.18, 0.7, '#ffcf33', 0, 0, -0.35);
+    [-0.34, 0.34].forEach((x) => bloc(cle, 0.5, 0.62, 0.16, '#ffcf33', x, 0, -0.78));
+    cle.position.set(0, 1.7, -0.35);
+    cle.visible = false;
+    corps.add(cle);
     corps.add(tete);
     g.add(corps);
-    return { g, corps, tete, bras, jambes, bouche, haut: 4.0, visee: 2.9 };
+    return { cle, g, corps, tete, bras, jambes, bouche, haut: 4.0, visee: 2.9 };
   },
   jeanmi() {
     const g = new THREE.Group(), corps = new THREE.Group(), tete = new THREE.Group();
@@ -215,6 +237,12 @@ function monde(nom) {
 }
 
 /* ---------- mise en scène ---------- */
+/* Un personnage peut grandir pendant une scène : tailles = {nom: [avant, après]}. */
+function taille(e, nom) {
+  const [de, a] = (e.tailles && e.tailles[nom]) || [1, 1];
+  const p = Math.min(e.t / 0.6, 1);
+  return de + (a - de) * p * p * (3 - 2 * p);
+}
 window.rendre = (e) => {
   const { s, acteurs, foule, confettis } = monde(e.decor);
   const places = [[], [0], [-1.25, 1.25], [-2.1, 0, 2.1]][e.persos.length];
@@ -223,8 +251,11 @@ window.rendre = (e) => {
     a.g.visible = rang >= 0;
     if (rang < 0) continue;
     const parle = nom === e.qui, n = parle ? e.niveau : 0, t = e.t;
+    a.g.scale.setScalar(taille(e, nom));
     a.g.position.set(places[rang], parle ? Math.abs(Math.sin(t * 9)) * n * 0.35 : 0, parle ? 0.3 : 0);
-    a.g.rotation.y = -places[rang] * 0.17;
+    const dos = e.dos.includes(nom);
+    a.g.rotation.y = dos ? Math.PI - 0.35 : -places[rang] * 0.17;
+    if (a.cle) { a.cle.visible = e.cle; a.cle.rotation.z = e.fige ? 0.6 : e.temps * 2.5; }
     a.corps.rotation.z = parle ? Math.sin(t * 7) * 0.06 : Math.sin(t * 2 + rang) * 0.025;
     a.tete.rotation.set(parle ? Math.sin(t * 8) * n * 0.18 : 0, parle ? 0 : -places[rang] * 0.25, 0);
     a.bras.forEach((b, i) => {
@@ -237,18 +268,19 @@ window.rendre = (e) => {
   }
   foule.forEach((f, i) => {
     f.p.visible = e.foule;
-    f.p.position.y = Math.abs(Math.sin(e.temps * 7 + i)) * 0.5;
-    f.p.rotation.y = Math.sin(e.temps * 3 + i) * 0.6;
+    const h = e.fige ? 0 : e.temps;
+    f.p.position.y = Math.abs(Math.sin(h * 7)) * 0.5;
+    f.p.rotation.y = Math.sin(h * 3 + i) * 0.6;
     f.bras.forEach((b, j) => { b.rotation.z = (j ? 1 : -1) * (2.3 + Math.sin(e.temps * 9 + i) * 0.5); });
   });
   confettis.forEach((c, i) => {
-    c.visible = e.foule;
+    c.visible = e.foule && !e.fige && !e.sobre;
     c.position.set(((i * 53) % 90) / 10 - 4.5, 7.5 - ((e.temps * (1.3 + (i % 5) * 0.2) + i * 0.37) % 7.5), ((i * 29) % 50) / 10 - 2);
     c.rotation.set(e.temps * 3 + i, e.temps * 2, i);
   });
 
-  const i = e.persos.indexOf(e.qui);
-  const a = i >= 0 ? acteurs[e.qui] : null;
+  const cible = e.cadre || e.qui;
+  const a = e.persos.includes(cible) ? acteurs[cible] : null;
   const cx = a ? a.g.position.x : 0;
   const large = e.persos.length === 3 ? 13.5 : e.persos.length === 2 ? 11.5 : 9.5;
   const u = e.u; /* avancée dans le plan, 0 → 1 */
@@ -260,6 +292,9 @@ window.rendre = (e) => {
   else if (e.plan === 'cote') { pos = [cx - 4.5 + 2 * u, a.visee + 1.4, 7.5]; vise = [cx * 0.7, a.visee - 0.7, 0]; }
   else { pos = [1.2 - 2.4 * u, 4.1, large - 0.8 * u]; vise = [0, 2.2, 0]; }
   if (e.effet === 'secousse' && e.t < 0.5) { pos[0] += Math.sin(e.t * 90) * 0.18; pos[1] += Math.cos(e.t * 70) * 0.14; }
+  /* la caméra recule et monte avec le plus grand */
+  const k = a && (e.plan === 'gros' || e.plan === 'contre') && e.persos.length < 3 ? taille(e, e.qui) : Math.max(1, ...e.persos.map((n) => taille(e, n)));
+  if (a && k !== 1) { pos = pos.map((v) => v * k); vise = vise.map((v) => v * k); }
   camera.fov = 46 - (e.effet === 'zoom' || e.effet === 'boom' ? 12 * Math.max(0, 1 - e.t / 0.5) : 0);
   camera.updateProjectionMatrix();
   camera.position.set(...pos);

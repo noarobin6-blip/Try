@@ -1,9 +1,10 @@
 # Routine quotidienne de l'agent
 
-Rythme demandé : **3 vidéos par jour**, sans dépense. Objectif : des vidéos de qualité, puis apprendre de leurs chiffres.
-Trois vidéos = trois règles, héros et structures différents. Publication : **automatique, sans relecture** pour les histoires fictives (autorisation donnée par la personne propriétaire).
+Rythme demandé : **6 vidéos par jour**, sans dépense. Objectif : des vidéos de qualité, puis apprendre de leurs chiffres.
+Six vidéos = six règles, héros et structures différents. Produire et programmer une par une : si la limite d'utilisation coupe la tâche, les vidéos déjà faites partent quand même.
+Publication : **automatique, sans relecture** pour les histoires fictives (autorisation donnée par la personne propriétaire).
 Personnes réelles, politique, sujet sensible : brouillon seulement, attendre son accord.
-Créneaux de départ : 12 h, 18 h, 21 h (à ajuster selon les chiffres).
+Créneaux de départ : 8 h, 12 h, 15 h, 18 h, 20 h, 22 h (à ajuster selon les chiffres).
 Calcul : rendu `studio/monter.py` (gratuit) tant que Kaggle refuse le compte ; Modal seulement dans le crédit offert.
 
 1. **Chiffres.** Lire dans Metricool les vues, la rétention et les abonnés des vidéos publiées. Les noter dans `suivi/journal.md`.

@@ -61,3 +61,17 @@ Publication : Metricool gratuit plafonne à 20 publications par mois. À 3 par j
 gratuits de TikTok et de YouTube.
 Risque de monétisation : 3 vidéos quasi identiques par jour peuvent être jugées « produites en série ».
 Varier règles, héros et structure.
+
+## Référence à dépasser : @cityofmoussa (relevé du 27/12/2026)
+TikTok, 10 dernières vidéos : 125 k à 1,9 M de vues. YouTube « moussa » : 71 k abonnés, plusieurs Shorts > 1 M.
+- **La série change d'échelle** : histoires isolées 125 k à 300 k ; « 7 serrures » partie 1 : 1,9 M, puis 870 k, 755 k, 480 k.
+- Durées : 2 min 20 pour les histoires, 3 à 9 min pour la série.
+- Structure vue (2 vidéos) : « Dans ce monde, à 12 ans… » · « Moi, c'est Moussa » et sa faiblesse · mentor et leçon ·
+  indice planté (grain de beauté) · combat perdu · l'indice retourne l'histoire · la leçon du mentor fait gagner ·
+  question personnelle au spectateur (« Et toi, t'as gagné ? »).
+- Titre de publication : une phrase de menace + nom et numéro de la série + « Regarde bien… » (invite à revoir).
+- Image : combats façon anime, effets d'impact, pouvoirs lumineux, décors variés, plan toutes les 2 à 3 s.
+
+À reprendre : série numérotée, héros fixe, indice planté, question finale.
+À ne pas reprendre : ses histoires, ses personnages, les univers de mangas existants.
+Notre retard : effets de combat, variété des décors, voix jouée par personnage, durée.

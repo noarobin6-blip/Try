@@ -20,6 +20,10 @@ REFS = RACINE / "univers" / "voix"
 CACHE = RACINE / "studio" / "modeles" / "cache"
 
 PERSONNAGES = {  # texte de l'extrait modèle, description de la voix
+    "compteur": ("Un. Deux. Trois. Quatre. Je compte les enfants, toutes les nuits, depuis très longtemps.",
+                 "Voix d'un géant très ancien, extrêmement grave, caverneuse, lente et rauque, presque un murmure, inquiétante."),
+    "lili": ("Attends-moi ! Moi aussi je veux jouer avec vous !",
+             "Voix d'une toute petite fille française de six ans, adorable, têtue et courageuse, très naturelle."),
     "raconteur": ("Attends, attends, je t'explique ! Dans ma ville, personne n'a le droit de se retourner. Et devine quoi ? Moi, je me suis retourné !",
                   "Voix d'un jeune homme français de vingt-deux ans, vive, énergique et complice, qui raconte une histoire incroyable à ses potes, débit rapide, intonations très expressives, suspense, sourire dans la voix, très naturelle."),
     "raconteur2": ("Attends, attends, je t'explique ! Dans ma ville, personne n'a le droit de se retourner. Et devine quoi ? Moi, je me suis retourné !",

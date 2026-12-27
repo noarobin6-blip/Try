@@ -296,4 +296,40 @@ def gomme():
     ]
 
 
-HISTOIRES = {"gomme": gomme, "couleurs": couleurs, "pardon": pardon, "chaise": chaise}
+def treize():
+    """Conte illustré : chaque plan est un dessin (histoires/treize_images.json), animé ou mis en relief au montage."""
+    def D(img, part=1.0, mv="avant", pause=0, **fx):
+        return {"img": img, "part": part, "mv": mv, "pause": pause, "fx": fx}
+    return [
+        [D("p00a", 1.5, secousse=22), D("p00b", 1.1, "arriere"), D("p00c", 1.0)],
+        [D("p01a", 1.0), D("p01b", 1.3)],
+        [D("p02a", 1.0), D("p02b", 1.0, secousse=34)],
+        [D("p03a", 1.3, "arriere"), D("p03b", 1.2), D("p03c", 1.3, secousse=12)],
+        [D("p04a", pause=0.5, secousse=20)],
+        [D("p05a", 1.3), D("p05b", 1.3)],
+        [D("p06a", 1.0), D("p06b", 1.0)],
+        [D("p07a", 1.0), D("p07b", 1.0), D("p07c", 1.0, secousse=10)],
+        [D("p08a")],
+        [D("p09a", pause=0.35)],
+        [D("p10a", 1.1), D("p10b", 1.0)],
+        [D("p11a", 1.2), D("p11b", 1.2, secousse=16), D("p11c", 1.0)],
+        [D("p12a", 1.1), D("p12b", 0.9), D("p12c", 1.0, "arriere")],
+        [D("p13a", 1.0), D("p13b", 1.0)],
+        [D("p14a", 1.0), D("p14b", 1.2, "arriere")],
+        [D("p15a", pause=0.9, secousse=8)],
+        [D("p16a", 1.2), D("p16b", 1.1), D("p16c", 1.2)],
+        [D("p17a", 1.2), D("p17b", 1.0)],
+        [D("p18a", pause=0.2)],
+        [D("p19a", secousse=16)],
+        [D("p20a", 1.0), D("p20b", 1.0), D("p20c", 0.9)],
+        [D("p21a", 1.2), D("p21b", 1.1)],
+        [D("p22a", pause=0.3)],
+        [D("p23a", 1.0), D("p23b", 1.3)],
+        [D("p24a", pause=0.8)],
+        [D("p25a", 1.2), D("p25b", 1.4, "arriere")],
+        [D("p26a", 1.0), D("p26b", 1.1)],
+        [D("p27a", 1.0), D("p27b", 1.4, secousse=18)],
+    ]
+
+
+HISTOIRES = {"treize": treize, "gomme": gomme, "couleurs": couleurs, "pardon": pardon, "chaise": chaise}

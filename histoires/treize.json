@@ -1,0 +1,124 @@
+{
+ "titre": "Le treizième",
+ "accroche": [
+  "UN DE NOUS",
+  "N'EXISTE PAS"
+ ],
+ "accroche_y": 200,
+ "legende": "Hier, on était douze. Ce matin, on est treize. Tu l'as trouvé avant la fin ? Regarde bien la neige… #histoire #animation #mystere #loupgarou #contenoir",
+ "ambiance": "rythme",
+ "scenes": [
+  {
+   "voix": "raconteur",
+   "texte": "Hier soir, on était douze enfants dans le village. Ce matin, on est treize. Et personne ne sait lequel est en trop."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "On se connaît tous depuis la maternelle. On a des souvenirs avec les treize. Sauf que l'un de nous n'existait pas hier."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Et c'est grave. Parce que chaque nuit, à minuit, le Compteur passe."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Il fait dix mètres de haut. Il ne parle jamais. Il compte les enfants du bout du doigt. Et il en faut douze. Pas onze. Pas treize. Douze."
+  },
+  {
+   "voix": "compteur",
+   "texte": "Treize."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "C'était la première fois qu'on entendait sa voix. Et dans la neige, il a écrit : demain, je reprends celui qui est en trop. Si vous vous trompez, je prends tout le monde."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Moi, c'est Nino. Onze ans. Et je vous jure que c'est pas moi."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "On s'est enfermés dans l'école. C'était un Loup-Garou géant. Sauf que là, celui qui perd, il perd vraiment."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Suspect numéro un, Timéo. Il répond toujours la même phrase. Un vrai PNJ."
+  },
+  {
+   "voix": "garcon",
+   "texte": "Il fait froid, hein ?"
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Mais sa mère a gardé toutes ses dents de lait dans une boîte. Donc Timéo existe. Bizarre, mais il existe."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Suspect numéro deux, Jade. Elle a une cicatrice au genou. Moi, je me souviens l'avoir poussée du vélo. Elle, elle dit qu'elle est tombée toute seule."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "On a tout vérifié. Treize enfants. Mais douze manteaux. Douze photos. Et douze paires de traces dans la neige."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Et là, j'ai remarqué un truc. Depuis ce matin, personne n'avait prononcé mon prénom."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Je me suis retourné. Dans la neige, il y avait les pas de tout le monde. Sauf les miens."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "C'était moi."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Et d'un coup, je me suis souvenu. J'habitais ici, il y a cent ans. Un soir, on jouait à cache-cache. J'avais trouvé la meilleure cachette du monde. Et personne n'est jamais venu me chercher."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Minuit moins une. J'ai ouvert la porte. J'allais y aller tout seul. Et une petite main a attrapé la mienne. Lili. Six ans."
+  },
+  {
+   "voix": "lili",
+   "texte": "T'as pas le droit de partir. On n'a pas fini la partie."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Minuit. Même la neige s'est arrêtée de tomber. Il était là."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Il s'est penché. Et il a compté. Un. Deux. Trois. Quatre. Dix. Onze."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Son doigt s'est arrêté devant le dernier manteau. Un manteau un peu trop grand. Un peu trop bossu. Avec quatre bottes qui dépassaient."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Deux enfants. Un seul manteau."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Il s'est approché. Si près que je voyais les traits gravés sur son visage. Un trait pour chaque enfant que tout le monde avait oublié."
+  },
+  {
+   "voix": "compteur",
+   "texte": "Douze."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Et il a souri. Pas comme avant. Un vrai sourire. Je crois qu'il savait. Je crois que lui non plus, personne n'est jamais venu le chercher."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Depuis, chaque soir, à minuit, on est treize. Dans douze manteaux."
+  },
+  {
+   "voix": "raconteur",
+   "texte": "Mais ce matin, la maîtresse a refait l'appel. Et cette fois, elle a compté quatorze."
+  }
+ ]
+}

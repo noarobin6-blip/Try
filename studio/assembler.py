@@ -27,11 +27,13 @@ import decoupage  # noqa: E402
 import voix_qwen  # noqa: E402
 
 SR, IPS, W, H = bande.SR, 30, 1080, 1920
-VITESSE = {"raconteur": 1.12, "raconteur2": 1.12, "conteur": 1.14, "papi": 1.0, "odette": 1.0, "victor": 1.05, "lulu": 1.0, "maman": 1.0, "garcon": 1.05, "fille": 1.05}
+VITESSE = {"compteur": 1.0, "lili": 1.0, "raconteur": 1.12, "raconteur2": 1.12, "conteur": 1.14, "papi": 1.0, "odette": 1.0, "victor": 1.05, "lulu": 1.0, "maman": 1.0, "garcon": 1.05, "fille": 1.05}
 CACHE_VUES = RACINE / "sorties/cache_vues"
 MONTEURS = 3  # morceaux montés en parallèle
 # climat musical à partir de chaque réplique
-CLIMATS = {"gomme": [(0, "danger"), (1, "vif"), (4, "danger"), (6, "vif"), (8, "enquete"), (13, "tension"), (14, "vide"), (17, "tendre"), (18, "tension"),
+CLIMATS = {"treize": [(0, "danger"), (1, "vif"), (2, "danger"), (4, "vide"), (5, "danger"), (6, "vif"), (8, "enquete"), (12, "enquete"), (13, "tension"), (15, "vide"),
+                      (16, "tendre"), (17, "tension"), (18, "vide"), (19, "danger"), (20, "tension"), (22, "vide"), (23, "tension"), (24, "vide"), (25, "tendre"), (26, "triomphe"), (27, "danger")],
+           "gomme": [(0, "danger"), (1, "vif"), (4, "danger"), (6, "vif"), (8, "enquete"), (13, "tension"), (14, "vide"), (17, "tendre"), (18, "tension"),
                      (22, "vide"), (24, "triomphe"), (25, "tendre"), (26, "enquete"), (28, "tendre"), (31, "vif"), (32, "triomphe"), (34, "fin")]}
 
 
@@ -42,6 +44,12 @@ def cle_vue(v):
 
 
 SONS = {  # n° de réplique : bruitages (nom, position 0-1 dans la réplique, gain)
+    "treize": {0: [("grondement", 0, .9), ("boum", 0, 1), ("boum", .62, .8)], 1: [("souffle", 0, .7), ("montee", .5, .8)], 2: [("cloche", .1, 1), ("boum", .52, 1), ("grondement", .5, 1)],
+               3: [("boum", .02, .7), ("boum", .72, .6), ("boum", .82, .7), ("boum", .92, .9)], 4: [("grondement", 0, 1), ("boum", 0, 1)], 5: [("gommage", .15, .5), ("coeur", .7, .8)],
+               6: [("souffle", 0, .7)], 7: [("toc", .1, .6), ("montee", .45, .8), ("boum", .8, .8)], 8: [("souffle", 0, .8), ("jeu", .75, 1)], 10: [("verre", .45, .8)], 11: [("souffle", 0, .8), ("boum", .5, .8)],
+               12: [("souffle", 0, .7), ("souffle", .35, .7), ("souffle", .65, .7)], 13: [("coeur", .3, .8)], 14: [("montee", .3, 1)], 15: [("boum", 0, 1), ("coeur", .3, 1)], 16: [("eclat", .12, .5), ("souffle", .75, .8)],
+               17: [("toc", .12, .6), ("souffle", .2, 1), ("coeur", .55, .6)], 19: [("cloche", 0, 1), ("boum", .75, 1)], 20: [("boum", k, .7) for k in (.45, .55, .65, .75, .85, .95)], 21: [("boum", .02, .9), ("coeur", .45, .9)],
+               22: [("coeur", 0, 1)], 23: [("grondement", 0, .8), ("montee", .5, .8)], 24: [("boum", 0, 1), ("grondement", 0, .8)], 25: [("eclat", .2, .7)], 26: [("eclat", 0, .8)], 27: [("souffle", 0, .7), ("montee", .45, 1), ("boum", .97, 1)]},
     "gomme": {0: [("grondement", 0, 1), ("boum", 0, 1), ("boum", .42, .9), ("coeur", .75, .8)], 1: [("eclat", .55, .8)], 2: [("eclat", .5, .9)], 3: [("montee", .05, .7), ("jeu", .55, 1)],
               4: [("grondement", 0, .9), ("boum", .02, .9), ("gommage", .4, 1), ("gommage", .72, 1)], 5: [("souffle", .02, .8)], 6: [("souffle", 0, .8), ("eclat", .7, .6)],
               8: [("montee", .1, .9), ("boum", .84, 1)], 10: [("boum", .3, .8), ("jeu", .55, 1)], 11: [("souffle", 0, .8)], 12: [("souffle", .25, .8), ("boum", .72, .8)],
@@ -143,7 +151,7 @@ def preparer(nom):
         u = t
         for p in plans:
             d = duree * p["part"] / total
-            vues.append({**p, "debut": u, "duree": d, "replique": i, "cle": cle_vue(p)})
+            vues.append({**p, "debut": u, "duree": d, "replique": i, **({} if "img" in p else {"cle": cle_vue(p)})})
             u += d
         repliques.append({"debut": t, "duree": duree, "voix": x.size / SR, "mots": s["texte"].split(), "instants": debuts})
         sons.append(x)
@@ -418,7 +426,8 @@ def monter_morceau(nom, morceau):
 
 def monter(nom):
     dossier = RACINE / "sorties/histoires" / nom
-    taches = [subprocess.Popen([sys.executable, __file__, "morceau", nom, str(k)]) for k in range(MONTEURS)]
+    script = str(RACINE / "studio/conte.py") if "img" in json.loads((dossier / "plan.json").read_text())["vues"][0] else __file__
+    taches = [subprocess.Popen([sys.executable, script, "morceau", nom, str(k)]) for k in range(MONTEURS)]
     if any([q.wait() for q in taches]):
         raise SystemExit("un morceau a échoué")
     (dossier / "morceaux.txt").write_text("".join(f"file morceau{k}.mp4\n" for k in range(MONTEURS)))

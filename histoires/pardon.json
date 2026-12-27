@@ -9,7 +9,7 @@
  "scenes": [
   {
    "voix": "conteur",
-   "texte": "Dans ma ville, chaque fois que tu dis pardon, tu donnes une pièce d'or."
+   "texte": "Dans ma ville, chaque fois que tu dis pardon, tu donnes une pièce d'or. Et moi, je suis la fille la plus maladroite de la ville."
   },
   {
    "voix": "conteur",
@@ -37,7 +37,7 @@
   },
   {
    "voix": "conteur",
-   "texte": "Moi, c'est Zoé. Et je suis la fille la plus maladroite de la ville."
+   "texte": "Moi, c'est Zoé. J'ai neuf ans. Et je dois déjà quatre cents pièces."
   },
   {
    "voix": "conteur",

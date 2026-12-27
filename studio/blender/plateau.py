@@ -735,6 +735,32 @@ liseré.size = 1.6
 o_lis = bpy.data.objects.new("lisere", liseré)
 scene.collection.objects.link(o_lis)
 _objets = {}
+PROFONDEUR = bpy.data.materials.new("profondeur")  # gris = 1 / distance à la caméra
+PROFONDEUR.use_nodes = True
+_nt = PROFONDEUR.node_tree
+_nt.nodes.clear()
+_cam, _inv, _em, _out = (_nt.nodes.new(q) for q in ("ShaderNodeCameraData", "ShaderNodeMath", "ShaderNodeEmission", "ShaderNodeOutputMaterial"))
+_inv.operation = "DIVIDE"
+_inv.inputs[0].default_value = 1.0
+_nt.links.new(_cam.outputs["View Z Depth"], _inv.inputs[1])
+_nt.links.new(_inv.outputs[0], _em.inputs["Color"])
+_nt.links.new(_em.outputs[0], _out.inputs["Surface"])
+
+
+def rendre_profondeur(chemin):
+    couche, vs = bpy.context.view_layer, scene.view_settings
+    garde = vs.view_transform, vs.look, vs.exposure, scene.world, scene.cycles.samples
+    couche.material_override = PROFONDEUR
+    vs.view_transform, vs.look, vs.exposure, scene.world = "Raw", "None", 0, None
+    scene.cycles.samples, scene.cycles.use_denoising, cam.dof.use_dof = 1, False, False
+    r.resolution_percentage, r.image_settings.color_mode, r.image_settings.color_depth = 50, "BW", "16"
+    r.filepath = chemin
+    bpy.ops.render.render(write_still=True)
+    r.image_settings.color_mode, r.image_settings.color_depth = "RGBA", "8"
+    couche.material_override = None
+    scene.cycles.use_denoising, cam.dof.use_dof = True, True
+    vs.view_transform, vs.look, vs.exposure, scene.world, scene.cycles.samples = garde
+
 
 
 def cadrage(v):
@@ -849,8 +875,9 @@ def rendre(i, v):
     scene.cycles.adaptive_threshold = 0.04
     r.filepath = os.path.join(DOSSIER, f"v{i:03d}.png")
     bpy.ops.render.render(write_still=True)
+    rendre_profondeur(os.path.join(DOSSIER, f"v{i:03d}_z.png"))
     t1 = time.time()
-    infos = {"n": n, "boucle": boucle, "cadence": CADENCE, "duree": duree}
+    infos = {"n": n, "boucle": boucle, "cadence": CADENCE, "duree": duree, "distance": (Vector(cible) - Vector(pos)).length, "focale": foc}
     if n:
         for o, h in zip(corps, caches):
             o.visible_camera, o.hide_render = True, h

@@ -81,3 +81,14 @@ https://vm.tiktok.com/ZGdVBDmXm/ — maquette de ville la nuit, vue en plongée,
 Codes : règle à enjeu vital dès la première phrase · « Moi, je m'appelle… » · un objet concret (casserole et cuillère) ·
 un détail visible dès la première image qui devient la clé (le sans-abri) · retournement émouvant · dénouement ·
 message dans la vie réelle avec chiffres sourcés et numéro utile · narration calme, musique douce, plans lents (2 à 4 s).
+
+## @lyvo.raconte (10 dernières vidéos, 27/12/2026) : 5 k à 3,9 M de vues
+Meilleure : « la mer monte d'un étage chaque année » (130 s, 3,9 M). Transcription lue.
+- 2e phrase = danger personnel et immédiat : « et cette année, c'est mon étage qui coule ».
+- Chiffres précis partout (300 étages, 312 euros, 601e) ; un puissant qui profite ; un proche fragile à protéger.
+- Deux indices semés tôt (le phare jamais mouillé, « c'est la mer qui ronfle ») ; le héros **prouve** (une ligne rouge) ; le monde se retourne.
+- Dernière phrase = second retournement qui relit le premier indice et ouvre une suite.
+- Une suite (« partie 2 ») y est moins vue que la première : 648 k contre 3,9 M.
+## Moussa City, enregistrement d'écran (7 s)
+Un plan toutes les 1,8 s environ ; caméra toujours en mouvement ; **un objet spectaculaire par plan** (cerf d'étoiles, porte lumineuse,
+serrure géante) ; matières riches, particules, profondeur ; sous-titres blancs, 2 à 4 mots.

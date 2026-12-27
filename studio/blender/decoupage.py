@@ -34,7 +34,8 @@ def couleurs():
     noe = lambda anim="assis", hum="content", **k: P("noe", D, 1.0, -62, anim, hum, **k)
     return [
         [V("rue", "matin", [0.7, -2.6, 1.7, -0.75, 3.0, 1.35, 31], P("h3", 0.45, 2.3, 8, "calme", "triste", gris=[0, 0.6]), odette(), part=1.1),
-         V("rue", "matin", "gros:h3", P("h3", 0.45, 2.3, 8, "calme", "triste", gris=[0.5, 1]))],
+         V("rue", "matin", "gros:h3", P("h3", 0.45, 2.3, 8, "calme", "triste", gris=[0.4, 1]), part=0.8),
+         V("cuisine", "matin", "plongee:noe", P("noe", 0, 0.8, 0, "mains", "surpris", gris=[0.1, 0.6]), part=1.3)],
         [V("rue", "matin", "plongee:h1", P("h1", 0.2, 2.0, 0, "mains", "surpris", gris=0.45)),
          V("rue", "matin", "tresgros:h1", P("h1", 0.2, 2.0, 0, "calme", "triste", gris=[0.4, 0.8])),
          V("rue", "soir", [0, -3.4, 1.0, 0, 2.0, 1.5, 34], P("h1", 0, 2.0, 0, "baisse", "triste", gris=1), mv="arriere")],
@@ -95,7 +96,9 @@ def pardon():
     return [
         [V("rue", "jour", [0, -3.0, 1.6, 0, 2.2, 1.35, 33], P("h4", -0.7, 2.2, 50, "parle", "triste"), P("h2", 0.7, 2.2, -50, "calme", "content"),
            objets=[piece_vole(-0.45, 1.9, 1.0, 0.45, 1.9, 1.0, 0.9)], part=1.3),
-         V("rue", "jour", "gros:h4", P("h4", -0.7, 2.2, 20, "baisse", "triste"), part=0.8)],
+         V("rue", "jour", "gros:h4", P("h4", -0.7, 2.2, 20, "baisse", "triste"), part=0.6),
+         V("rue", "jour", [0.2, -2.6, 1.1, 0, 2.0, 0.95, 36], P("zoe", -0.6, 2.0, 60, "trebuche", "surpris", vers=[0.15, 1.8]), P("h7", 0.75, 2.2, -60, "calme", "surpris"),
+           objets=[piece_vole(-0.1, 1.6, 0.8, 0.7, 1.8, 1.0, 0.7)], part=1.2)],
         [V("rue", "jour", [0.2, -1.7, 1.25, 0, 2.0, 1.25, 40], P("h6", -0.6, 2.0, 60, "parle", "surpris"), P("h8", 0.6, 2.0, -60, "calme", "content"),
            objets=[piece_vole(-0.3, 1.7, 0.9, 0.32, 1.7, 0.95, 0.75)]),
          V("rue", "jour", "tresgros:h8", P("h8", 0.6, 2.0, -20, "calme", "content"), part=0.7)],
@@ -167,7 +170,8 @@ def chaise():
     lea = lambda anim="assis", hum="content", cap=0, **k: P("lea", -0.52, 2.0, cap, anim, hum, **k)
     return [
         [V("salle", "nuit", FACE, maman(), papa(), sam(), objets=T, part=1.0),
-         V("salle", "nuit", [0.0, -1.5, 2.3, 0, 0.8, 0.95, 40], objets=[*T, vide_ch], part=0.8)],
+         V("salle", "nuit", [0.0, -1.5, 2.3, 0, 0.8, 0.95, 40], objets=[*T, vide_ch], part=0.7),
+         V("salle", "nuit", "gros:sam", samc("assis", "peur"), objets=T2, part=1.1)],
         [V("salle", "nuit", [0.5, -1.0, 1.75, 0.0, 0.75, 0.98, 46], objets=[*T, vide_ch], part=1.2),
          V("salle", "nuit", [1.8, -2.6, 1.0, 0, 0.5, 0.95, 38], objets=[*T, vide_ch], part=0.9, mv="arriere"),
          V("rue", "nuit", [0.2, -4.2, 2.0, 0, 6, 2.6, 30], part=0.8)],

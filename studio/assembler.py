@@ -161,6 +161,14 @@ def monter(nom):
         plein[gy: gy + h, gx: gx + l] = np.clip(cv2.resize(im, (l, h), interpolation=cv2.INTER_CUBIC), 0, 1)
         return plein
 
+    @lru_cache(maxsize=4)
+    def relief(i):
+        """Écart de proximité au sujet : 0 = même distance que lui, négatif = plus loin."""
+        z = cv2.imread(str(dossier / f"vues/v{i:03d}_z.png"), cv2.IMREAD_UNCHANGED).astype(np.float32) / 65535
+        z = cv2.GaussianBlur(cv2.dilate(z, np.ones((5, 5))), (0, 0), 1.6)
+        return np.clip(cv2.resize(z, (W, H)) * infos[i]["distance"] - 1, -1, 1.2)
+
+    gx, gy = np.meshgrid(np.arange(W, dtype=np.float32), np.arange(H, dtype=np.float32))
     infos = [json.loads((dossier / f"vues/v{i:03d}.json").read_text()) for i in range(len(plan["vues"]))]
 
     @lru_cache(maxsize=400)
@@ -221,14 +229,21 @@ def monter(nom):
         u = min(1, tv / vue["duree"])
         sens = {"avant": u, "arriere": 1 - u, "fixe": 0.3}[vue["mv"]]
         elan = 0.028 * max(0, 1 - tv / 0.16) ** 2  # petit à-coup à chaque coupe
-        zb, zp = 1.012 + 0.05 * sens + elan, 1.012 + 0.078 * sens + elan
+        zp = 1.035 + 0.075 * sens + elan
         ox, oy = 3 * np.sin(t * 1.1), 4 * np.sin(t * 0.83 + 1)
 
         def bouger(im, z, dx, dy):
             m = np.float32([[z, 0, W / 2 * (1 - z) + dx], [0, z, H * 0.52 * (1 - z) + dy]])
             return cv2.warpAffine(im, m, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE if im.shape[2] == 3 else cv2.BORDER_CONSTANT)
 
-        im = bouger(fond(v), zb, ox * .6, oy * .6)
+        # travelling réel : chaque point du décor glisse selon sa distance
+        cote = (1 if v % 2 else -1) * (0 if vue["mv"] == "fixe" else 1)
+        glisse, pousse = cote * 58 * (u - 0.5), 0.072 * (sens - 0.35)
+        rel = relief(v)
+        ech = 1 / (zp * (1 + pousse * rel * 0.9))
+        mx = (gx - W / 2 - ox) * ech + W / 2 - glisse * rel
+        my = (gy - H * 0.52 - oy) * ech + H * 0.52
+        im = cv2.remap(fond(v), mx.astype(np.float32), my.astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT_101)
         if info["n"]:
             k = int(tv * info["cadence"])
             k = k % info["n"] if info["boucle"] else min(k, info["n"] - 1)
@@ -245,7 +260,7 @@ def monter(nom):
                 yy, xx = np.ogrid[: zone.shape[0], : zone.shape[1]]
                 zone += (force * np.exp(-((yy - zone.shape[0] / 2) ** 2 + (xx - zone.shape[1] / 2) ** 2) / (r * r * 1.1)))[..., None] * np.float32([0.7, 0.88, 1])
         gris = im.mean(axis=2, keepdims=True)
-        im = np.clip(gris + (im - gris) * 1.10, 0, 1)
+        im = np.clip(gris + (im - gris) * 1.12, 0, 1) ** 0.86
         im = im * vignette
         im = np.clip(im + 0.055 * np.sin((im - 0.5) * np.pi * 1.0) * 1.0, 0, 1)
 

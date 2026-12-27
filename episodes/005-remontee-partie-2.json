@@ -1,0 +1,308 @@
+{
+ "numero": 2,
+ "serie": "Remontée",
+ "titre": "Le trou dans le dos",
+ "ambiance": "mystere",
+ "accroche": [
+  "MA MÈRE A",
+  "UNE CLÉ POUR MOI"
+ ],
+ "legende": "Elle tient la clé… 🔑 REMONTÉE, partie 2. Regarde bien ses mains. Et toi, tu as fait quoi deux fois aujourd'hui ? #remontee #histoire #animation #mystere · Voix : SIWIS (CC-BY 4.0)",
+ "scenes": [
+  {
+   "decor": "bureau",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Dans ma ville, les gens ont un trou dans le dos. Et ma mère tient la clé.",
+   "sobre": true,
+   "effet": "boom",
+   "dos": [
+    "lulu"
+   ],
+   "emoji": "🔑"
+  },
+  {
+   "decor": "bureau",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Moi, c'est Lulu. J'ai huit ans. Et jusqu'à ce soir, je croyais que j'étais une vraie fille.",
+   "sobre": true,
+   "effet": "zoom"
+  },
+  {
+   "decor": "bureau",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Maman s'est approchée. Elle souriait. Un sourire beaucoup trop large.",
+   "sobre": true,
+   "marche": {
+    "lulu": [
+     0,
+     -2
+    ]
+   },
+   "effet": "coeur"
+  },
+  {
+   "decor": "bureau",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Viens, ma chérie. Ça ne fait pas mal. Tu ne te souviendras de rien.",
+   "sobre": true,
+   "action": {
+    "lulu": "sursaut"
+   },
+   "emoji": "😰"
+  },
+  {
+   "decor": "bureau",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "De rien ? Alors ce n'était pas la première fois.",
+   "sobre": true,
+   "effet": "boom",
+   "action": {
+    "lulu": "penche"
+   }
+  },
+  {
+   "decor": "bureau",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Quand elle m'a pris la main, ses doigts étaient froids. Froids comme une cuillère.",
+   "sobre": true,
+   "effet": "zoom",
+   "emoji": "🥶"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "J'ai couru. Par la fenêtre, dans la rue, sans mes chaussures.",
+   "sobre": true,
+   "marche": {
+    "lulu": [
+     -4,
+     1
+    ]
+   },
+   "effet": "secousse"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Derrière moi, tous les volets se sont ouverts en même temps.",
+   "sobre": true,
+   "action": {
+    "lulu": "pointe"
+   },
+   "effet": "montee"
+  },
+  {
+   "decor": "place_nuit",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Les voisins sont sortis. Ils marchaient tous au même rythme.",
+   "sobre": true,
+   "foule": true,
+   "effet": "coeur"
+  },
+  {
+   "decor": "place_nuit",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Tic. Tac. Tic. Tac.",
+   "sobre": true,
+   "foule": true,
+   "insert": "horloge",
+   "effet": "coeur"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "gerard"
+   ],
+   "cadre": "gerard",
+   "texte": "Et là, quelqu'un m'a tirée derrière la boulangerie. C'était Gérard.",
+   "sobre": true,
+   "effet": "boom",
+   "marche": {
+    "gerard": [
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "gerard",
+    "lulu"
+   ],
+   "cadre": "gerard",
+   "texte": "Gérard, le pigeon qui ne sait dire que bonjour.",
+   "sobre": true,
+   "action": {
+    "gerard": "hoche"
+   }
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "gerard",
+    "lulu"
+   ],
+   "cadre": "gerard",
+   "texte": "Il a regardé à gauche. Il a regardé à droite. Et il a parlé.",
+   "sobre": true,
+   "effet": "montee"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "gerard"
+   ],
+   "cadre": "gerard",
+   "texte": "Petite, si tu veux rester réveillée, ne fais jamais deux fois le même geste.",
+   "sobre": true,
+   "effet": "boom",
+   "action": {
+    "gerard": "pointe"
+   },
+   "emoji": "☝️"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu",
+    "gerard"
+   ],
+   "cadre": "lulu",
+   "texte": "J'ai reculé. Depuis quand tu parles ?",
+   "sobre": true,
+   "action": {
+    "lulu": "sursaut"
+   }
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "gerard"
+   ],
+   "cadre": "gerard",
+   "texte": "Depuis que ma clé s'est cassée. Il y a trois ans.",
+   "sobre": true,
+   "effet": "zoom",
+   "dos": [
+    "gerard"
+   ]
+  },
+  {
+   "decor": "place_nuit",
+   "qui": "recit",
+   "persos": [
+    "biquette",
+    "lulu"
+   ],
+   "cadre": "biquette",
+   "texte": "Au bout de la rue, la maire s'est arrêtée. Elle nous cherchait.",
+   "sobre": true,
+   "marche": {
+    "biquette": [
+     0,
+     -3
+    ]
+   },
+   "foule": true,
+   "effet": "coeur"
+  },
+  {
+   "decor": "place_nuit",
+   "qui": "recit",
+   "persos": [
+    "biquette"
+   ],
+   "cadre": "biquette",
+   "texte": "Elle avait quelque chose dans la main. Une clé neuve. Avec mon prénom dessus.",
+   "sobre": true,
+   "emoji": "🗝️",
+   "effet": "boom"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "gerard",
+    "lulu"
+   ],
+   "cadre": "gerard",
+   "texte": "Gérard m'a chuchoté : à partir de maintenant, ils vont essayer de te faire répéter.",
+   "sobre": true,
+   "effet": "coeur"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Et juste derrière lui, une voix a dit : bonjour, Lulu. Bonjour, Lulu. Bonjour, Lulu.",
+   "sobre": true,
+   "effet": "secousse",
+   "action": {
+    "lulu": "sursaut"
+   },
+   "emoji": "😨"
+  },
+  {
+   "decor": "place_nuit",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Et toi, tu as fait quoi deux fois aujourd'hui ? Partie trois bientôt.",
+   "sobre": true,
+   "effet": "boom",
+   "emoji": "👇"
+  }
+ ]
+}

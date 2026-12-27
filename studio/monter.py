@@ -155,7 +155,7 @@ def habiller(cadre: Image.Image, scene: dict, etat: dict, total: float, episode:
             d.text((540, 330 + rang * 125), ligne, font=police(corps), anchor="mm",
                    fill="#ffe81f" if rang else "#ffffff", stroke_width=14, stroke_fill="#d0105a")
     else:
-        texte = f"{bible['serie'].upper()} · ÉP. {episode['numero']}"
+        texte = f"{episode.get('serie', bible['serie']).upper()} · {'PARTIE' if 'serie' in episode else 'ÉP.'} {episode['numero']}"
         d.text((540, 215), texte, font=police(38), fill="white", anchor="mm",
                stroke_width=8, stroke_fill="#120c18")
     nom = bible["personnages"][scene["qui"]]["nom"]

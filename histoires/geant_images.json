@@ -21,6 +21,14 @@
    "texte": "Character portrait of Jade, eleven year old girl with dark brown skin, short curly black hair, fearless smirk, one eyebrow raised, arms crossed, yellow raincoat open over a striped sweater, amber lamp light, dark classroom.",
    "graine": 6
   },
+  "g00a": {
+   "texte": "Spectacular shot seen from inside a small bedroom looking up: the Counter from image 1 (gigantic gaunt man, round cracked white moon head, wide black stitched smile, black coat, tall black top hat, long white fingers) lifts the entire snowy roof off the house with his enormous white hands like the lid of a box, his giant moon face looks down inside, lantern light floods the room, snow falls in, two small children in bed pull the blanket up to their eyes. Extreme low angle, epic scale.",
+   "refs": [
+    "ref_compteur"
+   ],
+   "geste": "The giant lifts the roof higher, light floods the room, snow falls inside, his huge moon face leans closer and closer, the children pull up the blanket.",
+   "graine": 31
+  },
   "p00a": {
    "texte": "Low angle, monumental. the Counter from image 1 (gigantic gaunt man, round cracked white moon head, pinhole eyes, wide black stitched smile, tally marks on his face, black coat, tall crooked top hat, long white fingers) towers over a snowy village street at night and bends down with his huge moon face filling the top half of the picture, one immense white finger pointing down at one single straight row of a few tiny children in identical yellow hooded raincoats seen from behind, only one row side by side, empty snowy street in front of them, no crowd, no fire.",
    "refs": [
@@ -29,43 +37,37 @@
    "graine": 3,
    "geste": "The giant slowly bends down toward the children, his finger lowers, his grin widens, coat moves in the wind, snow falls, the lantern swings."
   },
+  "g00b": {
+   "texte": "Vertiginous view from high above the rooftops: an enormous white hand rises into the night sky holding one tiny child in a yellow raincoat between two fingers, the snowy village and its little lit windows far below, giant full moon behind.",
+   "refs": [],
+   "geste": "The giant hand rises higher into the sky, the tiny child kicks his legs, the village gets smaller below, clouds pass.",
+   "graine": 32
+  },
   "p00b": {
    "texte": "High angle view of a snowy village square at night: thirteen children in identical yellow hooded raincoats standing in a perfect circle, looking at each other with suspicion, long amber shadows, one single street lamp in the middle.",
    "refs": [],
    "graine": 2,
    "geste": "The children slowly turn their heads and look at each other, snow falls, the lamp flickers."
   },
-  "p00c": {
-   "texte": "Extreme close-up of three frightened children side by side in yellow hooded raincoats, their eyes looking sideways at each other with suspicion, amber light, snow.",
+  "p26b": {
+   "texte": "A straight row of twelve yellow raincoats in the snow seen from the front, all children smiling with a finger on their lips, the last raincoat is lumpy and too tall.",
    "refs": [],
-   "graine": 4,
-   "geste": "The children's eyes move sideways, looking at each other, they breathe nervously, snow falls."
+   "graine": 6,
+   "geste": "The children put a finger on their lips, the lumpy coat wobbles."
   },
-  "p02a": {
-   "texte": "A tall crooked village clock tower at night seen from below, the big amber clock face showing exactly midnight, crows flying away, heavy snow, menacing sky.",
-   "refs": [],
-   "graine": 2,
-   "geste": "The clock hand moves to midnight, crows fly away, heavy snow blows."
+  "g02a": {
+   "texte": "Epic aerial view above a snowy village at night: the Counter from image 1 (gigantic gaunt man, round cracked white moon head, wide black stitched smile, black coat, tall black top hat, long white fingers) strides between the houses, his hat higher than the church tower, chimneys at the height of his knees, his lantern draws a circle of amber light on the roofs, tiny footprints of light behind him.",
+   "refs": [
+    "ref_compteur"
+   ],
+   "geste": "The giant strides forward through the village, each step shakes snow off the roofs, the lantern swings, the camera rises.",
+   "graine": 33
   },
   "p02b": {
    "texte": "A gigantic black boot stepping down into deep snow between small crooked houses, snow exploding around it, amber windows, seen from ground level, terrifying scale.",
    "refs": [],
    "graine": 3,
    "geste": "The giant boot stomps down hard into the snow, snow explodes, houses shake."
-  },
-  "p03a": {
-   "texte": "Wide shot from very far: the Counter from image 1 (gigantic gaunt man, round cracked white moon head, pinhole eyes, wide black stitched smile, tally marks on his face, black coat, tall crooked top hat, long white fingers) walks between tiny snowy houses at night, taller than the church tower, lantern in hand, huge full moon behind his moon-shaped head.",
-   "refs": [
-    "ref_compteur"
-   ],
-   "graine": 2,
-   "geste": "The giant walks slowly between the houses, his lantern swings, snow falls."
-  },
-  "p03b": {
-   "texte": "Close-up of an enormous long chalk-white finger pointing at a row of small yellow hoods in the snow, one hood lit by the lantern, terrified child looking up.",
-   "refs": [],
-   "graine": 4,
-   "geste": "The giant finger moves slowly along the row and points at each child, the child trembles."
   },
   "p03c": {
    "texte": "Extreme close-up of the Counter from image 1 (gigantic gaunt man, round cracked white moon head, pinhole eyes, wide black stitched smile, tally marks on his face, black coat, tall crooked top hat, long white fingers), his cracked moon face filling the whole frame, looking straight at the viewer, tally marks carved in the porcelain.",
@@ -75,13 +77,11 @@
    "graine": 5,
    "geste": "The moon face slowly tilts, the pinhole eyes stare, the stitched smile stretches wider."
   },
-  "p04a": {
-   "texte": "the Counter from image 1 (gigantic gaunt man, round cracked white moon head, pinhole eyes, wide black stitched smile, tally marks on his face, black coat, tall crooked top hat, long white fingers) tilts his enormous head sideways like a broken doll, face very close to the viewer, his stitched smile slowly opening into a black mouth, breath in the cold air.",
-   "refs": [
-    "ref_compteur"
-   ],
-   "graine": 7,
-   "geste": "The giant head tilts sideways and the stitched mouth opens slowly and speaks, frost breath comes out."
+  "p00c": {
+   "texte": "Extreme close-up of three frightened children side by side in yellow hooded raincoats, their eyes looking sideways at each other with suspicion, amber light, snow.",
+   "refs": [],
+   "graine": 4,
+   "geste": "The children's eyes move sideways, looking at each other, they breathe nervously, snow falls."
   },
   "p06a": {
    "texte": "Nino, the boy from image 1 (freckles, dark hair, yellow hooded raincoat, red scarf) stands alone in the middle of a snowy street, looking at the viewer, hands raised as if to say he is innocent, worried half-smile.",
@@ -99,6 +99,38 @@
    "graine": 8,
    "geste": "The boy glances over his shoulder nervously and looks back, he blinks."
   },
+  "g04a": {
+   "texte": "A village door opens onto a snowy night: Lili, the tiny girl from image 1 (blond pigtails, oversized yellow raincoat, green mittens) stands alone outside in the storm, tiny, shivering, snow on her hood, looking up with huge sad eyes, warm light from the house falls on her.",
+   "refs": [
+    "ref_lili"
+   ],
+   "geste": "The tiny girl shivers and looks up, snow blows around her, she takes one small step toward the light.",
+   "graine": 3
+  },
+  "g04b": {
+   "texte": "Nino, the boy from image 1 (freckles, dark hair, yellow hooded raincoat, red scarf) wraps his red scarf around Lili, the tiny girl from image 2 (blond pigtails, oversized yellow raincoat, green mittens) next to a small lantern inside a wooden hut, she smiles for the first time, tender, warm light.",
+   "refs": [
+    "ref_nino",
+    "ref_lili"
+   ],
+   "geste": "The boy gently wraps the red scarf around the little girl, she smiles.",
+   "graine": 4
+  },
+  "g05a": {
+   "texte": "Nino, the boy from image 1 (freckles, dark hair, yellow hooded raincoat, red scarf) counts on his fingers, suddenly horrified, mouth open, sweat, while Lili, the tiny girl from image 2 (blond pigtails, oversized yellow raincoat, green mittens) stands beside him smiling innocently.",
+   "refs": [
+    "ref_nino",
+    "ref_lili"
+   ],
+   "geste": "The boy counts on his fingers, then his eyes widen in panic, the little girl waves happily.",
+   "graine": 5
+  },
+  "p02a": {
+   "texte": "A tall crooked village clock tower at night seen from below, the big amber clock face showing exactly midnight, crows flying away, heavy snow, menacing sky.",
+   "refs": [],
+   "graine": 2,
+   "geste": "The clock hand moves to midnight, crows fly away, heavy snow blows."
+  },
   "p07a": {
    "texte": "Interior of an old wooden classroom at night, thirteen children in yellow raincoats sitting in a circle on the floor around one amber oil lamp, enormous shadows on the walls, snow against dark windows.",
    "refs": [],
@@ -110,6 +142,22 @@
    "refs": [],
    "graine": 5,
    "geste": "The children raise their arms and point at each other, the lamp swings."
+  },
+  "p11a": {
+   "texte": "Jade, the girl from image 1 (dark skin, short curly hair, yellow raincoat, striped sweater) puts one foot on a school desk and proudly shows a scar on her knee, oil lamp light, other children in yellow raincoats watching.",
+   "refs": [
+    "ref_jade"
+   ],
+   "graine": 3,
+   "geste": "The girl smirks and taps her knee, the lamp flickers."
+  },
+  "g07a": {
+   "texte": "Comic daydream: Jade, the girl from image 1 (dark skin, short curly hair, yellow raincoat, striped sweater), stands heroically with huge red boxing gloves, a cape in the wind and a crown, one foot on the giant black top hat of a defeated giant, sparkles, over the top and funny.",
+   "refs": [
+    "ref_jade"
+   ],
+   "geste": "The girl throws punches with her boxing gloves, her cape flaps in the wind, sparkles explode, she grins proudly.",
+   "graine": 34
   },
   "p08a": {
    "texte": "Timeo, the blank-faced boy from image 1 (blond bowl haircut, yellow raincoat) sits alone on a school chair under a hanging interrogation lamp, staring straight ahead with empty eyes, other children in yellow raincoats lean in from the shadows.",
@@ -127,25 +175,25 @@
    "graine": 6,
    "geste": "The boy blinks slowly and his mouth moves as he talks, empty stare."
   },
-  "p11a": {
-   "texte": "Jade, the girl from image 1 (dark skin, short curly hair, yellow raincoat, striped sweater) puts one foot on a school desk and proudly shows a scar on her knee, oil lamp light, other children in yellow raincoats watching.",
-   "refs": [
-    "ref_jade"
-   ],
-   "graine": 3,
-   "geste": "The girl smirks and taps her knee, the lamp flickers."
-  },
   "p12a": {
    "texte": "A long row of many small bright yellow raincoats hanging side by side on iron hooks along an old wooden school wall, crowded together, filling the picture from left to right, small boots lined up on the floor below, one lantern, long shadows.",
    "refs": [],
    "graine": 41,
    "geste": "The camera glides along the coats, the last empty hook, coats sway gently."
   },
-  "p17b": {
-   "texte": "Close-up of two hands holding each other tightly in the falling snow: a tiny green wool mitten on the left grips a boy's bare hand with a yellow raincoat sleeve on the right, only the two hands and sleeves are visible, no faces, warm light, very emotional.",
+  "g10a": {
+   "texte": "Nino, the boy from image 1 (freckles, dark hair, yellow hooded raincoat, red scarf) with a clever smile and shining eyes, one finger raised, having a brilliant idea, a row of yellow raincoats hanging on hooks behind him.",
+   "refs": [
+    "ref_nino"
+   ],
+   "geste": "The boy looks up, his face lights up with an idea, he raises his finger and grins.",
+   "graine": 6
+  },
+  "g11a": {
+   "texte": "Inside a dark classroom at night: the whole big window is filled by one gigantic round black pinhole eye in cracked white porcelain skin looking in, children in yellow raincoats in the foreground seen from behind, frozen with fear, lantern light cutting through the glass.",
    "refs": [],
-   "graine": 24,
-   "geste": "The small green mitten squeezes the hand tightly and pulls."
+   "geste": "The gigantic eye behind the window moves slowly from left to right, the glass trembles, the children step back.",
+   "graine": 35
   },
   "p19a": {
    "texte": "Time stops: snowflakes frozen in the air over the village square, the Counter from image 1 (gigantic gaunt man, round cracked white moon head, pinhole eyes, wide black stitched smile, tally marks on his face, black coat, tall crooked top hat, long white fingers) stands right there in the middle, gigantic, leaning over the roofs, lantern raised.",
@@ -196,12 +244,6 @@
    "graine": 24,
    "geste": "The children hold their breath, cheeks puffed, eyes moving, trembling."
   },
-  "p23b": {
-   "texte": "Extreme macro of cracked white porcelain skin covered with hundreds of scratched tally marks in groups of five, one small mark freshly carved, amber raking light.",
-   "refs": [],
-   "graine": 3,
-   "geste": "The camera glides across the cracked skin and carved marks, light moves."
-  },
   "p24a": {
    "texte": "the Counter from image 1 (gigantic gaunt man, round cracked white moon head, pinhole eyes, wide black stitched smile, tally marks on his face, black coat, tall crooked top hat, long white fingers), extreme close-up, his stitched mouth open, whispering, frost breath, eyes narrowed.",
    "refs": [
@@ -209,72 +251,6 @@
    ],
    "graine": 10,
    "geste": "The stitched mouth whispers slowly, frost breath."
-  },
-  "p25a": {
-   "texte": "the Counter from image 1 (gigantic gaunt man, round cracked white moon head, pinhole eyes, wide black stitched smile, tally marks on his face, black coat, tall crooked top hat, long white fingers) with a completely different expression: a small gentle sad smile, one shining tear running down his cracked moon cheek, eyes soft, warm amber light, snow falling gently.",
-   "refs": [
-    "ref_compteur"
-   ],
-   "graine": 11,
-   "geste": "A tear rolls down the cracked moon cheek, the smile softens, he blinks gently."
-  },
-  "p25b": {
-   "texte": "Wide shot: the giant silhouette of the Counter with his tall hat walks away in the snow toward a huge full moon, holding by the hand the faint transparent silhouette of a little boy from long ago, footprints, melancholic and beautiful.",
-   "refs": [],
-   "graine": 4,
-   "geste": "The giant walks away slowly holding the little ghost boy by the hand, snow falls."
-  },
-  "p26b": {
-   "texte": "A straight row of twelve yellow raincoats in the snow seen from the front, all children smiling with a finger on their lips, the last raincoat is lumpy and too tall.",
-   "refs": [],
-   "graine": 6,
-   "geste": "The children put a finger on their lips, the lumpy coat wobbles."
-  },
-  "p27a": {
-   "texte": "A severe old school teacher with round glasses holds a list and a pencil in front of a classroom in the morning, her face suddenly pale and terrified, blue morning light.",
-   "refs": [],
-   "graine": 3,
-   "geste": "The teacher slowly looks up from her list, her face turns pale, her pencil falls."
-  },
-  "p27b": {
-   "texte": "A dark classroom in the morning seen from the teacher's desk: smiling children in yellow raincoats sit at their desks in the foreground, and alone at the desk in the back center, lit by cold light, sits a child in a yellow raincoat whose head is a round white cracked porcelain moon with two pinhole eyes and a wide black stitched smile, staring at the viewer.",
-   "refs": [],
-   "graine": 25,
-   "geste": "The camera pushes in toward the last row, the moon-faced child slowly tilts his head and smiles."
-  },
-  "g04a": {
-   "texte": "A village door opens onto a snowy night: Lili, the tiny girl from image 1 (blond pigtails, oversized yellow raincoat, green mittens) stands alone outside in the storm, tiny, shivering, snow on her hood, looking up with huge sad eyes, warm light from the house falls on her.",
-   "refs": [
-    "ref_lili"
-   ],
-   "geste": "The tiny girl shivers and looks up, snow blows around her, she takes one small step toward the light.",
-   "graine": 3
-  },
-  "g04b": {
-   "texte": "Nino, the boy from image 1 (freckles, dark hair, yellow hooded raincoat, red scarf) wraps his red scarf around Lili, the tiny girl from image 2 (blond pigtails, oversized yellow raincoat, green mittens) next to a small lantern inside a wooden hut, she smiles for the first time, tender, warm light.",
-   "refs": [
-    "ref_nino",
-    "ref_lili"
-   ],
-   "geste": "The boy gently wraps the red scarf around the little girl, she smiles.",
-   "graine": 4
-  },
-  "g05a": {
-   "texte": "Nino, the boy from image 1 (freckles, dark hair, yellow hooded raincoat, red scarf) counts on his fingers, suddenly horrified, mouth open, sweat, while Lili, the tiny girl from image 2 (blond pigtails, oversized yellow raincoat, green mittens) stands beside him smiling innocently.",
-   "refs": [
-    "ref_nino",
-    "ref_lili"
-   ],
-   "geste": "The boy counts on his fingers, then his eyes widen in panic, the little girl waves happily.",
-   "graine": 5
-  },
-  "g10a": {
-   "texte": "Nino, the boy from image 1 (freckles, dark hair, yellow hooded raincoat, red scarf) with a clever smile and shining eyes, one finger raised, having a brilliant idea, a row of yellow raincoats hanging on hooks behind him.",
-   "refs": [
-    "ref_nino"
-   ],
-   "geste": "The boy looks up, his face lights up with an idea, he raises his finger and grins.",
-   "graine": 6
   },
   "g16a": {
    "texte": "Seen from behind, the Counter from image 1 (gigantic gaunt man, round cracked white moon head, wide black stitched smile, black coat, tall black top hat, long white fingers) walks away between the snowy houses, lantern in hand, huge, his back turned, footprints in the snow, small relieved children in yellow raincoats watching him leave.",
@@ -309,6 +285,14 @@
    "geste": "The giant fingers slowly lift the yellow coat away, the two children tremble and look up.",
    "graine": 10
   },
+  "p04a": {
+   "texte": "the Counter from image 1 (gigantic gaunt man, round cracked white moon head, pinhole eyes, wide black stitched smile, tally marks on his face, black coat, tall crooked top hat, long white fingers) tilts his enormous head sideways like a broken doll, face very close to the viewer, his stitched smile slowly opening into a black mouth, breath in the cold air.",
+   "refs": [
+    "ref_compteur"
+   ],
+   "graine": 7,
+   "geste": "The giant head tilts sideways and the stitched mouth opens slowly and speaks, frost breath comes out."
+  },
   "g20a": {
    "texte": "Nino, the boy from image 1 (freckles, dark hair, yellow hooded raincoat, red scarf) hugs Lili, the tiny girl from image 2 (blond pigtails, oversized yellow raincoat, green mittens) tightly, both with eyes squeezed shut, a huge dark shadow with a tall hat over them, falling snow.",
    "refs": [
@@ -317,6 +301,20 @@
    ],
    "geste": "The boy holds the little girl tighter, they tremble, the shadow leans over them.",
    "graine": 11
+  },
+  "g21a": {
+   "texte": "Low angle in the falling snow: one enormous shining tear drop, as big as a child, falls from the sky just above two tiny children in yellow raincoats who look up in wonder, the tear reflects the lantern light and the full moon like a crystal ball, magical, breathtaking.",
+   "refs": [],
+   "geste": "The huge shining tear falls slowly from above and splashes into light around the children, they look up amazed.",
+   "graine": 36
+  },
+  "p25a": {
+   "texte": "the Counter from image 1 (gigantic gaunt man, round cracked white moon head, pinhole eyes, wide black stitched smile, tally marks on his face, black coat, tall crooked top hat, long white fingers) with a completely different expression: a small gentle sad smile, one shining tear running down his cracked moon cheek, eyes soft, warm amber light, snow falling gently.",
+   "refs": [
+    "ref_compteur"
+   ],
+   "graine": 11,
+   "geste": "A tear rolls down the cracked moon cheek, the smile softens, he blinks gently."
   },
   "g22a": {
    "texte": "the Counter from image 1 (gigantic gaunt man, round cracked white moon head, wide black stitched smile, black coat, tall black top hat, long white fingers) kneels in the snow, gigantic, and holds Lili, the tiny girl from image 2 (blond pigtails, oversized yellow raincoat, green mittens) standing in the palm of his huge white hand, close to his face, his eyes soft and full of tears, tender and beautiful, warm lantern light.",
@@ -327,6 +325,12 @@
    "geste": "The giant gently raises the little girl in his palm toward his face, a tear rolls down, she touches his cheek.",
    "graine": 12
   },
+  "p17b": {
+   "texte": "Close-up of two hands holding each other tightly in the falling snow: a tiny green wool mitten on the left grips a boy's bare hand with a yellow raincoat sleeve on the right, only the two hands and sleeves are visible, no faces, warm light, very emotional.",
+   "refs": [],
+   "graine": 24,
+   "geste": "The small green mitten squeezes the hand tightly and pulls."
+  },
   "g23a": {
    "texte": "the Counter from image 1 (gigantic gaunt man, round cracked white moon head, wide black stitched smile, black coat, tall black top hat, long white fingers) walks through a terrible snowstorm at night, bent against the wind, protecting a small child asleep in the crook of his arm under his black coat, lantern raised, heroic and moving.",
    "refs": [
@@ -335,11 +339,49 @@
    "geste": "The giant walks through the storm, wind blows his coat, he protects the sleeping child, the lantern swings.",
    "graine": 13
   },
+  "g23b": {
+   "texte": "Breathtaking wide shot: the Counter from image 1 (gigantic gaunt man, round cracked white moon head, wide black stitched smile, black coat, tall black top hat, long white fingers) walks ahead with his lantern raised, leading a long line of small lost children holding hands through an immense snowy mountain landscape at night, green and violet northern lights fill the sky, a tiny village with warm lights far away.",
+   "refs": [
+    "ref_compteur"
+   ],
+   "geste": "The giant leads the line of children forward, northern lights ripple across the sky, the lantern swings, snow glitters.",
+   "graine": 37
+  },
+  "p23b": {
+   "texte": "Extreme macro of cracked white porcelain skin covered with hundreds of scratched tally marks in groups of five, one small mark freshly carved, amber raking light.",
+   "refs": [],
+   "graine": 3,
+   "geste": "The camera glides across the cracked skin and carved marks, light moves."
+  },
+  "p25b": {
+   "texte": "Wide shot: the giant silhouette of the Counter with his tall hat walks away in the snow toward a huge full moon, holding by the hand the faint transparent silhouette of a little boy from long ago, footprints, melancholic and beautiful.",
+   "refs": [],
+   "graine": 4,
+   "geste": "The giant walks away slowly holding the little ghost boy by the hand, snow falls."
+  },
+  "g25a": {
+   "texte": "Immense lonely landscape: a tiny black silhouette with a tall hat and a small amber lantern walks across a vast snowy plain at night under an enormous sky full of stars and northern lights, one line of footprints behind him, melancholic, epic, beautiful.",
+   "refs": [],
+   "geste": "The tiny figure walks away, northern lights ripple, stars twinkle, wind blows snow across the plain, the camera slowly rises.",
+   "graine": 38
+  },
   "g26a": {
    "texte": "A snowy village at night seen from outside, one single window glows warmly with a candle and a cup of hot chocolate on the sill, and far away between the houses a giant silhouette with a tall hat raises his hat to say thank you.",
    "refs": [],
    "geste": "The candle flickers in the window, the distant giant slowly lifts his hat and bows, snow falls.",
    "graine": 14
+  },
+  "p27a": {
+   "texte": "A severe old school teacher with round glasses holds a list and a pencil in front of a classroom in the morning, her face suddenly pale and terrified, blue morning light.",
+   "refs": [],
+   "graine": 3,
+   "geste": "The teacher slowly looks up from her list, her face turns pale, her pencil falls."
+  },
+  "p27b": {
+   "texte": "A dark classroom in the morning seen from the teacher's desk: smiling children in yellow raincoats sit at their desks in the foreground, and alone at the desk in the back center, lit by cold light, sits a child in a yellow raincoat whose head is a round white cracked porcelain moon with two pinhole eyes and a wide black stitched smile, staring at the viewer.",
+   "refs": [],
+   "graine": 25,
+   "geste": "The camera pushes in toward the last row, the moon-faced child slowly tilts his head and smiles."
   }
  }
 }

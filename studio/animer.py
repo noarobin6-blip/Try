@@ -51,7 +51,7 @@ else:
         transformer=LTXVideoTransformer3DModel.from_single_file(poids, config=CONFIGS, subfolder="transformer", torch_dtype=torch.bfloat16))
     film.vae.enable_tiling()
     film.set_progress_bar_config(disable=True)
-    L, H = int(os.environ.get("LARG", 480)), int(os.environ.get("HAUT", 864))
+    L, H = int(os.environ.get("LARG", 576)), int(os.environ.get("HAUT", 1024))
     for n in noms:
         sortie = dossier / f"{n}.mp4"
         if sortie.exists() or not (dossier / f"{n}.png").exists():

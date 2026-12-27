@@ -25,6 +25,9 @@ Un visage ou un objet géant lisible, 2 à 5 mots, texte dans le carré central,
 YouTube : envoyer via `thumbnailImageId`. TikTok : la couverture est la première image de la vidéo ; la placer en tête du montage.
 
 ## Format actuel : histoires complètes (décision du 27/12/2026)
+**Une seule vidéo par jour, la plus aboutie possible** (demande de la personne propriétaire, 27/12/2026 ; remplace les rythmes de 3 et 6).
+Ordre : `couleurs`, puis `pardon`, puis `chaise` (à enrichir d'abord), puis de nouvelles histoires. Chaque vidéo doit avoir au moins quatre images
+spectaculaires liées au sens (`fx` et décors du découpage) : géant, foule de lumières, transformation de la ville. Contrôler la planche avant envoi.
 Compte neuf : une suite ne sert à rien tant que personne n'a vu le début. Chaque vidéo se comprend seule.
 Premier essai, trois émotions : `couleurs` (tendresse), `pardon` (malice), `chaise` (frisson). Comparer rétention, partages et abonnés
 après 48 h, puis décliner l'émotion gagnante ; une suite seulement si les commentaires la réclament.

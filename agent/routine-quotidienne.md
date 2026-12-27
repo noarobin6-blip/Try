@@ -2,7 +2,8 @@
 
 Rythme demandé : **6 vidéos par jour**, sans dépense. Objectif : des vidéos de qualité, puis apprendre de leurs chiffres.
 Six vidéos = six règles, héros et structures différents. Chaque vidéo part sur **TikTok et YouTube Shorts**, jamais l'un sans l'autre (si un compte n'est pas relié, le signaler à chaque compte rendu).
-Réglages TikTok choisis par la personne propriétaire : visible par tous, commentaires ouverts, confirmation musique acceptée, mention IA.
+Réglages TikTok choisis par la personne propriétaire : visible par tous, commentaires ouverts, confirmation musique acceptée.
+Mention « généré par IA » : **non cochée** pour les fictions en blocs (choix de la personne propriétaire, images clairement irréelles) ; cochée pour toute vidéo sur une personne réelle. Si une plateforme la demande ou étiquette une vidéo, le signaler.
 L'outil de publication vidIQ exige son accord sur chaque brouillon : préparer les brouillons, les lui montrer, publier après son oui.
 Produire et programmer une par une : si la limite d'utilisation coupe la tâche, les vidéos déjà faites partent quand même.
 Publication : **automatique, sans relecture** pour les histoires fictives (autorisation donnée par la personne propriétaire).
@@ -15,7 +16,7 @@ Calcul : rendu `studio/monter.py` (gratuit) tant que Kaggle refuse le compte ; M
 3. **Choix.** Sept jours minimum par format avant de juger. Garder le meilleur, remplacer le plus faible par un nouvel essai.
 4. **Écriture.** Nouvel épisode dans `episodes/`, selon `univers/bible.json`. Histoire neuve, pas de copie d'un créateur ni d'une marque.
 5. **Montage.** `python3 studio/monter.py episodes/NNN-....json`, puis regarder `planche.jpg`. Durée 61-90 s.
-6. **Publication.** Via vidIQ (envoi du fichier, brouillon, puis publication ou programmation aux créneaux ci-dessus), sur les comptes reliés. Cocher la mention « contenu généré par IA ». Contrôler la planche avant : en cas de défaut visible, corriger ou ne pas publier. Ne jamais publier deux fois la même vidéo (vérifier `suivi/journal.md`).
+6. **Publication.** Via vidIQ (envoi du fichier, brouillon, puis publication ou programmation aux créneaux ci-dessus), sur les comptes reliés. Contrôler la planche avant : en cas de défaut visible, corriger ou ne pas publier. Ne jamais publier deux fois la même vidéo (vérifier `suivi/journal.md`).
 7. **Enregistrer.** Commit de l'épisode et du journal.
 
 ## Miniature (chaque vidéo)

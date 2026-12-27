@@ -1,12 +1,15 @@
 # Studio de vidéos courtes (TikTok / YouTube Shorts)
 
-Premier format : **Boss Biquette est la maire**, série dessinée originale en français.
+Premier format : **Boss Biquette est la maire**, série originale en 3D à blocs, en français.
 
 ```bash
 apt-get install -y libttspico-utils ffmpeg fonts-dejavu-core fonts-noto-color-emoji
 ```
 ```bash
 pip install -r requirements.txt
+```
+```bash
+npm ci --prefix studio/3d
 ```
 ```bash
 python3 studio/monter.py episodes/001-les-lundis-sont-interdits.json
@@ -18,7 +21,7 @@ Résultat dans `sorties/` : la vidéo 9:16, une planche de contrôle et la lége
 |---|---|
 | `univers/` | ville, personnages, voix |
 | `episodes/` | un fichier JSON par épisode |
-| `studio/` | dessins, voix, sons, montage |
+| `studio/` | monde 3D, voix, sons, montage |
 | `agent/` | routine quotidienne |
 | `suivi/` | chiffres et décisions |
 
@@ -39,12 +42,18 @@ Résultat dans `sorties/` : la vidéo 9:16, une planche de contrôle et la lége
 - Toute collaboration rémunérée ou affiliation doit être signalée.
 - Metricool gratuit : 20 publications par mois tous réseaux, insuffisant pour 1 vidéo par jour sur deux réseaux.
 
-## Idée « élection 2027 » (non produite)
+## Idée « élection 2027 » (non produite, exposé sobre sans humour)
 - Arcom : équité entre candidats à partir du 16 mars 2027 puis égalité à partir du 5 avril pour les créateurs les plus influents
   ([source](https://www.arcom.fr/actualites/createurs-de-contenus-les-regles-fixees-par-larcom-durant-la-presidentielle-2027)).
 - TikTok interdit la publicité politique payante. Ne compter sur aucun revenu venant des candidats.
-- Règles du projet : univers en blocs original, une source officielle par affirmation, même traitement pour tous,
+- Règles du projet : univers en blocs original, ton sobre, une source officielle par affirmation, même traitement pour tous,
   relecture humaine avant publication, aucune voix ou citation inventée pour un candidat.
 
 ## Ancien projet
 Le tableau de bord RFP est toujours sur la branche `claude/rfp-rfi-activity-dashboard-gtvaaj`.
+
+## Méthode de montage (guides anglophones, à vérifier avec nos courbes de rétention)
+- Accroche écrite et dite dès la première seconde.
+- Changement de plan toutes les 1,5 à 2 s.
+- Sous-titres de 2 ou 3 mots, hors des zones couvertes par l'application.
+- Accroche, mise en place, escalade, chute, puis question en commentaire.

@@ -1,4 +1,3 @@
 # Installer aussi les paquets système : apt-get install -y libttspico-utils ffmpeg fonts-dejavu-core fonts-noto-color-emoji
 numpy>=1.23
 pillow>=10
-resvg_py>=0.2

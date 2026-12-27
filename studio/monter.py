@@ -7,6 +7,7 @@ Sort dans sorties/<nom>/ : video.mp4, planche.jpg (contrôle visuel), legende.tx
 import json
 import subprocess
 import sys
+import tempfile
 from functools import lru_cache
 from pathlib import Path
 
@@ -14,7 +15,6 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 sys.path.insert(0, str(Path(__file__).parent))
-import dessins  # noqa: E402
 import son  # noqa: E402
 
 RACINE = Path(__file__).resolve().parent.parent
@@ -43,16 +43,12 @@ def emoji(signe: str) -> Image.Image:
     return im.resize((300, 300), Image.LANCZOS)
 
 
-perso = lru_cache(maxsize=None)(dessins.perso)
-decor = lru_cache(maxsize=None)(dessins.decor)
-
-
 def preparer(episode: dict, bible: dict) -> tuple[list, np.ndarray]:
     """Synthétise les voix, cale chaque scène sur sa réplique et mixe la bande son."""
     scenes, debut = [], 0.0
     for s in episode["scenes"]:
         audio = son.voix(s["texte"], bible["personnages"][s["qui"]]["voix"], bible["langue"])
-        duree = len(audio) / son.SR + 0.35
+        duree = len(audio) / son.SR + 0.2
         scenes.append({**s, "debut": debut, "duree": duree, "audio": audio})
         debut += duree
     total = debut + 0.6
@@ -105,53 +101,60 @@ def sous_titre(image: Image.Image, scene: dict, t: float) -> None:
         y += taille + 24
 
 
-def image_scene(scene: dict, t: float, niveau: float, episode: dict, bible: dict) -> Image.Image:
-    cadre = decor(scene["decor"]).copy()
-    presents = scene["persos"]
-    places = {0: [], 1: [540], 2: [300, 790], 3: [210, 540, 870]}[len(presents)]
-    echelle_base = {1: 1.15, 2: 0.82, 3: 0.62}.get(len(presents), 1)
-    entree = 1 - (1 - min(t / 0.18, 1)) ** 3
-    for rang, (nom, x) in enumerate(zip(presents, places)):
-        parle = nom == scene["qui"]
-        sprite = perso(nom, parle and niveau > 0.18)
-        echelle = echelle_base * (1.06 if parle else 1.0) * (0.85 + 0.15 * entree)
-        rebond = niveau * 45 if parle else 6 * np.sin(2.4 * t + rang)
-        angle = 4 * np.sin(11 * t) * niveau if parle else 1.2 * np.sin(2 * t + 2 * rang)
-        s = sprite.resize((int(sprite.width * echelle), int(sprite.height * echelle * (1 + 0.04 * niveau * parle))),
-                          Image.BILINEAR).rotate(angle, Image.BICUBIC, expand=True)
-        cadre.paste(s, (int(x - s.width / 2), int(1330 - s.height - rebond + 40)), s)
+PLANS = ["large", "gros", "contre", "gros", "cote"]
+DUREE_PLAN = 1.7  # changement d'image toutes les 2 s au plus
 
-    effet = scene.get("effet")
-    zoom = 1.0 + 0.04 * t / scene["duree"]
-    dx = dy = 0.0
-    if effet in ("zoom", "boom"):
-        zoom += (0.22 if effet == "zoom" else 0.14) * max(0, 1 - t / (1.2 if effet == "zoom" else 0.4))
-    if effet == "secousse" and t < 0.5:
-        zoom += 0.08
-        dx, dy = 30 * np.sin(90 * t), 22 * np.cos(70 * t)
-    lw, lh = W / zoom, H / zoom
-    gauche = min(max((W - lw) / 2 + dx, 0), W - lw)
-    haut = min(max((H - lh) * 0.55 + dy, 0), H - lh)
-    cadre = cadre.resize((W, H), Image.BILINEAR, box=(gauche, haut, gauche + lw, haut + lh))
-    if effet == "boom" and t < 0.12:
-        cadre = Image.blend(cadre, Image.new("RGB", (W, H), "white"), 0.7 * (1 - t / 0.12))
 
+def etats_3d(scenes: list, total: float) -> list[dict]:
+    """Une description par image : qui parle, à quel volume, sous quel angle."""
+    etats, k, rang_plan = [], 0, 0
+    for n in range(int(total * IPS)):
+        temps = n / IPS
+        while k + 1 < len(scenes) and temps >= scenes[k + 1]["debut"]:
+            k += 1
+            rang_plan += max(1, round(scenes[k - 1]["duree"] / DUREE_PLAN))
+        s = scenes[k]
+        t = temps - s["debut"]
+        nb = max(1, round(s["duree"] / DUREE_PLAN))
+        longueur = s["duree"] / nb
+        plan = min(int(t / longueur), nb - 1)
+        i = int(max(t - 0.1, 0) * son.SR)
+        morceau = s["audio"][i: i + son.SR // IPS]
+        niveau = min(float(np.sqrt(np.mean(morceau ** 2))) * 5, 1.0) if morceau.size else 0.0
+        etats.append({"scene": k, "decor": s["decor"], "persos": s["persos"], "qui": s["qui"],
+                      "effet": s.get("effet", ""), "foule": bool(s.get("foule")), "t": t, "temps": temps,
+                      "u": min((t - plan * longueur) / longueur, 1.0), "niveau": niveau,
+                      "plan": PLANS[(rang_plan + plan) % len(PLANS)]})
+    return etats
+
+
+def habiller(cadre: Image.Image, scene: dict, etat: dict, total: float, episode: dict, bible: dict) -> None:
+    """Accroche, nom, emoji, sous-titres et barre de progression."""
+    t, temps = etat["t"], etat["temps"]
+    if etat["effet"] == "boom" and t < 0.1:
+        cadre.paste(Image.blend(cadre, Image.new("RGB", (W, H), "white"), 0.6 * (1 - t / 0.1)))
     d = ImageDraw.Draw(cadre)
-    d.rounded_rectangle((60, 130, 1020, 290), 40, fill="#ff3d8b", outline="#120c18", width=10)
-    d.text((540, 183), bible["serie"].upper(), font=police(46), fill="white", anchor="mm")
-    d.text((540, 250), f"ÉP. {episode['numero']} · {episode['titre']}", font=police(36), fill="#ffe81f", anchor="mm")
+    if temps < 2.3:
+        grossi = int(96 * (1 + 0.25 * max(0, 1 - temps / 0.25)))
+        for rang, ligne in enumerate(episode["accroche"]):
+            d.text((540, 330 + rang * 125), ligne, font=police(grossi), anchor="mm",
+                   fill="#ffe81f" if rang else "#ffffff", stroke_width=14, stroke_fill="#d0105a")
+    else:
+        texte = f"{bible['serie'].upper()} · ÉP. {episode['numero']}"
+        d.text((540, 215), texte, font=police(38), fill="white", anchor="mm",
+               stroke_width=8, stroke_fill="#120c18")
     nom = bible["personnages"][scene["qui"]]["nom"]
     if nom:
         d.text((540, 1225), nom, font=police(48), fill="#ffe81f", anchor="mm",
                stroke_width=8, stroke_fill="#120c18")
-    if scene.get("emoji"):
+    if scene.get("emoji") and temps >= 2.3:
         pop = min(t / 0.25, 1)
-        taille = max(int(230 * (pop + 0.25 * np.sin(np.pi * pop))), 1)
+        taille = max(int(220 * (pop + 0.25 * np.sin(np.pi * pop))), 1)
         e = emoji(scene["emoji"]).resize((taille, taille), Image.BILINEAR)
         e = e.rotate(10 * np.sin(5 * t), Image.BICUBIC)
-        cadre.paste(e, (870 - taille // 2, 430 - taille // 2), e)
+        cadre.paste(e, (840 - taille // 2, 420 - taille // 2), e)
     sous_titre(cadre, scene, t)
-    return cadre
+    d.rectangle((0, 0, int(W * temps / total), 14), fill="#ffe81f")
 
 
 def monter(chemin: Path) -> Path:
@@ -171,20 +174,19 @@ def monter(chemin: Path) -> Path:
          "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-pix_fmt", "yuv420p",
          "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-shortest",
          str(sortie / "video.mp4")], stdin=subprocess.PIPE)
-    vignettes, k = [], 0
-    for n in range(int(duree * IPS)):
-        temps = n / IPS
-        while k + 1 < len(scenes) and temps >= scenes[k + 1]["debut"]:
-            k += 1
-        s = scenes[k]
-        t = temps - s["debut"]
-        i = int(max(t - 0.1, 0) * son.SR)
-        morceau = s["audio"][i: i + son.SR // IPS]
-        niveau = min(float(np.sqrt(np.mean(morceau ** 2))) * 5, 1.0) if morceau.size else 0.0
-        image = image_scene(s, t, niveau, episode, bible)
-        ffmpeg.stdin.write(image.tobytes())
-        if len(vignettes) == k and t >= s["duree"] * 0.55:
-            vignettes.append(image.resize((270, 480), Image.LANCZOS))
+    etats = etats_3d(scenes, duree)
+    vignettes = []
+    with tempfile.TemporaryDirectory() as images:
+        plan = Path(images) / "plan.json"
+        plan.write_text(json.dumps(etats))
+        subprocess.run(["node", str(RACINE / "studio/3d/rendre.js"), str(plan), images], check=True)
+        for n, etat in enumerate(etats):
+            s = scenes[etat["scene"]]
+            image = Image.open(Path(images) / f"{n:05d}.jpg").convert("RGB")
+            habiller(image, s, etat, duree, episode, bible)
+            ffmpeg.stdin.write(image.tobytes())
+            if len(vignettes) == etat["scene"] and etat["t"] >= s["duree"] * 0.55:
+                vignettes.append(image.resize((270, 480), Image.LANCZOS))
     ffmpeg.stdin.close()
     if ffmpeg.wait():
         raise SystemExit("ffmpeg a échoué")

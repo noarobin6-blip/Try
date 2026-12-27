@@ -1,13 +1,14 @@
 {
   "numero": 1,
   "titre": "Elle a INTERDIT les lundis",
+  "accroche": ["ELLE A INTERDIT", "LES LUNDIS"],
   "legende": "Boss Biquette est la maire 🐐 Ép. 1 : elle a interdit les lundis. Quel jour elle doit interdire ensuite ? #brainrot #histoire #bossbiquette #humour #animation",
   "scenes": [
-    {"decor": "place", "qui": "narrateur", "persos": ["biquette"], "texte": "Ici, c'est Biscotteville. Et depuis hier, Boss Biquette est la maire.", "effet": "boom"},
+    {"decor": "place", "qui": "narrateur", "persos": ["biquette"], "texte": "Cette chèvre vient d'interdire les lundis. Et c'est la maire.", "effet": "boom"},
     {"decor": "bureau", "qui": "biquette", "persos": ["biquette"], "texte": "Premier décret. À partir de maintenant, le lundi est interdit.", "effet": "boom", "emoji": "🚫"},
     {"decor": "bureau", "qui": "jeanmi", "persos": ["biquette", "jeanmi"], "texte": "Mais madame la maire, on est lundi, là !", "emoji": "😰"},
     {"decor": "bureau", "qui": "biquette", "persos": ["biquette", "jeanmi"], "texte": "Non. On est dimanche numéro deux.", "effet": "zoom", "emoji": "💅"},
-    {"decor": "place", "qui": "narrateur", "persos": ["jeanmi"], "texte": "La ville est folle de joie. Les gens dorment. Les baguettes dansent.", "emoji": "🎉"},
+    {"decor": "place", "qui": "narrateur", "persos": ["jeanmi"], "foule": true, "texte": "La ville est folle de joie. Les gens dorment. Les baguettes dansent.", "emoji": "🎉"},
     {"decor": "place", "qui": "jeanmi", "persos": ["jeanmi"], "texte": "Les croissants demandent si on peut aussi interdire le petit matin.", "emoji": "🥐"},
     {"decor": "bureau", "qui": "biquette", "persos": ["biquette"], "texte": "Accordé. Le matin commence maintenant à quatorze heures.", "effet": "boom", "emoji": "⏰"},
     {"decor": "rue", "qui": "gerard", "persos": ["gerard"], "texte": "C'est un scandale ! Si le lundi disparaît, on va se plaindre de quoi ?", "effet": "secousse", "emoji": "😤"},
@@ -19,6 +20,7 @@
     {"decor": "bureau", "qui": "jeanmi", "persos": ["biquette", "jeanmi"], "texte": "Il dit qu'il ne passe jamais juste après un dimanche !", "emoji": "📅"},
     {"decor": "bureau", "qui": "narrateur", "persos": ["biquette", "jeanmi"], "texte": "La semaine est bloquée. Biscotteville va revivre dimanche pour toujours. Toutes les boulangeries sont fermées.", "effet": "boom", "emoji": "🥖"},
     {"decor": "place_nuit", "qui": "biquette", "persos": ["biquette"], "texte": "Très bien. Je vais aller chercher le mardi moi-même. Et il va m'écouter.", "effet": "zoom", "emoji": "😎"},
+    {"decor": "place_nuit", "qui": "jeanmi", "persos": ["biquette", "jeanmi"], "texte": "Mais madame, personne ne sait où il habite !", "emoji": "🗺️"},
     {"decor": "rue", "qui": "narrateur", "persos": ["gerard"], "texte": "Pendant ce temps, quelqu'un cache le lundi dans son nid.", "emoji": "👀"},
     {"decor": "rue", "qui": "gerard", "persos": ["gerard"], "texte": "Rourou. Personne ne saura jamais.", "effet": "zoom", "emoji": "😈"},
     {"decor": "place", "qui": "narrateur", "persos": ["biquette", "gerard", "jeanmi"], "texte": "Partie deux : Boss Biquette contre le pigeon. Dis en commentaire quel jour elle doit interdire.", "effet": "boom", "emoji": "👇"}

@@ -7,7 +7,7 @@
   "MA MÈRE A",
   "UNE CLÉ POUR MOI"
  ],
- "legende": "Elle tient la clé… 🔑 REMONTÉE, partie 2. Regarde bien ses mains. Et toi, tu as fait quoi deux fois aujourd'hui ? #remontee #histoire #animation #mystere · Voix : SIWIS (CC-BY 4.0)",
+ "legende": "Elle tient la clé… 🔑 REMONTÉE, partie 2. Regarde bien ses mains. Et toi, tu as fait quoi deux fois aujourd'hui ? #remontee #histoire #animation #mystere",
  "scenes": [
   {
    "decor": "bureau",
@@ -22,7 +22,8 @@
    "dos": [
     "lulu"
    ],
-   "emoji": "🔑"
+   "emoji": "🔑",
+   "voix": "lulu"
   },
   {
    "decor": "bureau",
@@ -33,7 +34,8 @@
    "cadre": "lulu",
    "texte": "Moi, c'est Lulu. J'ai huit ans. Et jusqu'à ce soir, je croyais que j'étais une vraie fille.",
    "sobre": true,
-   "effet": "zoom"
+   "effet": "zoom",
+   "voix": "lulu"
   },
   {
    "decor": "bureau",
@@ -50,7 +52,8 @@
      -2
     ]
    },
-   "effet": "coeur"
+   "effet": "coeur",
+   "voix": "lulu"
   },
   {
    "decor": "bureau",
@@ -64,7 +67,8 @@
    "action": {
     "lulu": "sursaut"
    },
-   "emoji": "😰"
+   "emoji": "😰",
+   "voix": "mere"
   },
   {
    "decor": "bureau",
@@ -78,7 +82,8 @@
    "effet": "boom",
    "action": {
     "lulu": "penche"
-   }
+   },
+   "voix": "lulu"
   },
   {
    "decor": "bureau",
@@ -90,7 +95,8 @@
    "texte": "Quand elle m'a pris la main, ses doigts étaient froids. Froids comme une cuillère.",
    "sobre": true,
    "effet": "zoom",
-   "emoji": "🥶"
+   "emoji": "🥶",
+   "voix": "lulu"
   },
   {
    "decor": "rue",
@@ -107,7 +113,8 @@
      1
     ]
    },
-   "effet": "secousse"
+   "effet": "secousse",
+   "voix": "lulu"
   },
   {
    "decor": "rue",
@@ -121,7 +128,8 @@
    "action": {
     "lulu": "pointe"
    },
-   "effet": "montee"
+   "effet": "montee",
+   "voix": "lulu"
   },
   {
    "decor": "place_nuit",
@@ -133,7 +141,8 @@
    "texte": "Les voisins sont sortis. Ils marchaient tous au même rythme.",
    "sobre": true,
    "foule": true,
-   "effet": "coeur"
+   "effet": "coeur",
+   "voix": "lulu"
   },
   {
    "decor": "place_nuit",
@@ -146,7 +155,8 @@
    "sobre": true,
    "foule": true,
    "insert": "horloge",
-   "effet": "coeur"
+   "effet": "coeur",
+   "voix": "lulu"
   },
   {
    "decor": "rue",
@@ -163,7 +173,8 @@
      2,
      0
     ]
-   }
+   },
+   "voix": "lulu"
   },
   {
    "decor": "rue",
@@ -177,7 +188,8 @@
    "sobre": true,
    "action": {
     "gerard": "hoche"
-   }
+   },
+   "voix": "lulu"
   },
   {
    "decor": "rue",
@@ -189,7 +201,8 @@
    "cadre": "gerard",
    "texte": "Il a regardé à gauche. Il a regardé à droite. Et il a parlé.",
    "sobre": true,
-   "effet": "montee"
+   "effet": "montee",
+   "voix": "lulu"
   },
   {
    "decor": "rue",
@@ -204,7 +217,8 @@
    "action": {
     "gerard": "pointe"
    },
-   "emoji": "☝️"
+   "emoji": "☝️",
+   "voix": "gerard"
   },
   {
    "decor": "rue",
@@ -218,7 +232,8 @@
    "sobre": true,
    "action": {
     "lulu": "sursaut"
-   }
+   },
+   "voix": "lulu"
   },
   {
    "decor": "rue",
@@ -232,7 +247,8 @@
    "effet": "zoom",
    "dos": [
     "gerard"
-   ]
+   ],
+   "voix": "gerard"
   },
   {
    "decor": "place_nuit",
@@ -251,7 +267,8 @@
     ]
    },
    "foule": true,
-   "effet": "coeur"
+   "effet": "coeur",
+   "voix": "lulu"
   },
   {
    "decor": "place_nuit",
@@ -263,7 +280,8 @@
    "texte": "Elle avait quelque chose dans la main. Une clé neuve. Avec mon prénom dessus.",
    "sobre": true,
    "emoji": "🗝️",
-   "effet": "boom"
+   "effet": "boom",
+   "voix": "lulu"
   },
   {
    "decor": "rue",
@@ -273,9 +291,23 @@
     "lulu"
    ],
    "cadre": "gerard",
-   "texte": "Gérard m'a chuchoté : à partir de maintenant, ils vont essayer de te faire répéter.",
+   "texte": "Gérard m'a chuchoté :",
    "sobre": true,
-   "effet": "coeur"
+   "effet": "coeur",
+   "voix": "lulu"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "gerard",
+    "lulu"
+   ],
+   "cadre": "gerard",
+   "texte": "À partir de maintenant, ils vont essayer de te faire répéter.",
+   "sobre": true,
+   "effet": "coeur",
+   "voix": "gerard"
   },
   {
    "decor": "rue",
@@ -284,13 +316,30 @@
     "lulu"
    ],
    "cadre": "lulu",
-   "texte": "Et juste derrière lui, une voix a dit : bonjour, Lulu. Bonjour, Lulu. Bonjour, Lulu.",
+   "texte": "Et juste derrière lui, une voix a dit :",
    "sobre": true,
    "effet": "secousse",
    "action": {
     "lulu": "sursaut"
    },
-   "emoji": "😨"
+   "emoji": "😨",
+   "voix": "lulu"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Bonjour, Lulu. Bonjour, Lulu. Bonjour, Lulu.",
+   "sobre": true,
+   "effet": "secousse",
+   "action": {
+    "lulu": "sursaut"
+   },
+   "emoji": "😨",
+   "voix": "mere"
   },
   {
    "decor": "place_nuit",
@@ -302,7 +351,8 @@
    "texte": "Et toi, tu as fait quoi deux fois aujourd'hui ? Partie trois bientôt.",
    "sobre": true,
    "effet": "boom",
-   "emoji": "👇"
+   "emoji": "👇",
+   "voix": "lulu"
   }
  ]
 }

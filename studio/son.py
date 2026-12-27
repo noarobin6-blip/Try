@@ -42,8 +42,16 @@ def ecrire(chemin, x: np.ndarray) -> None:
         w.writeframes((x * 32767).astype(np.int16).tobytes())
 
 
-def voix(texte: str, reglage: dict, langue: str) -> np.ndarray:
-    """Voix neurale française, puis hauteur et vitesse propres à chaque personnage."""
+def voix(texte: str, reglage: dict, langue: str, jouee: Path | None = None) -> np.ndarray:
+    """Voix jouée déjà calculée si elle existe, sinon voix Piper ajustée au personnage."""
+    if jouee and jouee.exists():
+        with tempfile.TemporaryDirectory() as tmp:
+            fini = Path(tmp) / "fini.wav"
+            filtres = ("silenceremove=start_periods=1:start_threshold=-48dB,areverse,"
+                       "silenceremove=start_periods=1:start_threshold=-48dB,areverse,loudnorm=I=-16")
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(jouee), "-af", filtres,
+                            "-ar", str(SR), "-ac", "1", "-c:a", "pcm_s16le", str(fini)], check=True)
+            return _lire(fini)
     hauteur, vitesse = reglage["hauteur"], reglage["vitesse"]
     with tempfile.TemporaryDirectory() as tmp:
         brut, fini = Path(tmp) / "brut.wav", Path(tmp) / "fini.wav"

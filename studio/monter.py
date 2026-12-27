@@ -15,7 +15,8 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 sys.path.insert(0, str(Path(__file__).parent))
-import son  # noqa: E402
+import son
+import voix_qwen  # noqa: E402
 
 RACINE = Path(__file__).resolve().parent.parent
 W, H, IPS = 1080, 1920, 30
@@ -47,7 +48,8 @@ def preparer(episode: dict, bible: dict) -> tuple[list, np.ndarray]:
     """Synthétise les voix, cale chaque scène sur sa réplique et mixe la bande son."""
     scenes, debut = [], 0.0
     for s in episode["scenes"]:
-        audio = son.voix(s["texte"], bible["personnages"][s["qui"]]["voix"], bible["langue"])
+        audio = son.voix(s["texte"], bible["personnages"][s["qui"]]["voix"], bible["langue"],
+                         voix_qwen.cle(s["voix"], s["texte"]) if "voix" in s else None)
         duree = len(audio) / son.SR + 0.2
         scenes.append({**s, "debut": debut, "duree": duree, "audio": audio})
         debut += duree

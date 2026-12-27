@@ -258,6 +258,11 @@ def bruit(nom):
     if nom == "grondement":
         x = np.convolve(rng.standard_normal(t.size), np.ones(260) / 260, "same")
         return 5.5 * x * np.sin(np.pi * np.clip(t / 2, 0, 1)) + 0.4 * np.sin(2 * np.pi * 38 * t) * np.sin(np.pi * t / 2)
+    if nom == "eternuement":  # deux inspirations, puis l'explosion
+        x = np.convolve(rng.standard_normal(t.size), np.ones(4) / 4, "same")
+        appel = x * (np.exp(-((t - 0.12) / 0.06) ** 2) + 1.2 * np.exp(-((t - 0.34) / 0.07) ** 2)) * 0.35
+        u = np.clip(t - 0.55, 0, None)
+        return appel + (t >= 0.55) * (1.4 * x * np.exp(-u * 11) + 0.5 * np.sin(2 * np.pi * (620 - 700 * u) * u) * np.exp(-u * 13))
     if nom == "cloche":
         return 0.3 * sum(a * np.sin(2 * np.pi * 196 * h * t) * np.exp(-t * d) for h, a, d in ((0.5, 0.7, 0.8), (1, 1, 1.2), (1.19, 0.7, 1.6), (1.5, 0.5, 2), (2, 0.6, 2.4), (2.67, 0.35, 3.5), (4, 0.2, 6)))
     if nom == "eclat":

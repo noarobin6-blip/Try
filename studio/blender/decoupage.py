@@ -332,4 +332,40 @@ def treize():
     ]
 
 
-HISTOIRES = {"treize": treize, "gomme": gomme, "couleurs": couleurs, "pardon": pardon, "chaise": chaise}
+def geant():
+    """Le géant qui comptait : version simple et émouvante, mêmes personnages que « treize »."""
+    def D(img, part=1.0, mv="avant", pause=0, **fx):
+        return {"img": img, "part": part, "mv": mv, "pause": pause, "fx": fx}
+    return [
+        [D("p00a", 1.3, secousse=22, jusque=0.5), D("p03b", 1.0), D("p04a", 1.0, secousse=20)],
+        [D("p00b", 1.2, "arriere"), D("p26b", 1.0)],
+        [D("p03a", 1.1, "arriere"), D("p02b", 0.9, secousse=34), D("p00c", 0.9)],
+        [D("p06a", 1.1), D("p06b", 1.0)],
+        [D("g04a", 1.5), D("g04b", 1.0)],
+        [D("g05a")],
+        [D("p02a", secousse=8)],
+        [D("p07a", 0.9), D("p07b", 0.8), D("p11a", 1.2)],
+        [D("p08a")],
+        [D("p09a", pause=0.35)],
+        [D("p12a", 1.0), D("g10a", 1.1)],
+        [D("p19a", pause=0.2, secousse=18)],
+        [D("p20a", 1.0), D("p20b", 1.0), D("p20c", 0.9)],
+        [D("p21a", 1.2), D("p21b", 1.1)],
+        [D("p22a", pause=0.4)],
+        [D("p24a", pause=0.5)],
+        [D("g16a")],
+        [D("g17a", 1.0, pause=0.5, secousse=24)],
+        [D("g17b", 0.9, secousse=12), D("g18a", 1.4)],
+        [D("p03c", pause=0.5, secousse=16)],
+        [D("g20a")],
+        [D("p25a", pause=0.6)],
+        [D("g22a", pause=0.5)],
+        [D("p17b", 1.0), D("g23a", 1.5, "arriere")],
+        [D("p23b", 1.0), D("g22a", 1.0, "arriere")],
+        [D("p25b", mv="arriere")],
+        [D("g26a", pause=0.6)],
+        [D("p27a", 1.0), D("p27b", 1.4, secousse=10)],
+    ]
+
+
+HISTOIRES = {"geant": geant, "treize": treize, "gomme": gomme, "couleurs": couleurs, "pardon": pardon, "chaise": chaise}

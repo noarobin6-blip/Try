@@ -37,6 +37,32 @@ CLIMATS = {"treize": [(0, "danger"), (1, "vif"), (2, "danger"), (4, "vide"), (5,
                      (22, "vide"), (24, "triomphe"), (25, "tendre"), (26, "enquete"), (28, "tendre"), (31, "vif"), (32, "triomphe"), (34, "fin")]}
 
 
+# musiques composées (studio/composer.py) : morceau à partir de chaque réplique, "" = silence
+MUSIQUES = {"geant": [(0, "menace"), (3, "nuit"), (6, "menace"), (10, "nuit"), (11, "menace"), (15, ""), (16, "nuit"), (17, ""), (18, "menace"), (19, ""), (21, "coeur"), (27, "nuit")]}
+
+
+def bande_composee(nom, repliques, fin):
+    """Enchaîne les morceaux en fondus ; chacun reprend là où il s'était arrêté."""
+    n, y, places = int(fin * SR), np.zeros(int(fin * SR) + SR), {}
+    bornes = [(repliques[i]["debut"], m) for i, m in MUSIQUES[nom]] + [(fin, "")]
+    for (t0, m), (t1, _) in zip(bornes, bornes[1:]):
+        if not m:
+            continue
+        x = lire(RACINE / f"sorties/histoires/{nom}/musique/{m}.wav").astype(np.float64)
+        x *= 0.17 / (np.sqrt((x ** 2).mean()) + 1e-9)
+        fondu = int(0.35 * SR)
+        long = int((t1 - t0) * SR) + fondu
+        depart = places.get(m, 0)
+        bout = np.take(x, np.arange(depart, depart + long), mode="wrap")
+        places[m] = depart + long
+        bout[:fondu] *= np.linspace(0 if t0 > 0 else 0.7, 1, fondu)
+        bout[-fondu:] *= np.linspace(1, 0, fondu)
+        bande.poser(y, bout, t0)
+    y = np.tanh(1.1 * y[:n])
+    y[-SR:] *= np.linspace(1, 0.2, SR)
+    return y
+
+
 def cle_vue(v):
     """Empreinte de ce qui change l'image : deux plans identiques partagent le même rendu, d'une vidéo à l'autre."""
     utile = {k: v[k] for k in ("set", "ciel", "cam", "acteurs", "objets", "nette", "ouv", "rempl", "eteint") if k in v}
@@ -44,6 +70,11 @@ def cle_vue(v):
 
 
 SONS = {  # n° de réplique : bruitages (nom, position 0-1 dans la réplique, gain)
+    "geant": {0: [("grondement", 0, .9), ("boum", 0, 1), ("boum", .62, .9)], 1: [("souffle", 0, .6)], 2: [("boum", .1, .7), ("boum", .5, 1), ("grondement", .45, .8)], 3: [("souffle", 0, .7)],
+              4: [("toc", 0, .6), ("souffle", .15, 1)], 5: [("montee", .2, .8), ("boum", .9, .9)], 6: [("cloche", 0, .9)], 7: [("souffle", 0, .7), ("souffle", .5, .6)], 8: [("jeu", .7, 1)], 10: [("eclat", .62, .9)],
+              11: [("cloche", 0, 1), ("boum", .6, 1), ("grondement", .5, 1)], 12: [("boum", k, .7) for k in (.45, .55, .65, .75, .85, .95)], 13: [("boum", .02, .9), ("coeur", .45, .9)], 14: [("coeur", .1, 1)],
+              15: [("boum", 0, 1), ("grondement", 0, .7)], 16: [("eclat", 0, .7), ("boum", .5, .5), ("boum", .8, .35)], 17: [("souffle", .5, 1), ("eternuement", .95, 1)], 18: [("boum", .05, .9), ("boum", .2, 1), ("montee", .4, .9)],
+              19: [("boum", 0, 1), ("grondement", 0, 1)], 20: [("coeur", 0, 1), ("coeur", .5, 1)], 24: [("eclat", .5, .5)], 25: [("souffle", .4, .8)], 26: [("eclat", .4, .7)], 27: [("souffle", 0, .7), ("boum", .97, .8)]},
     "treize": {0: [("grondement", 0, .9), ("boum", 0, 1), ("boum", .62, .8)], 1: [("souffle", 0, .7), ("montee", .5, .8)], 2: [("cloche", .1, 1), ("boum", .52, 1), ("grondement", .5, 1)],
                3: [("boum", .02, .7), ("boum", .72, .6), ("boum", .82, .7), ("boum", .92, .9)], 4: [("grondement", 0, 1), ("boum", 0, 1)], 5: [("gommage", .15, .5), ("coeur", .7, .8)],
                6: [("souffle", 0, .7)], 7: [("toc", .1, .6), ("montee", .45, .8), ("boum", .8, .8)], 8: [("souffle", 0, .8), ("jeu", .75, 1)], 10: [("verre", .45, .8)], 11: [("souffle", 0, .8), ("boum", .5, .8)],
@@ -170,7 +201,9 @@ def preparer(nom):
             bande.poser(effets, bande.bruit(nom_s), q["debut"] + place * q["voix"], gain * 0.55)
     n = int(fin * SR)
     voix, effets = voix[:n], bande.reverb(effets[:n], 1.6, 0.16)
-    if nom in CLIMATS:
+    if nom in MUSIQUES:
+        musique = 1.5 * bande_composee(nom, repliques, fin)
+    elif nom in CLIMATS:
         musique = 1.25 * bande.musique_rythmee([(repliques[i]["debut"], c) for i, c in CLIMATS[nom]], fin)[:n]
     else:
         musique = bande.musique(h["ambiance"], fin)[:n]

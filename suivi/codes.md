@@ -49,6 +49,12 @@ Variante d'accroche : dire d'abord le résultat le plus fou de la fin.
   pertes de monétisation fin décembre 2026. Donc : une vidéo par jour au plus, chacune avec son idée, son personnage et sa mise en scène.
 - Ne jamais reprendre la règle, les personnages ou la chute d'un autre créateur.
 
+## 6 bis. Clarté (retour de la personne propriétaire, 28/12/2026 : « trop compliqué »)
+- Une histoire = **une question** que l'on peut dire en une phrase (« va-t-il emporter Lili ? »). Si elle demande de se souvenir de deux chiffres ou de trois suspects, couper.
+- Moins de 340 mots, phrases de moins de 12 mots, un seul retournement principal, expliqué en une phrase simple.
+- Musique : lente, froide, nostalgique (esprit « Snowfall », « Fallen Down »), composée ici avec `studio/composer.py` ; silences aux moments forts.
+- Ne montrer à la personne propriétaire que des extraits **animés**.
+
 ## 7. Liste à cocher avant de dessiner
 [ ] anomalie en 1 phrase, 1re image forte sans le son · [ ] 3 exemples concrets avant 15 s · [ ] héros à part · [ ] indices semés (3 au moins)
 [ ] solution tirée de la règle · [ ] moment public ou face-à-face · [ ] émotion vraie · [ ] silence avant la fin · [ ] dernière phrase qui reboucle

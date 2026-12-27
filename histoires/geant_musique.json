@@ -1,0 +1,23 @@
+{
+ "nuit": {
+  "style": "cold nostalgic ambient, slowed reverb felt piano melody, soft synth pad, distant music box, deep sub bass, slow lo-fi trap drums, melancholic winter night, dark fairy tale, catchy simple motif",
+  "duree": 60,
+  "bpm": 74,
+  "ton": "A minor",
+  "graine": 4
+ },
+ "menace": {
+  "style": "dark cinematic suspense, low staccato cellos, pizzicato strings, ticking clock percussion, deep booms, creeping music box, tense build-up, horror fairy tale, rhythmic and driving",
+  "duree": 50,
+  "bpm": 100,
+  "ton": "A minor",
+  "graine": 5
+ },
+ "coeur": {
+  "style": "emotional cinematic piano and warm strings, music box, tender and heartbreaking, slowly rising to a hopeful climax with soft drums and choir pads, magical winter night, animated film score",
+  "duree": 60,
+  "bpm": 74,
+  "ton": "A minor",
+  "graine": 6
+ }
+}

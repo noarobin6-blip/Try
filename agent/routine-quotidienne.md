@@ -25,6 +25,10 @@ Un visage ou un objet géant lisible, 2 à 5 mots, texte dans le carré central,
 YouTube : envoyer via `thumbnailImageId`. TikTok : la couverture est la première image de la vidéo ; la placer en tête du montage.
 
 ## Format actuel : histoires complètes (décision du 27/12/2026)
+**Nouvel axe (27/12/2026, 22 h) : le conte noir illustré**, voir « Notre pâte » dans `suivi/benchmark.md`. On sort du style Roblox.
+Fabrication : `studio/conter.sh <nom>` (dessins FLUX.2 klein, animation LTX-Video, voix Qwen3, tout en local et gratuit). Textes dans `histoires/<nom>.json`,
+dessins et gestes dans `histoires/<nom>_images.json`, ordre des plans dans `studio/blender/decoupage.py`. Contrôler chaque film animé :
+s'il se déforme, supprimer le `.mp4`, le montage utilise alors le dessin en relief. Le moteur Blender reste disponible mais n'est plus la priorité.
 **Consignes du 27/12/2026 au soir** : durée 2 à 3 min, plan toutes les 2 s environ, narrateur `raconteur` (jeune, vif), musique rythmée qui suit l'histoire
 (`CLIMATS` dans `studio/assembler.py`), image choc dès la première seconde, une ou deux références jeunes choisies dans `suivi/veille.md`.
 Aller vite : `cle_vue` réutilise tout plan déjà rendu ; reprendre des plans existants (`C(n)` dans `decoupage.gomme`) avant d'en créer.

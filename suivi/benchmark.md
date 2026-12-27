@@ -92,3 +92,14 @@ Meilleure : « la mer monte d'un étage chaque année » (130 s, 3,9 M). Transcr
 ## Moussa City, enregistrement d'écran (7 s)
 Un plan toutes les 1,8 s environ ; caméra toujours en mouvement ; **un objet spectaculaire par plan** (cerf d'étoiles, porte lumineuse,
 serrure géante) ; matières riches, particules, profondeur ; sous-titres blancs, 2 à 4 mots.
+
+## @LittleTimmy (enregistrement d'écran, 12 s, 27/12/2026) : 1,3 M de likes en 3 jours
+Dessin animé sombre, contours noirs, clair-obscur bleu nuit et ambre. **Monstre plein écran dès la première image**, immobile, regard caméra.
+Phrase simple et banale (« Little Timmy gardait encore Lucy ») sur une image qui dit le danger : c'est l'écart qui accroche.
+Un objet qu'on comprend sans son (la pancarte « sage ou méchant ? »), 1 à 3 mots de sous-titre dont un rouge, un plan toutes les 1 à 2,7 s.
+Guides lus (vendeurs d'outils, à prendre avec prudence) : question ouverte dès la 1re seconde ; exemples concrets avant 15 s ;
+pas de « partie 2 » en ouverture ; dernière phrase qui reboucle sur la première (virvid.ai, tryclico.com, toktraction.app, vhoo.ai).
+
+## Notre pâte : le conte noir illustré
+Encre épaisse et gouache, nuit bleue, une lumière ambre, cirés jaunes, neige. Un personnage culte par histoire (le Compteur).
+Structure : anomalie en première phrase, enquête que le spectateur mène aussi, indices visibles, révélation émotive, ruse, dernière phrase qui relance la boucle.

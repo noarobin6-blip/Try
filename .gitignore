@@ -1,16 +1,5 @@
-# Artefacts générés
-rapport.html
+sorties/
 __pycache__/
 *.py[cod]
-
-# Données réelles : elles ne doivent jamais partir dans le dépôt
-*.xlsx
-*.xls
-*.csv
-!exemple_*.xlsx
-
-# Environnements et secrets
-.venv/
-venv/
-.streamlit/secrets.toml
-.DS_Store
+.env
+*.key

@@ -1,0 +1,31 @@
+{
+  "serie": "Boss Biquette est la maire",
+  "ville": "Biscotteville",
+  "langue": "fr-FR",
+  "regle_d_or": "Chaque épisode raconte une vraie histoire : un décret absurde, une conséquence inattendue, une chute. Jamais deux épisodes avec la même structure de gags.",
+  "personnages": {
+    "narrateur": { "nom": "", "voix": { "hauteur": 0.9, "vitesse": 1.16 } },
+    "biquette": {
+      "nom": "Boss Biquette",
+      "caractere": "Chèvre maire de Biscotteville. Sûre d'elle, décide tout en une seconde, n'a jamais tort.",
+      "voix": { "hauteur": 1.12, "vitesse": 1.08, "chevrotement": true }
+    },
+    "jeanmi": {
+      "nom": "Jean-Mi la baguette",
+      "caractere": "Adjoint paniqué. Apporte toujours la mauvaise nouvelle.",
+      "voix": { "hauteur": 1.45, "vitesse": 1.18 }
+    },
+    "gerard": {
+      "nom": "Gérard le pigeon",
+      "caractere": "Chef de l'opposition. Râle, complote, pense aux miettes.",
+      "voix": { "hauteur": 0.72, "vitesse": 1.08 }
+    }
+  },
+  "format": {
+    "largeur": 1080,
+    "hauteur": 1920,
+    "images_par_seconde": 30,
+    "duree_min_s": 61,
+    "duree_max_s": 90
+  }
+}

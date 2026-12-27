@@ -8,10 +8,11 @@ filtre() { grep -a --line-buffered -oE "(IMAGE|FILM) .*|^[0-9]+/.*|[A-Za-z]*Erro
 echo "début $h $(date +%T)"
 $ILL studio/illustrer.py $P $D 2>&1 | filtre
 $ILL studio/animer.py textes $P $D 2>&1 | filtre
-$VOIX studio/voix_qwen.py histoires/$h.json 2>&1 | filtre
-for g in 21 58; do HF_HUB_OFFLINE=0 python3 studio/assembler.py controler $h 2>&1 | filtre; [ "${PIPESTATUS[0]}" = 0 ] || GRAINE=$g $VOIX studio/voix_qwen.py histoires/$h.json 2>&1 | filtre; done
+HF_HUB_OFFLINE=0 $VOIX studio/voix_qwen.py histoires/$h.json 2>&1 | filtre
+for g in 21 58; do HF_HUB_OFFLINE=0 python3 studio/assembler.py controler $h 2>&1 | filtre; [ "${PIPESTATUS[0]}" = 0 ] || HF_HUB_OFFLINE=0 GRAINE=$g $VOIX studio/voix_qwen.py histoires/$h.json 2>&1 | filtre; done
 HF_HUB_OFFLINE=0 python3 studio/assembler.py preparer $h || exit 1
 $ILL studio/conte.py relief $h 2>&1 | filtre
 python3 studio/assembler.py monter $h && echo "PREMIER MONTAGE $(date +%T)"
+[ -f sorties/histoires/$h/plan.json ] || exit 1
 $ILL studio/animer.py films $P $D 2>&1 | filtre
 python3 studio/assembler.py monter $h && echo "FINI $h $(date +%T)"

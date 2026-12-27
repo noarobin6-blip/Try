@@ -194,9 +194,9 @@
    "geste": "The boy frowns, scratches his head, and blinks."
   },
   "p12a": {
-   "texte": "A row of coat hooks on a wooden school wall with yellow raincoats hanging in a line, one last hook is empty, amber light, long shadows.",
+   "texte": "Interior of an old school corridor: a long wooden board with thirteen iron hooks in one straight row, a small yellow raincoat hangs on every hook except the very last hook on the right, which is empty, a single lamp shines on the empty hook.",
    "refs": [],
-   "graine": 3,
+   "graine": 23,
    "geste": "The camera glides along the coats, the last empty hook, coats sway gently."
   },
   "p12b": {
@@ -276,9 +276,9 @@
    "geste": "The door opens, wind and snow blow inside, the coat flaps, the giant waits."
   },
   "p17b": {
-   "texte": "Close-up of a tiny green mitten holding the hand of a boy with a yellow sleeve, snowflakes, warm amber light, very emotional.",
+   "texte": "Close-up of two hands holding each other tightly in the falling snow: a tiny green wool mitten on the left grips a boy's bare hand with a yellow raincoat sleeve on the right, only the two hands and sleeves are visible, no faces, warm light, very emotional.",
    "refs": [],
-   "graine": 4,
+   "graine": 24,
    "geste": "The small green mitten squeezes the hand tightly and pulls."
   },
   "p18a": {
@@ -312,15 +312,15 @@
    "geste": "The giant fingertip moves from one hood to the next, each child flinches."
   },
   "p20c": {
-   "texte": "A row of children in yellow raincoats seen from the front, eyes tightly closed, teeth clenched, a huge white finger above the last ones.",
+   "texte": "Front view of a row of four children in yellow hooded raincoats, eyes tightly closed, teeth clenched in fear, and above them a huge white hand comes down from the top of the picture, its long index finger pointing down at the last child.",
    "refs": [],
-   "graine": 7,
+   "graine": 27,
    "geste": "The children tremble with their eyes closed, the finger passes over them."
   },
   "p21a": {
-   "texte": "A giant white finger stops in front of one single strange yellow raincoat, much too tall and lumpy, hood pulled down over the face, standing at the end of a row of small children in the snow.",
+   "texte": "A row of small children in yellow hooded raincoats standing side by side in the snow, and at the end of the row one suspicious raincoat twice as tall, lumpy and crooked, with the hood closed and no face visible. A giant white finger comes from above and stops in front of it.",
    "refs": [],
-   "graine": 3,
+   "graine": 23,
    "geste": "The giant finger stops and the lumpy coat wobbles strangely."
   },
   "p21b": {
@@ -330,20 +330,21 @@
    "geste": "The four small boots shuffle nervously under the coat, the shadow comes closer."
   },
   "p22a": {
-   "texte": "Cutaway view inside a yellow raincoat: Lili, the tiny girl from image 1 (blond pigtails, oversized yellow raincoat, green mittens) sits on the shoulders of Nino, the boy from image 2 (freckles, dark hair, yellow hooded raincoat, red scarf), both holding their breath, hands on their mouths, cheeks puffed, amber light through the cloth.",
+   "texte": "Inside one big yellow raincoat: Lili, the tiny girl from image 1 (blond pigtails, oversized yellow raincoat, green mittens) sits on the shoulders of one single boy, Nino, the boy from image 2 (freckles, dark hair, yellow hooded raincoat, red scarf). One girl on top, one boy below, only two children. Both hold their breath, cheeks puffed, eyes wide open, squeezed together, warm light through the yellow cloth.",
    "refs": [
     "ref_lili",
     "ref_nino"
    ],
-   "graine": 4,
+   "graine": 24,
    "geste": "The children hold their breath, cheeks puffed, eyes moving, trembling."
   },
   "p23a": {
-   "texte": "the Counter from image 1 (gigantic gaunt man, round cracked white moon head, pinhole eyes, wide black stitched smile, tally marks on his face, black coat, tall crooked top hat, long white fingers) puts his enormous moon face right in front of a small yellow hood, nose to nose, one black pinhole eye reflecting a tiny amber light.",
+   "texte": "Side view, two faces nose to nose: on the left the enormous head of the Counter from image 1 (gigantic gaunt man, round cracked white moon head, wide black stitched smile, black coat, tall crooked top hat); on the right, tiny, Lili, the tiny girl from image 2 (blond pigtails, oversized yellow raincoat, green mittens) hidden under her closed yellow hood, only her scared eyes visible. Cold breath between them.",
    "refs": [
-    "ref_compteur"
+    "ref_compteur",
+    "ref_lili"
    ],
-   "graine": 9,
+   "graine": 29,
    "geste": "The giant face comes closer and closer, the black eye looks around."
   },
   "p23b": {
@@ -396,9 +397,9 @@
    "geste": "The teacher slowly looks up from her list, her face turns pale, her pencil falls."
   },
   "p27b": {
-   "texte": "Rows of children in yellow raincoats sitting at school desks seen from the teacher's point of view, all smiling, and in the last row in the dark corner one extra child whose face is a small round white cracked moon with pinhole eyes and a stitched smile.",
+   "texte": "A dark classroom in the morning seen from the teacher's desk: smiling children in yellow raincoats sit at their desks in the foreground, and alone at the desk in the back center, lit by cold light, sits a child in a yellow raincoat whose head is a round white cracked porcelain moon with two pinhole eyes and a wide black stitched smile, staring at the viewer.",
    "refs": [],
-   "graine": 5,
+   "graine": 25,
    "geste": "The camera pushes in toward the last row, the moon-faced child slowly tilts his head and smiles."
   }
  }

@@ -166,7 +166,7 @@ def preparer(nom):
     presence = np.convolve(presence, np.ones(8820) / 8820, "same")
     mixage = voix + effets + musique * (0.30 - 0.17 * presence)
     (mixage / max(1.0, np.abs(mixage).max())).astype(np.float32).tofile(dossier / "son.f32")
-    (dossier / "plan.json").write_text(json.dumps({"titre": h["titre"], "accroche": h["accroche"], "duree": fin, "vues": vues, "repliques": repliques}))
+    (dossier / "plan.json").write_text(json.dumps({"titre": h["titre"], "accroche": h["accroche"], "accroche_y": h.get("accroche_y", 190), "duree": fin, "vues": vues, "repliques": repliques}))
     print(f"{nom} : {fin:.1f} s, {len(vues)} plans, {fin / len(vues):.1f} s par plan", flush=True)
 
 
@@ -409,7 +409,7 @@ def monter_morceau(nom, morceau):
         if "texte" in fx and u > 0.25:
             coller(im, pancarte(tuple(fx["texte"]), min(5, int((u - 0.25) * vue["duree"] * 30))), 150)
         if t < 2.4:
-            coller(im, accroche(min(6, int(t * 30))), 190)
+            coller(im, accroche(min(6, int(t * 30))), plan.get("accroche_y", 190))
         ffmpeg.stdin.write((np.clip(im, 0, 1) * 255).astype(np.uint8).tobytes())
     ffmpeg.stdin.close()
     if ffmpeg.wait():

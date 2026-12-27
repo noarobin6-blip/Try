@@ -1,7 +1,8 @@
 # Routine quotidienne de l'agent
 
 Rythme demandé : **3 vidéos par jour**, sans dépense. Objectif : des vidéos de qualité, puis apprendre de leurs chiffres.
-Trois vidéos = trois règles, héros et structures différents. Publication : la personne propriétaire **valide chaque jour** ; rien ne part sans son « publie ».
+Trois vidéos = trois règles, héros et structures différents. Publication : **automatique, sans relecture** pour les histoires fictives (autorisation donnée par la personne propriétaire).
+Personnes réelles, politique, sujet sensible : brouillon seulement, attendre son accord.
 Créneaux de départ : 12 h, 18 h, 21 h (à ajuster selon les chiffres).
 Calcul : rendu `studio/monter.py` (gratuit) tant que Kaggle refuse le compte ; Modal seulement dans le crédit offert.
 
@@ -10,7 +11,7 @@ Calcul : rendu `studio/monter.py` (gratuit) tant que Kaggle refuse le compte ; M
 3. **Choix.** Sept jours minimum par format avant de juger. Garder le meilleur, remplacer le plus faible par un nouvel essai.
 4. **Écriture.** Nouvel épisode dans `episodes/`, selon `univers/bible.json`. Histoire neuve, pas de copie d'un créateur ni d'une marque.
 5. **Montage.** `python3 studio/monter.py episodes/NNN-....json`, puis regarder `planche.jpg`. Durée 61-90 s.
-6. **Publication.** Programmer dans Metricool en **brouillon** tant que la personne propriétaire n'a pas autorisé la publication automatique. Cocher la mention « contenu généré par IA ».
+6. **Publication.** Via vidIQ (envoi du fichier, brouillon, puis publication ou programmation aux créneaux ci-dessus), sur les comptes reliés. Cocher la mention « contenu généré par IA ». Contrôler la planche avant : en cas de défaut visible, corriger ou ne pas publier. Ne jamais publier deux fois la même vidéo (vérifier `suivi/journal.md`).
 7. **Enregistrer.** Commit de l'épisode et du journal.
 
 ## Veille et idées

@@ -1,7 +1,8 @@
 # Routine quotidienne de l'agent
 
 Rythme demandé : **3 vidéos par jour**, sans dépense. Objectif : des vidéos de qualité, puis apprendre de leurs chiffres.
-Trois vidéos = trois règles, héros et structures différents. Créneaux de départ : 12 h, 18 h, 21 h (à ajuster selon les chiffres).
+Trois vidéos = trois règles, héros et structures différents. Publication : la personne propriétaire **valide chaque jour** ; rien ne part sans son « publie ».
+Créneaux de départ : 12 h, 18 h, 21 h (à ajuster selon les chiffres).
 Calcul : rendu `studio/monter.py` (gratuit) tant que Kaggle refuse le compte ; Modal seulement dans le crédit offert.
 
 1. **Chiffres.** Lire dans Metricool les vues, la rétention et les abonnés des vidéos publiées. Les noter dans `suivi/journal.md`.

@@ -354,6 +354,28 @@ function monde(nom) {
   return v;
 }
 
+/* compteur flottant au-dessus des têtes : aura = {nom: [avant, après]} */
+const etiquettes = new Map();
+function etiquette(valeur) {
+  if (!etiquettes.has(valeur)) {
+    const c = document.createElement('canvas');
+    c.width = 512; c.height = 160;
+    const g = c.getContext('2d');
+    g.font = 'bold 84px "DejaVu Sans"'; g.textAlign = 'center'; g.textBaseline = 'middle';
+    g.lineWidth = 18; g.strokeStyle = '#140a1e'; g.lineJoin = 'round';
+    const texte = `${valeur.toLocaleString('fr-FR')} aura`;
+    let corps = 84;
+    while (g.measureText(texte).width > 480) g.font = `bold ${corps -= 4}px "DejaVu Sans"`;
+    g.strokeText(texte, 256, 80);
+    g.fillStyle = valeur <= 0 ? '#ff3b4f' : valeur > 5000 ? '#ffd83d' : '#66f08a';
+    g.fillText(texte, 256, 80);
+    const t = new THREE.CanvasTexture(c);
+    t.encoding = THREE.sRGBEncoding;
+    etiquettes.set(valeur, new THREE.SpriteMaterial({ map: t, depthTest: false }));
+  }
+  return etiquettes.get(valeur);
+}
+
 /* ---------- mise en scène ---------- */
 /* Un personnage peut grandir pendant une scène : tailles = {nom: [avant, après]}. */
 function taille(e, nom) {
@@ -377,7 +399,7 @@ window.rendre = (e) => {
   for (const [nom, a] of Object.entries(acteurs)) {
     const rang = e.persos.indexOf(nom);
     a.g.visible = rang >= 0;
-    if (rang < 0) continue;
+    if (rang < 0) { if (a.compteur) a.compteur.visible = false; continue; }
     const parle = nom === e.qui, n = parle ? e.niveau : 0, t = e.t;
     a.g.scale.setScalar(taille(e, nom));
     a.g.position.set(places[rang], parle ? Math.abs(Math.sin(t * 9)) * n * 0.35 : 0, parle ? 0.3 : 0);
@@ -416,6 +438,15 @@ window.rendre = (e) => {
     if (geste === 'penche') a.corps.rotation.x = 0.35 * Math.sin(Math.min(e.t / 0.8, 1) * Math.PI / 2);
     else a.corps.rotation.x = 0;
     if (geste === 'hoche') a.tete.rotation.x = Math.sin(e.t * 7) * 0.3;
+    const aura = e.aura[nom];
+    if (!a.compteur) { a.compteur = new THREE.Sprite(etiquette(0)); a.compteur.scale.set(2.3, 0.72, 1); s.add(a.compteur); }
+    a.compteur.visible = !!aura;
+    if (aura) {
+      const p = Math.min(Math.max((e.t - 0.25) / 0.8, 0), 1);
+      const brut = aura[0] + (aura[1] - aura[0]) * p;
+      a.compteur.material = etiquette(p > 0 && p < 1 ? Math.round(brut / 100) * 100 : Math.round(brut));
+      a.compteur.position.set(a.g.position.x, a.haut + 0.55, a.g.position.z);
+    }
     a.bouche.scale.y = 1 + n * 4.5;
     if (a.yeux) a.yeux.forEach((o) => { o.scale.y = (t + rang * 1.3) % 3.1 < 0.12 ? 0.12 : 1; });
   }

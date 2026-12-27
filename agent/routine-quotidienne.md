@@ -3,12 +3,24 @@
 À exécuter une fois par jour. Objectif : une vidéo de qualité, puis apprendre de ses chiffres.
 
 1. **Chiffres.** Lire dans Metricool les vues, la rétention et les abonnés des vidéos publiées. Les noter dans `suivi/journal.md`.
-2. **Veille.** Chercher ce qui monte (France puis États-Unis). Noter la source et la date. Ne pas inventer de tendance.
+2. **Veille.** Voir « Veille et idées » ci-dessous.
 3. **Choix.** Sept jours minimum par format avant de juger. Garder le meilleur, remplacer le plus faible par un nouvel essai.
 4. **Écriture.** Nouvel épisode dans `episodes/`, selon `univers/bible.json`. Histoire neuve, pas de copie d'un créateur ni d'une marque.
 5. **Montage.** `python3 studio/monter.py episodes/NNN-....json`, puis regarder `planche.jpg`. Durée 61-90 s.
 6. **Publication.** Programmer dans Metricool en **brouillon** tant que la personne propriétaire n'a pas autorisé la publication automatique. Cocher la mention « contenu généré par IA ».
 7. **Enregistrer.** Commit de l'épisode et du journal.
+
+## Veille et idées
+Les exemples donnés par la personne propriétaire (« clock it », Harry Potter, présidentielle, Teddy Riner) montrent la
+démarche : partir de ce dont les jeunes parlent **cette semaine**. Ne pas les recopier en boucle.
+
+Chaque jour, remplir `suivi/veille.md` dans cinq cases, avec source et date :
+expressions et gestes · mèmes et sons · personnalités et événements · univers de fiction · formats qui percent (vidIQ).
+
+Noter chaque idée sur 5 : fraîcheur, comprise en 2 secondes, visuelle en blocs, envie de commenter, sans risque.
+Produire la mieux notée. Une référence par épisode reste un clin d'œil : l'histoire doit tenir sans elle.
+Personnes réelles : citées, jamais dessinées ni imitées, aucune parole inventée. Univers protégés : clin d'œil verbal
+seulement, personnages et décors originaux.
 
 ## Ne jamais faire
 - Dépenser de l'argent au-delà du budget validé.

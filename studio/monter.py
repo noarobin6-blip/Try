@@ -123,7 +123,7 @@ def etats_3d(scenes: list, total: float) -> list[dict]:
         morceau = s["audio"][i: i + son.SR // IPS]
         niveau = min(float(np.sqrt(np.mean(morceau ** 2))) * 5, 1.0) if morceau.size else 0.0
         etats.append({"sobre": s.get("sobre", False), "scene": k, "duree": s["duree"], "marche": s.get("marche", {}),
-                      "action": s.get("action", {}), "insert": s.get("insert", ""), "objet": s.get("objet", ""), "decor": s["decor"], "persos": s["persos"], "qui": s["qui"],
+                      "action": s.get("action", {}), "insert": s.get("insert", ""), "aura": s.get("aura", {}), "objet": s.get("objet", ""), "decor": s["decor"], "persos": s["persos"], "qui": s["qui"],
                       "effet": s.get("effet", ""), "foule": bool(s.get("foule")), "tailles": s.get("tailles", {}),
                       "cadre": s.get("cadre", ""), "dos": s.get("dos", []), "cle": bool(s.get("cle")),
                       "fige": bool(s.get("fige")), "t": t, "temps": temps,

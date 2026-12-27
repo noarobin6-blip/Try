@@ -1,0 +1,339 @@
+{
+ "numero": 1,
+ "titre": "Zéro aura",
+ "ambiance": "mystere",
+ "accroche": [
+  "À ZÉRO D'AURA,",
+  "TU DISPARAIS"
+ ],
+ "legende": "Dans ma ville, à 0 d'aura tu disparais 💀 Commente AURA pour sauver Lulu. Partie 2 demain. Voix : SIWIS (CC-BY 4.0). #aura #clockit #sixseven #danscetteville #animation",
+ "scenes": [
+  {
+   "decor": "place",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Dans ma ville, à zéro d'aura, tu disparais.",
+   "sobre": true,
+   "effet": "boom",
+   "aura": {
+    "lulu": [
+     1000,
+     0
+    ]
+   },
+   "action": {
+    "lulu": "sursaut"
+   }
+  },
+  {
+   "decor": "place",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Et moi, il m'en reste cent.",
+   "sobre": true,
+   "effet": "zoom",
+   "aura": {
+    "lulu": [
+     100,
+     100
+    ]
+   },
+   "emoji": "💀"
+  },
+  {
+   "decor": "place",
+   "qui": "recit",
+   "persos": [
+    "biquette"
+   ],
+   "cadre": "biquette",
+   "texte": "La maire, elle, en a un million. Personne ne la clock.",
+   "sobre": true,
+   "aura": {
+    "biquette": [
+     5000,
+     1000000
+    ]
+   },
+   "marche": {
+    "biquette": [
+     0,
+     -3
+    ]
+   },
+   "emoji": "💅"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "gerard",
+    "lulu"
+   ],
+   "cadre": "gerard",
+   "texte": "Lundi, Gérard a dit six seven devant toute la rue.",
+   "sobre": true,
+   "aura": {
+    "gerard": [
+     2000,
+     2000
+    ]
+   },
+   "marche": {
+    "gerard": [
+     -2.5,
+     -1
+    ]
+   },
+   "action": {
+    "gerard": "hoche"
+   }
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "gerard"
+   ],
+   "cadre": "gerard",
+   "texte": "Moins deux mille. Il était cooked.",
+   "sobre": true,
+   "aura": {
+    "gerard": [
+     2000,
+     0
+    ]
+   },
+   "effet": "boom",
+   "emoji": "🫠"
+  },
+  {
+   "decor": "rue",
+   "qui": "recit",
+   "persos": [
+    "gerard"
+   ],
+   "cadre": "gerard",
+   "texte": "On n'a retrouvé que sa cravate.",
+   "sobre": true,
+   "effet": "secousse",
+   "aura": {
+    "gerard": [
+     0,
+     0
+    ]
+   },
+   "action": {
+    "gerard": "sursaut"
+   }
+  },
+  {
+   "decor": "bureau",
+   "qui": "recit",
+   "persos": [
+    "biquette"
+   ],
+   "cadre": "biquette",
+   "texte": "Alors hier, la maire a annoncé qu'elle se présente à la présidentielle.",
+   "sobre": true,
+   "effet": "montee",
+   "action": {
+    "biquette": "pointe"
+   },
+   "emoji": "🗳️"
+  },
+  {
+   "decor": "place",
+   "qui": "recit",
+   "persos": [
+    "biquette"
+   ],
+   "cadre": "biquette",
+   "texte": "Avant même Sylvain Durif. Le culot.",
+   "sobre": true,
+   "marche": {
+    "biquette": [
+     -3,
+     0
+    ]
+   },
+   "foule": true,
+   "aura": {
+    "biquette": [
+     1000000,
+     1000000
+    ]
+   }
+  },
+  {
+   "decor": "place",
+   "qui": "recit",
+   "persos": [
+    "biquette",
+    "lulu"
+   ],
+   "cadre": "biquette",
+   "texte": "Programme : mille d'aura pour tout le monde. La foule est devenue delulu.",
+   "sobre": true,
+   "foule": true,
+   "action": {
+    "biquette": "pointe"
+   },
+   "effet": "boom",
+   "emoji": "🤩"
+  },
+  {
+   "decor": "place",
+   "qui": "recit",
+   "persos": [
+    "jeanmi",
+    "lulu"
+   ],
+   "cadre": "jeanmi",
+   "texte": "Jean-Mi a voté pour elle deux fois. Il n'a même pas le droit, c'est une baguette.",
+   "sobre": true,
+   "marche": {
+    "jeanmi": [
+     -2,
+     0
+    ]
+   },
+   "action": {
+    "jeanmi": "sursaut"
+   },
+   "emoji": "🥖"
+  },
+  {
+   "decor": "place_nuit",
+   "qui": "recit",
+   "persos": [
+    "biquette"
+   ],
+   "cadre": "biquette",
+   "texte": "Sauf que moi, je l'ai suivie derrière la mairie.",
+   "sobre": true,
+   "dos": [
+    "biquette"
+   ],
+   "effet": "coeur",
+   "marche": {
+    "biquette": [
+     0,
+     3
+    ]
+   }
+  },
+  {
+   "decor": "place_nuit",
+   "qui": "recit",
+   "persos": [
+    "biquette",
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Et là, j'ai clock un détail.",
+   "sobre": true,
+   "dos": [
+    "biquette"
+   ],
+   "effet": "montee",
+   "action": {
+    "lulu": "penche"
+   },
+   "emoji": "🤏"
+  },
+  {
+   "decor": "place_nuit",
+   "qui": "recit",
+   "persos": [
+    "biquette"
+   ],
+   "cadre": "biquette",
+   "texte": "Son aura n'est pas à elle. Il y a une clé dans son dos.",
+   "sobre": true,
+   "dos": [
+    "biquette"
+   ],
+   "cle": true,
+   "insert": "cle",
+   "effet": "boom",
+   "emoji": "🔑"
+  },
+  {
+   "decor": "place_nuit",
+   "qui": "recit",
+   "persos": [
+    "biquette"
+   ],
+   "cadre": "biquette",
+   "texte": "Chaque tour de clé, elle prend cent d'aura à quelqu'un.",
+   "sobre": true,
+   "dos": [
+    "biquette"
+   ],
+   "cle": true,
+   "insert": "cle",
+   "effet": "coeur"
+  },
+  {
+   "decor": "place_nuit",
+   "qui": "recit",
+   "persos": [
+    "biquette",
+    "lulu"
+   ],
+   "cadre": "biquette",
+   "texte": "Elle s'est retournée. Elle m'a dit : toi, tu vois trop de choses.",
+   "sobre": true,
+   "effet": "zoom",
+   "action": {
+    "biquette": "pointe"
+   }
+  },
+  {
+   "decor": "place_nuit",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Elle a tourné la clé. Une fois.",
+   "sobre": true,
+   "effet": "secousse",
+   "aura": {
+    "lulu": [
+     100,
+     0
+    ]
+   },
+   "emoji": "😨"
+  },
+  {
+   "decor": "place_nuit",
+   "qui": "recit",
+   "persos": [
+    "lulu"
+   ],
+   "cadre": "lulu",
+   "texte": "Il me reste cinq secondes. Commente aura, ou je disparais.",
+   "sobre": true,
+   "effet": "boom",
+   "aura": {
+    "lulu": [
+     0,
+     0
+    ]
+   },
+   "action": {
+    "lulu": "sursaut"
+   },
+   "emoji": "👇"
+  }
+ ]
+}

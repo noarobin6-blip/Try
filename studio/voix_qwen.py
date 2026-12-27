@@ -19,6 +19,8 @@ REFS = RACINE / "univers" / "voix"
 CACHE = RACINE / "studio" / "modeles" / "cache"
 
 PERSONNAGES = {  # texte de l'extrait modèle, description de la voix
+    "conteur": ("Dans ma ville, si tout le monde dort en même temps, plus personne ne se réveille. Jamais. Alors chaque nuit, quelqu'un reste éveillé.",
+                "Voix d'un conteur français adulte, chaude, grave et douce, calme et posée, proche du micro, débit lent avec de vraies pauses, très naturelle."),
     "lulu": ("Dans ma ville, les gens ont un trou dans le dos. Et ma mère... tient la clé.",
              "Voix d'une petite fille de huit ans, française, effrayée, qui chuchote presque, débit posé, très naturelle."),
     "mere": ("Viens, ma chérie. Ça ne fait pas mal. Tu ne te souviendras de rien.",
@@ -41,7 +43,7 @@ def main(chemin: str) -> None:
         return Qwen3TTSModel.from_pretrained(f"Qwen/Qwen3-TTS-12Hz-1.7B-{nom}", device_map="cpu", dtype=torch.float32)
 
     episode = json.loads(Path(chemin).read_text())
-    repliques = [(s.get("voix", "lulu"), s["texte"]) for s in episode["scenes"]]
+    repliques = [(s.get("voix", "conteur"), s["texte"]) for s in episode["scenes"]]
     REFS.mkdir(parents=True, exist_ok=True)
     CACHE.mkdir(parents=True, exist_ok=True)
 

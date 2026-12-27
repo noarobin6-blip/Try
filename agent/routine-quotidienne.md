@@ -28,6 +28,10 @@ YouTube : envoyer via `thumbnailImageId`. TikTok : la couverture est la premièr
 **Une partie par jour** de la série en cours (`serie/remontee.md`), 90 à 120 s, sur TikTok et YouTube, avec miniature.
 Publier la partie N+1 seulement si la N est en ligne. Juger la série sur la rétention et les vues avant de la prolonger.
 
+## Voix
+Récit : « conteur » (validée par la personne propriétaire, ne pas la changer). Dialogues : une voix par personnage.
+`python studio/voix_qwen.py episodes/NNN.json` (voir l'installation en tête du fichier), puis le montage.
+
 ## Veille et idées
 Les exemples donnés par la personne propriétaire (« clock it », Harry Potter, présidentielle, Teddy Riner) montrent la
 démarche : partir de ce dont les jeunes parlent **cette semaine**. Ne pas les recopier en boucle.

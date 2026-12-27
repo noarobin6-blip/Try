@@ -23,7 +23,7 @@
     "lulu"
    ],
    "emoji": "🔑",
-   "voix": "lulu"
+   "voix": "conteur"
   },
   {
    "decor": "bureau",
@@ -35,7 +35,7 @@
    "texte": "Moi, c'est Lulu. J'ai huit ans. Et jusqu'à ce soir, je croyais que j'étais une vraie fille.",
    "sobre": true,
    "effet": "zoom",
-   "voix": "lulu"
+   "voix": "conteur"
   },
   {
    "decor": "bureau",
@@ -53,7 +53,7 @@
     ]
    },
    "effet": "coeur",
-   "voix": "lulu"
+   "voix": "conteur"
   },
   {
    "decor": "bureau",
@@ -83,7 +83,7 @@
    "action": {
     "lulu": "penche"
    },
-   "voix": "lulu"
+   "voix": "conteur"
   },
   {
    "decor": "bureau",
@@ -96,7 +96,7 @@
    "sobre": true,
    "effet": "zoom",
    "emoji": "🥶",
-   "voix": "lulu"
+   "voix": "conteur"
   },
   {
    "decor": "rue",
@@ -114,7 +114,7 @@
     ]
    },
    "effet": "secousse",
-   "voix": "lulu"
+   "voix": "conteur"
   },
   {
    "decor": "rue",
@@ -129,7 +129,7 @@
     "lulu": "pointe"
    },
    "effet": "montee",
-   "voix": "lulu"
+   "voix": "conteur"
   },
   {
    "decor": "place_nuit",
@@ -142,7 +142,7 @@
    "sobre": true,
    "foule": true,
    "effet": "coeur",
-   "voix": "lulu"
+   "voix": "conteur"
   },
   {
    "decor": "place_nuit",
@@ -156,7 +156,7 @@
    "foule": true,
    "insert": "horloge",
    "effet": "coeur",
-   "voix": "lulu"
+   "voix": "conteur"
   },
   {
    "decor": "rue",
@@ -174,7 +174,7 @@
      0
     ]
    },
-   "voix": "lulu"
+   "voix": "conteur"
   },
   {
    "decor": "rue",
@@ -189,7 +189,7 @@
    "action": {
     "gerard": "hoche"
    },
-   "voix": "lulu"
+   "voix": "conteur"
   },
   {
    "decor": "rue",
@@ -202,7 +202,7 @@
    "texte": "Il a regardé à gauche. Il a regardé à droite. Et il a parlé.",
    "sobre": true,
    "effet": "montee",
-   "voix": "lulu"
+   "voix": "conteur"
   },
   {
    "decor": "rue",
@@ -233,7 +233,7 @@
    "action": {
     "lulu": "sursaut"
    },
-   "voix": "lulu"
+   "voix": "conteur"
   },
   {
    "decor": "rue",
@@ -268,7 +268,7 @@
    },
    "foule": true,
    "effet": "coeur",
-   "voix": "lulu"
+   "voix": "conteur"
   },
   {
    "decor": "place_nuit",
@@ -281,7 +281,7 @@
    "sobre": true,
    "emoji": "🗝️",
    "effet": "boom",
-   "voix": "lulu"
+   "voix": "conteur"
   },
   {
    "decor": "rue",
@@ -294,7 +294,7 @@
    "texte": "Gérard m'a chuchoté :",
    "sobre": true,
    "effet": "coeur",
-   "voix": "lulu"
+   "voix": "conteur"
   },
   {
    "decor": "rue",
@@ -323,7 +323,7 @@
     "lulu": "sursaut"
    },
    "emoji": "😨",
-   "voix": "lulu"
+   "voix": "conteur"
   },
   {
    "decor": "rue",
@@ -352,7 +352,7 @@
    "sobre": true,
    "effet": "boom",
    "emoji": "👇",
-   "voix": "lulu"
+   "voix": "conteur"
   }
  ]
 }

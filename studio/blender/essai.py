@@ -6,12 +6,15 @@ Usage (dans une machine avec bpy) : python essai.py sortie.jpg [largeur hauteur 
 import math
 import random
 import sys
+import time
 
 import bpy
 from mathutils import Vector
 
-sortie = sys.argv[1]
-L, H, N = (int(a) for a in sys.argv[2:5]) if len(sys.argv) > 4 else (720, 1280, 96)
+args = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else sys.argv[1:]
+sortie = args[0]
+L, H, N = (int(a) for a in args[1:4]) if len(args) > 3 else (720, 1280, 96)
+IMAGES = int(args[4]) if len(args) > 4 else 1  # plus d'une : travelling, pour chronométrer
 
 bpy.ops.wm.read_factory_settings(use_empty=True)
 scene = bpy.context.scene
@@ -199,4 +202,11 @@ scene.view_settings.look = "AgX - Medium High Contrast"
 scene.render.image_settings.file_format = "JPEG"
 scene.render.image_settings.quality = 90
 scene.render.filepath = sortie
-bpy.ops.render.render(write_still=True)
+scene.render.use_persistent_data = True
+for i in range(IMAGES):
+    camera.location.x = 1.7 - 0.04 * i
+    camera.rotation_euler = (Vector((0.05, 0, 2.25)) - camera.location).to_track_quat("-Z", "Y").to_euler()
+    scene.render.filepath = sortie if i == 0 else sortie.replace(".jpg", f"_{i:03d}.jpg")
+    debut = time.time()
+    bpy.ops.render.render(write_still=True)
+    print(f"IMAGE {i} {time.time() - debut:.2f} s", flush=True)

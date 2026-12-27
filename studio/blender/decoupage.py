@@ -33,7 +33,7 @@ def couleurs():
     papi = lambda anim="assis", hum="content", **k: P("papi", G, 1.0, 62, anim, hum, **k)
     noe = lambda anim="assis", hum="content", **k: P("noe", D, 1.0, -62, anim, hum, **k)
     return [
-        [V("rue", "matin", [0.7, -2.6, 1.7, -0.75, 3.0, 1.35, 31], P("h3", 0.45, 2.3, 8, "mains", "surpris", gris=[0, 1]), odette(), part=1.5, fx={"petales": [0.66, 0.52], "gris": [0, 0.55]}),
+        [V("rue", "matin", [0.3, -4.0, 1.75, -1.0, 2.8, 1.3, 30], P("h3", 0.0, 2.0, 5, "mains", "surpris", gris=[0, 1]), odette(), part=1.5, fx={"petales": [0.68, 0.5], "gris": [0, 0.55]}),
          V("rue", "matin", "gros:h3", P("h3", 0.45, 2.3, 8, "calme", "triste", gris=[0.4, 1]), part=0.8, fx={"petales": [0.5, 0.6]}),
          V("cuisine", "matin", "plongee:noe", P("noe", 0, 0.8, 0, "mains", "surpris", gris=[0.1, 0.6]), part=1.3, fx={"petales": [0.5, 0.66]})],
         [V("rue", "matin", "plongee:h1", P("h1", 0.2, 2.0, 0, "mains", "surpris", gris=0.45), fx={"petales": [0.5, 0.66]}),

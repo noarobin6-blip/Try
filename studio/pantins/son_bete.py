@@ -9,7 +9,7 @@ from faster_whisper import WhisperModel
 A.VITESSE.update(conteur=1.36, gaston=1.24); A.SERRE = "silenceremove=stop_periods=-1:stop_duration=0.13:stop_silence=0.09:stop_threshold=-40dB,"; dossier = R / sys.argv[1]
 h = json.loads((R / "histoires/bete.json").read_text())["scenes"]
 PAUSE = {2: .22, 7: .06, 11: .05, 14: .05, 17: .06, 20: .38, 21: .05, 23: .05, 24: .06, 25: .06, 30: .9}
-m = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=4); t, D, fins, mots, voix, faibles = 1.0, [], [], [], [], []
+m = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=4); t, D, fins, mots, voix, faibles = .55, [], [], [], [], []
 for i, s in enumerate(h):
     x, inst, accord, ent = A.replique(m, s); fin_x = np.flatnonzero(np.abs(x) > .012); x = x[: fin_x[-1] + int(.03 * SR)] if fin_x.size else x
     D.append(t); voix.append(x); fins.append(t + x.size / SR); w = A.decoupe(s["texte"]); k = 0; inst = [min(v, x.size / SR) for v in inst]
@@ -63,5 +63,5 @@ morceau("menace", 0, d(3), 1.0, 4); morceau("gazette", d(3), d(4), 1.0); morceau
 morceau("menace", d(19), d(20) - .06, 1.0, 14); morceau("copain", d(20) + .2, d(24), 1.0, 0, .02); morceau("copain", d(24, 2), d(29), 1.0, 16); morceau("menace", d(29), d(30), 1.0, 20); morceau("copain", d(30), fin, 1.0, 30, .02, .5)
 q = np.ones(4410) / 4410; pr = np.convolve(np.clip(np.sqrt(np.convolve(V ** 2, q, "same")) * 9, 0, 1), np.ones(6000) / 6000, "same"); MU *= .60 - .36 * pr
 ir = salle(1.1); ir /= np.sqrt((ir ** 2).sum()); rev = [fftconvolve(E[k] + .04 * V, np.roll(ir, 700 * k))[:n] * .07 for k in (0, 1)]; dl = int(.011 * SR)
-MS = np.stack([MU, np.concatenate([np.zeros(dl), MU[:-dl]]) * .5 + MU * .5]); Y = np.tanh(1.12 * (np.stack([V, V]) + E * .85 + np.stack(rev) + MS)); Y[:, -SR // 5:] *= np.linspace(1, 0, SR // 5); Y *= .92 / np.abs(Y).max()
+MS = np.stack([MU, np.concatenate([np.zeros(dl), MU[:-dl]]) * .5 + MU * .5]); Y = np.tanh(1.12 * (np.stack([V, V]) + E * .85 + np.stack(rev) + MS)); Y[:, -SR // 5:] *= np.linspace(1, 0, SR // 5); Y *= .87 / np.abs(Y).max()
 w = wave.open(str(dossier / "son.wav"), "wb"); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((Y.T * 32767).astype("<i2").tobytes()); w.close()

@@ -402,7 +402,7 @@ def ombre():
          D("o18a", 0.9, pause=0.8, secousse=34, lignes="centre", son=[("grondement", 1.2), ("souffle", 1)]),
          D("o18e", 1.0, pause=1.0, son=[("coeur", .9)]),
          D("o18i", 0.6, pause=0.6, secousse=24, son=[("souffle", 1), ("toc", .8)]),
-         D("o19a", 1.0, pause=1.0, secousse=60, impact=2, son=[("boum", 1.4), ("metal", 1), ("verre", 1), ("grondement", 1)]),
+         D("o19a", 1.0, pause=1.0, secousse=60, impact=2, jusque=0.6, son=[("boum", 1.4), ("metal", 1), ("verre", 1), ("grondement", 1)]),
          D("o19c", 0.8, pause=0.9, son=[("metal", .4)]),
          D("o19b", 1.3, "arriere", pause=1.4)],
         [D("o20a", pause=0.7)],

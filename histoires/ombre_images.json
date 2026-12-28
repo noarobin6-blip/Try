@@ -293,8 +293,8 @@
     "ref_sacha",
     "ref_petit"
    ],
-   "graine": 130,
-   "geste": "The teenager flies forward and grabs the small child, both are pulled away out of the path of the truck, the truck rushes past.",
+   "graine": 430,
+   "geste": "The hoodie and hair of the teenager flap in the wind, the truck behind them shakes and grows a little. Both characters hold their pose. Locked static camera, nothing appears, nothing disappears.",
    "images": 33
   },
   "o19a": {
@@ -309,8 +309,8 @@
    "refs": [
     "ref_sacha"
    ],
-   "graine": 132,
-   "geste": "The teenager breathes hard, his chest goes up and down, he blinks at the sky, dust falls, the camera slowly rises.",
+   "graine": 432,
+   "geste": "The teenager breathes, his chest rises, he blinks and looks at the sky, light dust falls. Locked static camera, nothing appears, nothing disappears.",
    "images": 49
   },
   "o20a": {
@@ -337,8 +337,8 @@
     "ref_sacha",
     "ref_petit"
    ],
-   "graine": 35,
-   "geste": "The two boys sit still, the giant shadow on the wall lifts the child higher in its arms and turns its head toward them.",
+   "graine": 335,
+   "geste": "The giant shadow on the wall breathes and holds the child, its hair moves a little, the lamp light trembles. The two boys sit still. Locked static camera, nothing appears, nothing disappears.",
    "images": 25
   },
   "o23a": {
@@ -349,9 +349,12 @@
    "images": 25
   },
   "o23b": {
-   "texte": "A long orange-lit concrete wall at night covering the whole picture from the top edge to the bottom edge, full bleed, no black band, no real people, only one giant black shadow of a curly-haired teenage boy sprinting to the right with one shoe and one bare foot, while carrying the shadow of a small child in his arms, in the center of the wall, side view, legs wide apart.",
-   "refs": [],
-   "graine": 37,
+   "texte": "The black shadow now carries the black shadow of a small child in its arms, held tight against its chest. One foot of the running shadow is bare. Keep the same running legs, the same wall and everything else exactly identical.",
+   "refs": [
+    "o00b"
+   ],
+   "graine": 88,
+   "nu": true,
    "geste": "The black shadow carrying the child sprints fast, legs swing.",
    "images": 17,
    "etapes": [
@@ -404,8 +407,8 @@
     "ref_sacha",
     "ref_petit"
    ],
-   "graine": 27,
-   "geste": "The truck grows in the distance, the small child plays with the ball, the teenager lifts his head and understands, his hoodie flaps.",
+   "graine": 327,
+   "geste": "The teenager stands still and his hoodie flaps in the wind, the dark truck far away gets slowly bigger. Locked static camera, nothing appears, nothing disappears.",
    "images": 25
   },
   "o00b_b": {
@@ -433,11 +436,11 @@
    "nu": true
   },
   "o23b_b": {
-   "texte": "Change only the legs of the black shadow: both legs are now close together under the body, one knee folded high in front, feet off the ground. The small child is still in its arms, exactly at the same place. Keep everything else exactly identical.",
+   "texte": "The black shadow now carries the black shadow of a small child in its arms, held tight against its chest. One foot of the running shadow is bare. Keep the same running legs, the same wall and everything else exactly identical.",
    "refs": [
-    "o23b"
+    "o00b_b"
    ],
-   "graine": 211,
+   "graine": 88,
    "nu": true
   },
   "o00d": {

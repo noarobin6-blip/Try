@@ -76,5 +76,5 @@ f = np.ones(4410) / 4410; pr = np.convolve(np.clip(np.sqrt(np.convolve(V ** 2, f
 ir = salle(); ir /= np.sqrt((ir ** 2).sum()); rev = [fftconvolve(E[k] + .06 * V, np.roll(ir, 900 * k))[:n] * .10 for k in (0, 1)]
 deph = int(.011 * SR); MS = np.stack([MU, np.concatenate([np.zeros(deph), MU[:-deph]]) * .5 + MU * .5]); Y = np.stack([V, V]) + E * .9 + np.stack(rev) + MS; Y = np.tanh(1.12 * Y); Y[:, -SR // 3:] *= np.linspace(1, 0, SR // 3); Y *= .92 / np.abs(Y).max()
 w = wave.open(str(dossier / "son.wav"), "wb"); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((Y.T * 32767).astype("<i2").tobytes()); w.close()
-env = [round(float(np.sqrt((V[int(k / 30 * SR): int(k / 30 * SR) + SR // 20] ** 2).mean() + 1e-12) * 7), 2) for k in range(int(fin * 30) + 2)]
+env = [round(float(np.sqrt((V[int(k / 30 * SR): int(k / 30 * SR) + SR // 20] ** 2).mean() + 1e-12) * 7), 2) for k in range(int(fin * 30) - 2)]
 (ICI / "temps_ankou.json").write_text(json.dumps({"t": debuts, "fin": fin, "mots": mots, "coups": coups, "env": env}, ensure_ascii=False))

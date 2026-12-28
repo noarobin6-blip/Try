@@ -90,11 +90,12 @@
    "images": 25
   },
   "o06b": {
-   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, a moment later: the black shadow has detached from his feet and runs far away down the street, a gap of bright asphalt between the shoes and the shadow.",
+   "texte": "Remove the black shadow that touches the shoes: the ground at the feet of the boy is now bright, empty and orange. The black shadow of a running boy is now far away on the road behind, separated from him. Keep the same background, the same light and the same ink drawing style.",
    "refs": [
     "o06a"
    ],
-   "graine": 14
+   "graine": 114,
+   "nu": true
   },
   "o07a": {
    "texte": "Extreme close-up of the eyes of the teenage boy from the reference, orange light, a drop of sweat, the reflection of a tiny running silhouette in his pupils.",
@@ -130,9 +131,9 @@
    "images": 25
   },
   "o09a": {
-   "texte": "High angle on orange-lit asphalt with white road markings: the black flat shadow of a running boy crosses the ground at full speed toward a wide dark road, no person, only the shadow.",
+   "texte": "Straight top view of a wide wet asphalt road with one white line, orange light: a flat black silhouette of a curly-haired boy in a wide sprint stride seen from the side, painted on the ground like a shadow, completely flat and black, no face, no person.",
    "refs": [],
-   "graine": 18,
+   "graine": 118,
    "geste": "The black shadow sprints fast on the ground, legs and arms swing.",
    "images": 17,
    "etapes": [
@@ -147,26 +148,27 @@
    ]
   },
   "o10a": {
-   "texte": "High angle on a wide road, orange light: the flat black shadow of a boy leaping in the air with both arms stretched forward, on the asphalt, no person, only the shadow.",
+   "texte": "Straight top view of a wide wet asphalt road with one white line, orange light: a flat black silhouette of a curly-haired boy leaping forward with both arms stretched ahead, painted on the ground like a shadow, completely flat and black, no face, no person.",
    "refs": [],
-   "graine": 19,
+   "graine": 119,
    "geste": "The black shadow leaps, falls and collapses flat on the road, then stays completely still.",
    "fin": "o10b",
    "images": 25
   },
   "o10b": {
-   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, a moment later: the black shadow is now lying flat on the road, collapsed, arms spread, completely still, like a body outline.",
+   "texte": "Change the pose completely: the flat black silhouette on the road has collapsed, curled on its side, arms and legs bent, small and motionless. Keep the same background, the same light and the same ink drawing style.",
    "refs": [
     "o10a"
    ],
-   "graine": 19
+   "graine": 119,
+   "nu": true
   },
   "o11a": {
-   "texte": "Wide shot, deadpan: the teenage boy from the reference stands alone under a streetlight, arms hanging, staring at the ground, no shadow at all at his feet, empty street.",
+   "texte": "Wide shot, deadpan: the teenage boy from the reference stands alone, tiny, in a round pool of bright orange light on completely clean empty ground. The ground around his feet is bright and bare, there is no shadow anywhere. He stares down at the ground. Dark empty street around.",
    "refs": [
     "ref_sacha"
    ],
-   "graine": 20,
+   "graine": 120,
    "geste": "The boy slowly lowers his head and looks at the ground around his feet, then swallows. The wind moves his hoodie.",
    "images": 25
   },
@@ -188,11 +190,12 @@
    "images": 25
   },
   "o13b": {
-   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, a moment later: the red ball has rolled to the very front, huge and close to the viewer, resting on the ground.",
+   "texte": "The red ball is now enormous in the very foreground, touching the camera, filling most of the picture, resting on the wet road. Keep the same background, the same light and the same ink drawing style.",
    "refs": [
     "o13a"
    ],
-   "graine": 22
+   "graine": 122,
+   "nu": true
   },
   "o14a": {
    "texte": "Night, wide empty road: the small boy from the reference in striped pyjamas stands barefoot in the exact middle of the road, seen from the front, reaching out his hand toward a red ball.",
@@ -204,19 +207,20 @@
    "images": 25
   },
   "o14b": {
-   "texte": "Top of a steep night street: a big old dark tanker truck with its headlights off starts rolling down the hill toward the viewer, orange streetlights on both sides, menacing low angle.",
+   "texte": "Top of a steep night street: a big old black tanker truck rolls down the hill toward the viewer, menacing low angle, only the orange streetlights on both sides give light. The front of the truck is completely dark: two empty black holes instead of headlights, no lamp lit on the truck.",
    "refs": [],
-   "graine": 24,
+   "graine": 124,
    "geste": "The dark truck rolls down the hill toward the camera, faster and faster, getting bigger, shaking.",
    "fin": "o14d",
    "images": 25
   },
   "o14d": {
-   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, a moment later: the truck is much closer, it fills most of the frame, tilted, headlights off, sparks under its wheels.",
+   "texte": "The same truck is now very close to the camera and fills almost the whole picture, tilted, white sparks under its wheels. The front of the truck is completely dark: two empty black holes instead of headlights, no lamp lit on the truck. Keep the same background, the same light and the same ink drawing style.",
    "refs": [
     "o14b"
    ],
-   "graine": 24
+   "graine": 124,
+   "nu": true
   },
   "o14c": {
    "texte": "Inside the cab of the old truck at night, seen from the passenger seat: the driver's seat is empty, the steering wheel turns alone, the steep street rushes behind the windscreen.",
@@ -262,46 +266,46 @@
    "graine": 6
   },
   "o18a": {
-   "texte": "Spectacular: the teenage boy from the reference dives horizontally in front of a huge dark truck, arms stretched toward the small boy in striped pyjamas who stands in the road, both lit by orange light, the truck grille filling the background.",
+   "texte": "Spectacular anime action: the teenage boy from the reference dives horizontally with both arms stretched toward a small boy in blue and white striped pyjamas standing on the road, a huge black truck towers right behind them. The front of the truck is completely dark: two empty black holes instead of headlights, no lamp lit on the truck.",
    "refs": [
     "ref_sacha",
     "ref_petit"
    ],
-   "graine": 30,
+   "graine": 130,
    "geste": "The teenager grabs the small boy in his arms and they roll through the air out of the way, the truck rushes past behind them.",
    "fin": "o18b",
    "images": 33
   },
   "o18b": {
-   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, a moment later: the teenager has wrapped both arms around the small boy, they fly together to the left side in mid-air, the truck is passing right behind them.",
+   "texte": "The teenager now holds the small child tightly against his chest with both arms, both are flying together through the air toward the left edge, feet off the ground, the road under them is empty, the dark truck passes behind. Keep the same background, the same light and the same ink drawing style.",
    "refs": [
     "o18a"
    ],
-   "graine": 30
+   "graine": 130,
+   "nu": true
   },
   "o19a": {
-   "texte": "The dark tanker truck has crashed nose first into a brick wall, bricks and dust flying, bent hood, smoke, orange streetlight, dramatic wide angle, nobody inside.",
+   "texte": "The dark tanker truck has crashed nose first into a brick wall, bricks and dust flying, bent hood, smoke, orange streetlight, dramatic wide angle, nobody inside. The front of the truck is completely dark: two empty black holes instead of headlights, no lamp lit on the truck.",
    "refs": [],
-   "graine": 31,
+   "graine": 131,
    "geste": "The truck smashes into the brick wall, bricks fly, dust and smoke spread, the truck shakes and stops.",
    "images": 25
   },
   "o19b": {
-   "texte": "Straight top view: the teenage boy from the reference lies on his back on the road, arms open, wearing both dark sneakers, the small boy in striped pyjamas sits on his chest holding a red ball. Debris around.",
+   "texte": "Straight top view: the teenage boy from the reference in his off-white hoodie, dark trousers and both dark sneakers lies on his back on the road, arms wide open, exhausted, eyes open. Next to him sits a small child in blue and white striped pyjamas. Bricks and dust around.",
    "refs": [
-    "ref_sacha",
-    "ref_petit"
+    "ref_sacha"
    ],
-   "graine": 32,
+   "graine": 132,
    "geste": "The teenager breathes hard, his chest goes up and down, he blinks at the sky, dust falls, the camera slowly rises.",
    "images": 49
   },
   "o20a": {
-   "texte": "Low angle from the ground: the small boy from the reference leans over the viewer, unimpressed face, red ball under his arm, night sky and stars behind him.",
+   "texte": "Extreme low angle close-up from the ground: the face of the small boy from the reference looks straight down at the viewer, his head fills the upper half of the picture, unimpressed, striped pyjama collar, starry night sky behind.",
    "refs": [
     "ref_petit"
    ],
-   "graine": 33,
+   "graine": 133,
    "geste": "The small boy looks down, speaks a few words with a serious face, then tilts his head.",
    "images": 49
   },
@@ -359,11 +363,12 @@
    "images": 25
   },
   "o30b": {
-   "texte": "Same place, same camera, same boy and same drawing style as the reference picture, a moment later: the wooden chair has broken into pieces, the boy sits on the floor among the pieces, legs up, stunned.",
+   "texte": "The wooden chair is now broken in pieces and the boy is falling backwards in the air, arms and legs up, mouth open, shocked, wood splinters flying. Keep the same background, the same light and the same ink drawing style.",
    "refs": [
     "o30a"
    ],
-   "graine": 40
+   "graine": 140,
+   "nu": true
   },
   "o40a": {
    "texte": "Extreme close-up at night: two hands of a teenager in white hoodie sleeves gripping a metal streetlight pole very tight, white knuckles, orange light, dark road blurred behind.",
@@ -391,39 +396,44 @@
    "images": 25
   },
   "o00a_b": {
-   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, half a stride later: the boy in front is exactly the same and still, but the giant black shadow on the wall behind him has swapped its legs and arms: the other knee is now up in front, legs close together under the body, arms bent.",
+   "texte": "Change the pose completely: the giant black shadow on the wall (the boy in front does not change) is now in the middle of the stride, both legs close together under the body, one knee folded high in front, the other leg straight below, both feet off the ground, elbows tucked against the chest, the body higher in the picture. Keep the same background, the same light and the same ink drawing style.",
    "refs": [
     "o00a"
    ],
-   "graine": 4
+   "graine": 104,
+   "nu": true
   },
   "o00b_b": {
-   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, half a stride later: the running black shadow has swapped its legs and arms, the other knee is up in front, the back leg folded, arms bent.",
+   "texte": "Change the pose completely: the black shadow is now in the middle of the stride, both legs close together under the body, one knee folded high in front, the other leg straight below, both feet off the ground, elbows tucked against the chest, the body higher in the picture. Keep the same background, the same light and the same ink drawing style.",
    "refs": [
     "o00b"
    ],
-   "graine": 52
+   "graine": 152,
+   "nu": true
   },
   "o09a_b": {
-   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, half a stride later: the running black shadow on the ground has swapped its legs and arms, the other knee in front, back leg folded.",
+   "texte": "Change the pose completely: the flat black silhouette on the road is now in the middle of the stride, both legs close together under the body, one knee folded high in front, the other leg straight below, both feet off the ground, elbows tucked against the chest, the body higher in the picture. Keep the same background, the same light and the same ink drawing style.",
    "refs": [
     "o09a"
    ],
-   "graine": 18
+   "graine": 118,
+   "nu": true
   },
   "o17a_b": {
-   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, half a stride later: the running boy has swapped his legs and arms, the other knee is up in front, the other arm forward.",
+   "texte": "Change the pose completely: the running boy is now in the middle of the stride, both legs close together under the body, one knee folded high in front, the other leg straight below, both feet off the ground, elbows tucked against the chest, the body higher in the picture. Keep the same background, the same light and the same ink drawing style.",
    "refs": [
     "o17a"
    ],
-   "graine": 29
+   "graine": 129,
+   "nu": true
   },
   "o23b_b": {
-   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, half a stride later: the running black shadow has swapped its legs, the other knee is up in front, the back leg folded, still carrying the child.",
+   "texte": "Change the pose completely: the black shadow carrying the child is now in the middle of the stride, both legs close together under the body, one knee folded high in front, the other leg straight below, both feet off the ground, elbows tucked against the chest, the body higher in the picture. Keep the same background, the same light and the same ink drawing style.",
    "refs": [
     "o23b"
    ],
-   "graine": 37
+   "graine": 137,
+   "nu": true
   },
   "o00d": {
    "texte": "Spectacular wide low angle: one gigantic black shadow of a curly-haired teenage boy, as tall as the buildings, sprints across the orange-lit facades of a night street, side view, legs wide apart, tiny parked cars below, wet asphalt reflections. No real people. Full bleed.",
@@ -443,11 +453,12 @@
    ]
   },
   "o00d_b": {
-   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, half a stride later: the gigantic running black shadow has swapped its legs and arms, the other knee is up in front, the back leg folded.",
+   "texte": "Change the pose completely: the gigantic black shadow is now in the middle of the stride, both legs close together under the body, one knee folded high in front, the other leg straight below, both feet off the ground, elbows tucked against the chest, the body higher in the picture. Keep the same background, the same light and the same ink drawing style.",
    "refs": [
     "o00d"
    ],
-   "graine": 60
+   "graine": 160,
+   "nu": true
   },
   "o17d": {
    "texte": "Anime action shot, extreme close-up at ground level: a dark sneaker of a sprinting teenager hangs just above a puddle on the night asphalt, about to land, orange reflections, extreme wide-angle perspective.",
@@ -484,11 +495,12 @@
    ]
   },
   "o17e_b": {
-   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, half a stride later: the running boy has swapped his legs and arms, the right knee is up in front, the other arm forward.",
+   "texte": "Change the pose completely: the running boy is now in the middle of the stride, both legs close together under the body, one knee folded high in front, the other leg straight below, both feet off the ground, elbows tucked against the chest, the body higher in the picture. Keep the same background, the same light and the same ink drawing style.",
    "refs": [
     "o17e"
    ],
-   "graine": 62
+   "graine": 162,
+   "nu": true
   },
   "o18c": {
    "texte": "Anime extreme close-up: one wide open eye of the teenage boy from the reference, filling the frame, wet dark curls, the dark grille of a huge truck reflected in the pupil, hard orange rim light.",

@@ -37,7 +37,7 @@ function tete(c, t, x, y, inc, bord, o = {}) {
   const oeil = "#ffcf6b";
   c.save(); c.translate(x, y); c.rotate(inc);
   for (let i = 0; i < 9; i++) { const v = Math.sin(t * 2.2 + i * 0.7) * 16; c.beginPath(); c.moveTo(-62 + i * 7, -30); c.quadraticCurveTo(-105 + i * 6 + v * 0.4, 70, -150 + i * 11 + v, 165 + (i % 3) * 22); c.strokeStyle = i % 2 ? "#e6e2d6" : "#b8b3a6"; c.lineWidth = 11 - (i % 3) * 2; c.lineCap = "round"; c.stroke(); } // cheveux blancs
-  forme(c, [[-66, -58], [20, -84], [80, -62], [92, -18], [122, 22], [98, 34], [96, 58], [80, 104], [30, 120], [-6, 84], [-52, 52], [-74, 0]], OS, bord, 3.5);
+  forme(c, [[-66, -58], [20, -84], [80, -62], [92, -18], [122, 22], [98, 34], [96, 58], [80, 104], [30, 120], [-6, 84], [-52, 52], [-74, 0]], M.degrade(c, -80, 40, 110, -40, "#a39c84", "#eae5d2"), bord, 3.5);
   forme(c, [[6, 38], [58, 36], [44, 66], [16, 78], [-14, 60]], OS_O); // joue creuse
   rond(c, 52, -8, 25, "#1b1622", 22); M.halo(c, 60, -6, 46, "rgba(255,190,80,0.75)"); if (o.tendre) { c.beginPath(); c.arc(56, -2, 17, Math.PI * 1.1, Math.PI * 1.9); c.strokeStyle = oeil; c.lineWidth = 8; c.lineCap = "round"; c.stroke(); } else rond(c, 60, -6, 7.5, oeil);
   poly(c, [[104, 20], [84, 10], [90, 34]], "#3a3340");
@@ -60,11 +60,11 @@ function ankou(c, t, o = {}) {
   const [ex, ey] = pli(sx - 40, sy + 40, mx, my, 178, 176, -1); membre(c, sx - 40, sy + 40, ex, ey, 34, 24, "#141220"); membre(c, ex, ey, mx, my, 17, 12, "#8a8570"); rond(c, mx, my, 17, "#8a8570");
   // la faux, lame retournée vers l'avant
   if (o.faux !== false) { const f = -0.16 + Math.sin(t * 1.3) * 0.02; c.save(); c.translate(150, -560 + bal); c.rotate(f); membre(c, 0, 420, 0, -620, 12, 10, BOIS, bord);
-  c.beginPath(); c.moveTo(-8, -612); c.quadraticCurveTo(190, -742, 420, -560); c.quadraticCurveTo(205, -652, 2, -566); c.closePath(); c.fillStyle = "#aeb6c4"; c.fill(); c.beginPath(); c.moveTo(8, -616); c.quadraticCurveTo(195, -734, 420, -560); c.strokeStyle = "#f3f6ff"; c.lineWidth = 5; c.stroke(); c.restore(); }
+  c.beginPath(); c.moveTo(-8, -612); c.quadraticCurveTo(190, -742, 420, -560); c.quadraticCurveTo(205, -652, 2, -566); c.closePath(); c.fillStyle = M.degrade(c, 0, -700, 60, -560, "#eef3fb", "#8d97ab"); c.fill(); c.beginPath(); c.moveTo(8, -616); c.quadraticCurveTo(195, -734, 420, -560); c.strokeStyle = "#f3f6ff"; c.lineWidth = 5; c.stroke(); c.restore(); }
   jambe(c, hx + 10, hy, ph, false, bord);
   // buste : veste noire, gilet brodé d'or, côtes qui apparaissent
   const v = Math.sin(t * 2.4) * 14;
-  forme(c, [[sx - 118, sy + 20], [sx - 30, sy - 34], [sx + 62, sy], [sx + 78, sy + 120], [hx + 92, hy + 26], [hx + 66, hy + 96], [hx - 74, hy + 104 + v], [hx - 128, hy + 44 + v], [sx - 158, sy + 176]], NOIR, bord, 4);
+  forme(c, [[sx - 118, sy + 20], [sx - 30, sy - 34], [sx + 62, sy], [sx + 78, sy + 120], [hx + 92, hy + 26], [hx + 66, hy + 96], [hx - 74, hy + 104 + v], [hx - 128, hy + 44 + v], [sx - 158, sy + 176]], M.degrade(c, hx - 140, 0, hx + 150, 0, "#100e1b", "#332d4d"), bord, 4);
   forme(c, [[sx + 16, sy + 22], [sx + 62, sy + 16], [sx + 74, sy + 128], [hx + 80, hy + 12], [hx + 26, hy + 22], [sx - 6, sy + 156]], "#8c2330");
   for (let i = 0; i < 6; i++) { const u = i / 6, x = lerp(sx + 34, hx + 52, u), y = lerp(sy + 48, hy - 8, u); c.beginPath(); c.arc(x, y, 15, 0, 7); c.strokeStyle = OR; c.lineWidth = 4; c.stroke(); rond(c, x, y, 5, OR); }
   c.beginPath(); c.moveTo(sx + 14, sy + 26); c.quadraticCurveTo(sx - 8, sy + 160, hx + 24, hy + 18); c.strokeStyle = OR; c.lineWidth = 6; c.stroke();

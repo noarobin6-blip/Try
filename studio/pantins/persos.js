@@ -27,6 +27,8 @@ function bouche(c, x, y, b, v) {
   if (b === "sourire") c.arc(x, y - 16, 27, 0.35, Math.PI - 0.35); else if (b === "triste") c.arc(x, y + 24, 23, Math.PI + 0.5, -0.5); else if (b === "dents") { c.rect(x - 24, y - 9, 48, 18); c.fillStyle = "#fff"; c.fill(); for (const k of [-12, 0, 12]) { c.moveTo(x + k, y - 9); c.lineTo(x + k, y + 9); } } else { c.moveTo(x - 17, y); c.lineTo(x + 17, y); }
   c.stroke();
 }
+const volume = (c, d, L, k) => { const g = c.createLinearGradient(-L * d, 0, L * d, 0); g.addColorStop(0, M.nuance(k, -0.24)); g.addColorStop(0.5, k); g.addColorStop(1, M.nuance(k, 0.16)); return g; };
+const visage = (c, fx, d, R, P) => { const g = c.createRadialGradient(fx + d * 24, -34, R * 0.2, fx * 0.5, 0, R * 1.35); g.addColorStop(0, M.nuance(P.peau, 0.22)); g.addColorStop(0.55, P.peau); g.addColorStop(1, P.ombre); return g; };
 function perso(c, type, o) {
   const P = (o.P = TYPES[type]), d = o.dir ?? 1, t = o.t, e = (o.e ?? 1) * (P.h || 1), bord = o.bord, m = o.marche, tr = o.tremble ? Math.sin(t * 43) * 3.5 * o.tremble : 0;
   const resp = Math.sin(t * 2.1 + (o.g || 0)) * 3, bal = m != null ? Math.abs(Math.sin(m * Math.PI * 2)) * 10 : 0;
@@ -43,10 +45,10 @@ function perso(c, type, o) {
     membre(c, sx, sy, cx, cy, 27, 23, avant ? P.corps : P.corps2, avant ? bord : null); membre(c, cx, cy, hx, hy, 23, 20, avant ? P.corps : P.corps2, avant ? bord : null); rond(c, hx, hy, 21, P.peau); };
   bras(o.brasG, -d, false);
   // corps
-  if (P.jupe) { forme(c, [[-L * 0.62, epy], [L * 0.62, epy], [L + 6, -170], [L + 52, -14], [0, 2], [-L - 52, -14], [-L - 6, -170]], P.corps, bord, 4);
+  if (P.jupe) { forme(c, [[-L * 0.62, epy], [L * 0.62, epy], [L + 6, -170], [L + 52, -14], [0, 2], [-L - 52, -14], [-L - 6, -170]], volume(c, d, L + 40, P.corps), bord, 4);
     forme(c, [[-54, -205], [54, -205], [84, -24], [-84, -24]], "#5b74a8"); for (let i = 0; i < 7; i++) rond(c, -66 + i * 22, -44, 5, "#dfe6f5"); // tablier
     forme(c, [[-52, epy + 6], [52, epy + 6], [58, -205], [-58, -205]], "#c9582a"); for (let i = 0; i < 3; i++) for (let j = 0; j < 3; j++) { c.beginPath(); c.arc(-34 + i * 34, epy + 26 + j * 30, 11, 0, 7); c.strokeStyle = "#f6c64a"; c.lineWidth = 4.5; c.stroke(); rond(c, -34 + i * 34, epy + 26 + j * 30, 3.6, "#f6c64a"); } // broderie bigoudène
-  } else forme(c, [[-L * 0.72, epy], [L * 0.72, epy], [L + 4, -210], [L, -104], [0, -92], [-L, -104], [-L - 4, -210]], P.corps, bord, 4);
+  } else forme(c, [[-L * 0.72, epy], [L * 0.72, epy], [L + 4, -210], [L, -104], [0, -92], [-L, -104], [-L - 4, -210]], volume(c, d, L, P.corps), bord, 4);
   if (type === "moi") { const n = 34; c.save(); c.beginPath(); c.moveTo(-n, epy - 2); c.lineTo(n, epy - 2); c.lineTo(n + 9, -104); c.lineTo(-n - 9, -104); c.clip(); c.fillStyle = "#f4f1e6"; c.fillRect(-90, epy - 10, 180, 260); c.fillStyle = "#24407a"; for (let i = 0; i < 8; i++) c.fillRect(-90, epy + 8 + i * 27, 180, 11); c.restore(); for (const k of [-1, 1]) { c.beginPath(); c.moveTo(k * n, epy); c.lineTo(k * (n + 9), -104); c.strokeStyle = P.corps2; c.lineWidth = 7; c.stroke(); } }
   if (type === "yann") { poly(c, [[-34, epy + 4], [34, epy + 4], [44, -112], [-44, -112]], "#8c2330"); for (let i = 0; i < 5; i++) { rond(c, 0, epy + 24 + i * 34, 11, "#e0a63a"); rond(c, 0, epy + 24 + i * 34, 5, "#8c2330"); } }
   if (type === "malo") { for (let i = 0; i < 3; i++) rond(c, -d * 40 + i * 13 * -d, epy + 12 + i * 3, 6, "#e9c46a"); c.fillStyle = P.corps2; c.fillRect(-L + 4, -122, 2 * L - 8, 18); }
@@ -57,7 +59,7 @@ function perso(c, type, o) {
   if (type === "mam") { for (const k of [-1, 1]) rond(c, k * 78, -8, 36, "#d9d6de"); } // cheveux gris
   if (type === "moi" || type === "yann") { forme(c, [[-104, 24], [-116, -50], [-70, -118], [10, -132], [84, -110], [116, -44], [102, 30]], "#2a1f2b"); }
   if (type === "malo") forme(c, [[-98, 10], [-114, -58], [-66, -112], [20, -126], [92, -98], [110, -36], [96, 14]], "#c9561f");
-  rond(c, -d * (R - 6), 10, 19, P.ombre); forme(c, [[-R, -40], [-R * 0.55, -R - 8], [R * 0.55, -R - 8], [R, -40], [R * 0.94, 50], [R * 0.45, R], [-R * 0.45, R], [-R * 0.94, 50]], P.peau, bord, 4);
+  rond(c, -d * (R - 6), 10, 19, P.ombre); forme(c, [[-R, -40], [-R * 0.55, -R - 8], [R * 0.55, -R - 8], [R, -40], [R * 0.94, 50], [R * 0.45, R], [-R * 0.45, R], [-R * 0.94, 50]], visage(c, fx, d, R, P), bord, 4);
   c.globalAlpha = 0.35; for (const k of [-1, 1]) rond(c, fx + k * 52, 36, 19, "#e8735a", 13); c.globalAlpha = 1;
   if (type === "malo") for (const [a, b] of [[-56, 22], [-44, 32], [-34, 21], [36, 21], [46, 32], [58, 22]]) rond(c, fx + a, b, 4, "#cf7a4a");
   if (P.jupe || P.barbe || P.moustache) { c.strokeStyle = P.ombre; c.lineWidth = 4; for (const k of [-1, 1]) { c.beginPath(); c.arc(fx + k * 60, 4, 20, k > 0 ? -0.6 : Math.PI - 0.6, k > 0 ? 0.7 : Math.PI + 0.7); c.stroke(); } for (let i = 0; i < 2; i++) { c.beginPath(); c.moveTo(-38 + fx, -62 + i * 14); c.quadraticCurveTo(fx, -70 + i * 14, 38 + fx, -62 + i * 14); c.stroke(); } } // rides
@@ -65,15 +67,15 @@ function perso(c, type, o) {
   oeil(c, fx - 36, -8, o.oeil || "normal", o, -1); oeil(c, fx + 36, -8, o.oeil || "normal", o, 1); rond(c, fx + d * 6, 22, 11, P.ombre, 9); bouche(c, fx + d * 4, 56, o.bouche || "plat", o.voix);
   if (type === "mam") { for (const k of [-1, 1]) { c.beginPath(); c.arc(fx + k * 36, -6, 33, 0, 7); c.strokeStyle = "#c9a24a"; c.lineWidth = 5; c.stroke(); } c.beginPath(); c.moveTo(fx - 5, -8); c.lineTo(fx + 5, -8); c.stroke();
     forme(c, [[-88, -52], [-50, -96], [50, -96], [88, -52], [50, -74], [-50, -74]], "#d9d6de"); // la haute coiffe de dentelle
-    const h = 236, b = Math.sin(t * 2 + 1) * 4; poly(c, [[-46, -84], [46, -84], [40 + b, -84 - h], [-40 + b, -84 - h]], "#f7f4ee"); c.beginPath(); c.ellipse(b, -84 - h, 40, 11, 0, 0, 7); c.fillStyle = "#e3dfe6"; c.fill();
+    const h = 236, b = Math.sin(t * 2 + 1) * 4; poly(c, [[-46, -84], [46, -84], [40 + b, -84 - h], [-40 + b, -84 - h]], M.degrade(c, -46, 0, 46, 0, "#ffffff", "#d3cee0")); c.beginPath(); c.ellipse(b, -84 - h, 40, 11, 0, 0, 7); c.fillStyle = "#e3dfe6"; c.fill();
     c.strokeStyle = "#c9c4d2"; c.lineWidth = 3; for (let i = 0; i < 6; i++) { const y = -108 - i * 36, x = (b * i) / 6; c.beginPath(); c.arc(x - 20, y, 11, 0, 7); c.moveTo(x + 31, y); c.arc(x + 20, y, 11, 0, 7); c.stroke(); rond(c, x, y - 17, 4, "#c9c4d2"); }
     for (const k of [-1, 1]) { c.beginPath(); c.moveTo(-d * 40, -76); c.bezierCurveTo(-d * 96, -20 + k * 14, -d * 80, 60, -d * (104 + k * 14), 128 + Math.sin(t * 2 + k) * 12); c.strokeStyle = "#f7f4ee"; c.lineWidth = 14; c.stroke(); } if (o.cles) { c.save(); c.translate(b * 0.7, -84 - h - 16 + o.cles); c.strokeStyle = "#f0b93a"; c.lineWidth = 8; c.beginPath(); c.arc(0, -18, 16, 0, 7); c.stroke(); poly(c, [[-5, -2], [5, -2], [5, 44], [16, 44], [16, 34], [5, 34]], "#f0b93a"); c.restore(); } }
   if (type === "yann") for (const k of [-1, 1]) forme(c, [[fx, 36], [fx + k * 34, 32], [fx + k * 60, 48], [fx + k * 30, 54]], "#2a1f2b");
-  if (type === "moi" || type === "yann") { forme(c, [[-98, -34], [-92, -96], [-20, -124], [62, -116], [102, -56], [78, -70], [52, -48], [24, -82], [-8, -52], [-40, -84], [-66, -44]], "#2a1f2b"); }
-  if (type === "malo") { const v = Math.sin(t * 3) * 3; forme(c, [[-92, -40], [-84, -96], [-52, -132 + v], [-28, -104], [2, -146 + v], [28, -108], [62, -134 + v], [70, -94], [98, -42], [60, -72], [20, -66], [-20, -74], [-56, -62]], "#dc6a2b"); }
-  if (P.barbe) { const w = Math.sin(t * 1.7) * 9; forme(c, [[-R + 4, 12], [-60, 34], [-30, 44], [0, 38], [30, 44], [60, 34], [R - 4, 12], [R * 0.8, 120], [34 + w, 90 + P.barbe], [w, 118 + P.barbe], [-34 + w, 90 + P.barbe], [-R * 0.8, 120]], "#ece8ee", "#c4bfca", 4); bouche(c, fx, 62, o.bouche || "sourire", o.voix); for (let i = 0; i < 4; i++) { c.beginPath(); c.moveTo(-36 + i * 24, 96); c.quadraticCurveTo(-30 + i * 22 + w, 60 + P.barbe * 0.6, -22 + i * 15 + w, 70 + P.barbe); c.strokeStyle = "#c4bfca"; c.lineWidth = 4; c.stroke(); } }
+  if (type === "moi" || type === "yann") { forme(c, [[-98, -34], [-92, -96], [-20, -124], [62, -116], [102, -56], [78, -70], [52, -48], [24, -82], [-8, -52], [-40, -84], [-66, -44]], M.degrade(c, 0, -124, 0, -44, "#4a3850", "#241a26")); c.beginPath(); c.moveTo(-52, -98); c.quadraticCurveTo(0, -122, 50, -102); c.strokeStyle = "rgba(255,255,255,.22)"; c.lineWidth = 7; c.lineCap = "round"; c.stroke(); }
+  if (type === "malo") { const v = Math.sin(t * 3) * 3; forme(c, [[-92, -40], [-84, -96], [-52, -132 + v], [-28, -104], [2, -146 + v], [28, -108], [62, -134 + v], [70, -94], [98, -42], [60, -72], [20, -66], [-20, -74], [-56, -62]], M.degrade(c, 0, -146, 0, -50, "#f28a3e", "#c9561f")); }
+  if (P.barbe) { const w = Math.sin(t * 1.7) * 9; forme(c, [[-R + 4, 12], [-60, 34], [-30, 44], [0, 38], [30, 44], [60, 34], [R - 4, 12], [R * 0.8, 120], [34 + w, 90 + P.barbe], [w, 118 + P.barbe], [-34 + w, 90 + P.barbe], [-R * 0.8, 120]], M.degrade(c, 0, 0, 0, P.barbe, "#fbf9fd", "#cfc8d8"), "#c4bfca", 4); bouche(c, fx, 62, o.bouche || "sourire", o.voix); for (let i = 0; i < 4; i++) { c.beginPath(); c.moveTo(-36 + i * 24, 96); c.quadraticCurveTo(-30 + i * 22 + w, 60 + P.barbe * 0.6, -22 + i * 15 + w, 70 + P.barbe); c.strokeStyle = "#c4bfca"; c.lineWidth = 4; c.stroke(); } }
   if (P.moustache) { for (const k of [-1, 1]) forme(c, [[fx, 34], [fx + k * 40, 30], [fx + k * 96, 58], [fx + k * 120, 34], [fx + k * 84, 78], [fx + k * 30, 58]], "#ece8ee", "#c4bfca", 3); }
-  if (type === "boulanger") { forme(c, [[-78, -66], [-74, -104], [-116, -150], [-70, -208], [0, -222], [72, -206], [114, -150], [74, -104], [78, -66]], "#fbf7ee", "#d8d0c2", 4); }
+  if (type === "boulanger") { forme(c, [[-78, -66], [-74, -104], [-116, -150], [-70, -208], [0, -222], [72, -206], [114, -150], [74, -104], [78, -66]], M.degrade(c, -110, 0, 110, 0, "#ffffff", "#ddd3c4"), "#d8d0c2", 4); }
   if (type === "voisin") { forme(c, [[-90, -56], [-86, -106], [0, -128], [86, -106], [90, -56]], "#33415c"); forme(c, [[d * 30, -70], [d * 120, -68], [d * 132, -52], [d * 30, -46]], "#26314a"); }
   if (type === "maire") rond(c, -d * 88, -14, 26, "#ece8ee", 34);
   c.restore(); bras(o.brasD, d, true); if (o.apres) o.apres(c); c.restore();

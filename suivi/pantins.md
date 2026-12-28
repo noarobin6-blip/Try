@@ -1,0 +1,30 @@
+# Référence @dreadarchives1 : ce que c'est, et comment on le fait (analyse du 28/12/2026)
+
+## Chiffres (vidIQ, 28/12)
+El Silbón 36,7 M de vues, 5,3 M de j'aime (20/12, 170 s) · Hachishakusama 6,9 M (177 s) · Rougarou 5,8 M (155 s) · La Llorona 5,6 M (179 s) · Kunekune 2,1 M · les plus faibles : 0,8 à 1,2 M.
+Quatre vidéos vues image par image, deux retranscrites.
+
+## Technique (déduite des images, la personne n'a pas publié sa méthode)
+- **Pas de vidéo générée** : personnages vectoriels à membres articulés, décors en couches qui glissent, liseré de lumière, grain léger, vignette. 30 im/s, mouvement permanent.
+- Les guides décrivent cette famille : pantins SVG à pivots, animés par du code (Remotion + assistant de code). Ici : `studio/pantins/moteur.js` (canvas Node), environ 20 images par seconde sur processeur.
+- Sous-titres : 2 ou 3 mots, mot actif en couleur, mots à venir grisés, aux trois quarts de l'écran.
+
+## Structure (la même à chaque fois, 2 min 15 à 3 min, environ 390 mots, 2,3 à 2,5 mots/s)
+1. **0-10 s : une règle paradoxale** dite sur la créature déjà en mouvement (El Silbón : 2,5 s de sifflement avant le premier mot).
+2. **10-15 s : fiche d'identité** de la créature (nom, surnom, jauge de danger, lieu).
+3. **15-30 s : le narrateur, invité chez un ami**, et une grand-mère ou un grand-père qui pose les règles. Trois objets sont montrés : ils serviront tous.
+4. **30-70 s : l'origine**, dans un **autre style graphique** (théâtre d'ombres, quilt, estampe) lié à la région.
+5. **70-125 s : la nuit**. Les bruits d'abord, la créature vue par une fente, un détail physique, un comptage.
+6. **125-145 s : l'objet du début sauve**, en trois gestes.
+7. **145-170 s : le matin**, tout semble réglé ; un objet rapporté change le sens. Dernière phrase = la règle du début, qui se retourne contre nous.
+- Phrases de 4 à 10 mots, au passé simple parlé, sans adjectif inutile. Émotion jamais nommée.
+
+## Ce qu'on garde, ce qu'on change
+- On garde la méthode et la structure. On ne reprend ni leur narrateur au bonnet jaune, ni leurs histoires, ni leurs dessins, ni leur mise en page de fiche au trait près.
+- À nous : **les légendes françaises**, une palette crépuscule bretonne, le conteur, un narrateur en ciré jaune et marinière.
+
+## Histoires à faire (vérifier la légende à la source avant d'écrire)
+L'Ankou (Bretagne, à sortir avant le 31/12) · les lavandières de la nuit (Bretagne) · la bête du Gévaudan (Lozère) · la dame blanche (routes) · le Drac (Rhône) · la Tarasque (Provence) · le loup-garou du Poitou · Mélusine · le père Fouettard (Lorraine) · le lutin de Normandie
+
+## Ankou, source
+Anatole Le Braz, *La Légende de la mort* : le dernier mort de l'année, dans chaque paroisse, devient l'Ankou de l'année suivante ; sa charrette grince ; elle annonce une mort.

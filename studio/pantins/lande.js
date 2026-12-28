@@ -1,6 +1,7 @@
-const fs = require("fs"), { spawn } = require("child_process"), M = require("./moteur.js"), A = require("./ankou.js");
-const { W, H, IPS, hasard, lerp, doux, elan, forme, poly, rond, membre, borne } = M;
-const c0 = M.createCanvas(W, H), c = c0.getContext("2d");
+// La lande au crépuscule, la fiche de la créature et les trois plans d'ouverture.
+const M = require("./moteur.js"), A = require("./ankou.js");
+const { W, H, hasard, lerp, doux, elan, forme, poly, rond, membre, borne } = M;
+let c;
 function nuages(t, k, g, y0, a) { const r = hasard(g); for (let i = 0; i < 9; i++) { const x = ((r() * 1900 + t * (6 + 9 * r())) % 1900) - 400, y = y0 + r() * 330; c.fillStyle = k; c.globalAlpha = a; for (let j = 0; j < 5; j++) { c.beginPath(); c.ellipse(x + j * 82, y + Math.sin(j * 2) * 14, 118, 27 + 15 * Math.sin(j + i), 0, 0, 7); c.fill(); } } c.globalAlpha = 1; }
 function lande(t, dx) { // couches du fond vers l'avant, chacune glisse à sa vitesse
   M.ciel(c, [[0, "#0d1a33"], [0.26, "#1c3a55"], [0.42, "#3f6b6e"], [0.53, "#d79a4e"], [0.60, "#f2b75c"], [1, "#1a1626"]]);
@@ -36,11 +37,5 @@ function carte(t) {
   c.strokeStyle = "#e0a63a"; c.lineWidth = 10; c.strokeRect(210, 610, 660, 800); c.fillStyle = "#f3e6c4"; c.font = '700 36px "Inter"'; c.fillText("BRETAGNE · FINISTÈRE", W / 2, 1680); c.fillStyle = "#e0603f"; c.font = '700 32px "Inter"'; const txt = "SI ÇA GRINCE, N'OUVRE PAS"; c.fillText(txt.slice(0, Math.floor(borne((t - 0.9) / 1.1) * txt.length)), W / 2, 1736); c.restore(); c.textAlign = "left";
 }
 function regard(t) { const dx = t * 30; lande(t, 420 + dx); const z = 2.5 + 0.55 * doux(t / 2.6); c.save(); c.translate(330 - t * 14, 3060 + 520 * doux(t / 2.6)); c.scale(z, z); A.ankou(c, 1.1 + t * 0.35, { charrette: false }); c.restore(); }
-const D = JSON.parse(fs.readFileSync("mots.json")), plans = [[0, gros], [D.t[0], large], [D.t[1], regard], [D.t[2], carte]], FIN = D.fin;
-const mots = D.mots;
-function image(n) { const t = n / IPS; let i = plans.length - 1; while (t < plans[i][0]) i--; c.setTransform(1, 0, 0, 1, 0, 0); plans[i][1](t - plans[i][0]); c.setTransform(1, 0, 0, 1, 0, 0); M.finir(c, n, i == 3 ? 0.5 : 0.7);
-  const f = t - (plans[i + 1] || [FIN])[0]; if (t < 0.5) { c.fillStyle = `rgba(4,3,10,${1 - t / 0.5})`; c.fillRect(0, 0, W, H); }
-  const b = mots.find((b) => t >= b.debut && t < b.fin); if (b) { let a = 0; b.instants.forEach((x, k) => { if (t >= x) a = k; }); M.sousTitre(c, b.mots, a, "#ffb52e", i == 3 ? 1560 : 1500); } }
-if (process.argv[2] === "vues") { for (const s of process.argv.slice(3)) { image(Math.round(+s * IPS)); fs.writeFileSync(`/tmp/claude-0/s/429534458575/scratchpad/k_${s}.jpg`, c0.toBuffer("image/jpeg", 88)); } }
-else { const p = spawn("ffmpeg", ["-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgba", "-s", `${W}x${H}`, "-r", IPS, "-i", "-", ...(process.argv[3] ? ["-i", process.argv[3], "-c:a", "aac", "-b:a", "192k", "-shortest"] : []), "-c:v", "libx264", "-preset", "fast", "-crf", "20", "-maxrate", "10M", "-bufsize", "20M", "-pix_fmt", "yuv420p", "-movflags", "+faststart", process.argv[2]], { stdio: ["pipe", "inherit", "inherit"] });
-  (async () => { const t0 = Date.now(); for (let n = 0; n < FIN * IPS; n++) { image(n); if (!p.stdin.write(Buffer.from(c0.data()))) await new Promise((r) => p.stdin.once("drain", r)); } p.stdin.end(); console.log("rendu", (Date.now() - t0) / 1000, "s"); })(); }
+const avec = (f) => (k, ...a) => { c = k; f(...a); };
+module.exports = { gros: avec(gros), large: avec(large), regard: avec(regard), carte: avec(carte), lande: avec(lande), sol: avec(sol), devant: avec(devant), cercles: avec(cercles) };

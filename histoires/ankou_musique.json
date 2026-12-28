@@ -1,0 +1,30 @@
+{
+ "lande": {
+  "style": "dark celtic folklore ambient, low hurdy gurdy drone, distant bombarde, sparse celtic harp notes, wind, slow deep frame drum, mysterious breton moor at dusk, cinematic",
+  "duree": 60,
+  "bpm": 72,
+  "ton": "D minor",
+  "graine": 11
+ },
+ "village": {
+  "style": "playful quirky pizzicato strings, celtic harp and small accordion, light breton folk melody, humorous and curious, cozy winter village, animated film score",
+  "duree": 45,
+  "bpm": 104,
+  "ton": "D minor",
+  "graine": 12
+ },
+ "nuit": {
+  "style": "tense horror folk score, creaking low cello drones, heartbeat frame drum, high tremolo strings, long silences, creeping suspense, winter night",
+  "duree": 50,
+  "bpm": 60,
+  "ton": "D minor",
+  "graine": 13
+ },
+ "valse": {
+  "style": "tender nostalgic waltz, solo diatonic accordion and celtic harp, warm cello, slow three four dance by the fireplace, bittersweet, intimate, animated film score",
+  "duree": 60,
+  "bpm": 84,
+  "ton": "D major",
+  "graine": 14
+ }
+}

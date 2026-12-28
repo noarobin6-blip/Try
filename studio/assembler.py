@@ -109,6 +109,11 @@ def lire(chemin, filtres=""):
         return np.fromfile(t.name, np.float32)
 
 
+def decoupe(texte):
+    """Mots affichés : la ponctuation isolée (« ? », « ! ») reste collée au mot qui la précède."""
+    return re.sub(r"\s+([?!:;»])", "\u00a0\\1", texte).split(" ")
+
+
 NOMBRES = "zero un deux trois quatre cinq six sept huit neuf dix onze douze treize quatorze quinze seize".split()
 
 
@@ -125,7 +130,7 @@ def replique(modele, s):
     coupe = "silenceremove=start_periods=1:start_threshold=-46dB"
     x = lire(source, f"{coupe},areverse,{coupe},areverse,atempo={VITESSE.get(s['voix'], 1.0)},highpass=f=70,"
                      "acompressor=threshold=0.12:ratio=2.6:attack=8:release=120:makeup=1.6,loudnorm=I=-16:TP=-2")
-    mots = s["texte"].split()
+    mots = decoupe(s["texte"])
     duree = x.size / SR
     y = np.interp(np.arange(0, x.size, SR / 16000), np.arange(x.size), x).astype(np.float32)
     segments, _ = modele.transcribe(y, language="fr", word_timestamps=True, beam_size=3)
@@ -153,7 +158,7 @@ def controler(nom, seuil=0.84):
     refaire = 0
     for i, s in enumerate(json.loads((RACINE / f"histoires/{nom}.json").read_text())["scenes"]):
         x, _, accord, entendu = replique(modele, s)
-        attendu = sum(len(m) + 1 for m in s["texte"].split()) / 14.5
+        attendu = sum(len(m) + 1 for m in decoupe(s["texte"])) / 14.5
         if accord < seuil or x.size / SR > 2.4 * attendu + 1.6:
             print(f"à redire {nom} {i} accord {accord:.2f} {x.size / SR:.1f} s : {s['texte']!r} -> {entendu!r}", flush=True)
             voix_qwen.cle(s["voix"], s["texte"]).unlink()
@@ -189,7 +194,7 @@ def preparer(nom):
             d = duree * p["part"] / total
             vues.append({**p, "debut": u, "duree": d, "replique": i, **({} if "img" in p else {"cle": cle_vue(p)})})
             u += d
-        repliques.append({"debut": t, "duree": duree, "voix": x.size / SR, "mots": s["texte"].split(), "instants": debuts})
+        repliques.append({"debut": t, "duree": duree, "voix": x.size / SR, "mots": decoupe(s["texte"]), "instants": debuts})
         sons.append(x)
         t += duree
     fin = t + 0.35

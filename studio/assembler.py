@@ -129,11 +129,14 @@ def nu(mot):
     return re.sub(r"[^a-z0-9]", "", "".join(c for c in m if unicodedata.category(c) != "Mn"))
 
 
+SERRE = ""  # film nerveux : filtre qui raccourcit les respirations à l'intérieur des phrases
+
+
 def replique(modele, s):
     """Son nettoyé, et instant de chaque mot (reconnu par Whisper, recalé sur le texte)."""
     source = voix_qwen.cle(s["voix"], s["texte"])
     coupe = "silenceremove=start_periods=1:start_threshold=-46dB"
-    x = lire(source, f"{coupe},areverse,{coupe},areverse,atempo={VITESSE.get(s['voix'], 1.0)},highpass=f=70,"
+    x = lire(source, f"{coupe},areverse,{coupe},areverse,{SERRE}atempo={VITESSE.get(s['voix'], 1.0)},highpass=f=70,"
                      "acompressor=threshold=0.12:ratio=2.6:attack=8:release=120:makeup=1.6,loudnorm=I=-16:TP=-2")
     mots = decoupe(s["texte"])
     duree = x.size / SR

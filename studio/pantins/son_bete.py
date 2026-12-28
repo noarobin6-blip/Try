@@ -6,9 +6,9 @@ ICI = pathlib.Path(__file__).resolve().parent; R = ICI.parents[1]; sys.path[:0] 
 import assembler as A
 from bruits import *
 from faster_whisper import WhisperModel
-A.VITESSE.update(conteur=1.36, gaston=1.22); dossier = R / sys.argv[1]
+A.VITESSE.update(conteur=1.36, gaston=1.24); A.SERRE = "silenceremove=stop_periods=-1:stop_duration=0.13:stop_silence=0.09:stop_threshold=-40dB,"; dossier = R / sys.argv[1]
 h = json.loads((R / "histoires/bete.json").read_text())["scenes"]
-PAUSE = {2: .30, 7: .12, 11: .10, 14: .10, 17: .12, 20: .55, 21: .10, 23: .10, 24: .12, 25: .12, 30: 1.1}
+PAUSE = {2: .22, 7: .06, 11: .05, 14: .05, 17: .06, 20: .38, 21: .05, 23: .05, 24: .06, 25: .06, 30: .9}
 m = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=4); t, D, fins, mots, voix, faibles = 1.0, [], [], [], [], []
 for i, s in enumerate(h):
     x, inst, accord, ent = A.replique(m, s); fin_x = np.flatnonzero(np.abs(x) > .012); x = x[: fin_x[-1] + int(.03 * SR)] if fin_x.size else x
@@ -20,7 +20,7 @@ for i, s in enumerate(h):
         mots.append({"mots": w[k:j], "instants": [t + v for v in inst[k:j]], "debut": t + inst[k], "fin": t + (inst[j] if j < len(w) else x.size / SR + .06)}); k = j
     if i == 3: # la date en chiffres
         a = [b for b in mots if b["debut"] >= t - 1e-6]; q = next(k for k, b in enumerate(a) if any("quatre" in y for y in b["mots"])); mots[len(mots) - len(a): len(mots) - len(a) + q + 1] = [{"mots": ["1764."], "instants": [t], "debut": t, "fin": a[q]["fin"]}]
-    t += x.size / SR + PAUSE.get(i, .035)
+    t += x.size / SR + PAUSE.get(i, .0)
 fin = t; n = int(fin * SR); print("à vérifier", faibles); print("durée", round(fin, 1), "s")
 V, E, MU = np.zeros(n), np.zeros((2, n)), np.zeros(n)
 for q, x in zip(D, voix): i = int(q * SR); x = x[: n - i]; V[i:i + len(x)] += x

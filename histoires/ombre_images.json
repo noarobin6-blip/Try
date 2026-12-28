@@ -2,7 +2,7 @@
  "style": "Contemporary graphic novel film still, confident black ink line work, flat bold shapes with subtle print grain, limited palette of deep teal night, black and hard sodium orange streetlight with small accents of white, very long hard cast shadows, dynamic wide-angle cinematic composition, realistic teenage proportions, no text, no letters.",
  "images": {
   "ref_sacha": {
-   "texte": "Character portrait, waist up, of Sacha, sixteen year old teenage boy, lanky, dark curly hair, sharp eyebrows, tired amused eyes, thin face, wearing an oversized plain off-white hoodie and a black sports bag strap across the chest. Empty street at night behind, orange streetlight from one side.",
+   "texte": "Character portrait, waist up, of Sacha, sixteen year old teenage boy, lanky, dark curly hair, sharp eyebrows, tired amused eyes, thin face, wearing an oversized plain off-white hoodie, no bag, nothing on the shoulders. Empty street at night behind, orange streetlight from one side.",
    "graine": 3
   },
   "ref_petit": {
@@ -16,21 +16,35 @@
     "ref_sacha"
    ],
    "graine": 4,
-   "geste": "The boy stands still and breathes. Behind him his huge black shadow on the wall runs at full speed, legs and arms pumping quickly. Static camera."
+   "geste": "The black shadow on the wall runs fast, legs and arms swing. The boy in front stands perfectly still. Static camera.",
+   "images": 17,
+   "etapes": [
+    [
+     "o00a_b",
+     8
+    ],
+    [
+     "o00a",
+     16
+    ]
+   ]
   },
   "o00b": {
-   "texte": "A long orange-lit concrete wall at night filling the whole frame, no people, only one giant black shadow of a curly-haired teenage boy in a hoodie sprinting to the right, at the left side of the wall, legs wide apart.",
+   "texte": "A long orange-lit concrete wall at night filling the whole frame, no people, only one giant black shadow of a curly-haired teenage boy in a hoodie sprinting to the right, in the center of the wall, side view, legs wide apart.",
    "refs": [],
    "graine": 5,
-   "geste": "The black shadow sprints very fast along the wall from left to right, legs and arms pumping.",
-   "fin": "o00c"
-  },
-  "o00c": {
-   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, a moment later: the running black shadow has reached the far right edge of the wall, the other leg in front, almost leaving the frame.",
-   "refs": [
-    "o00b"
-   ],
-   "graine": 5
+   "geste": "The black shadow sprints fast, legs and arms swing.",
+   "images": 17,
+   "etapes": [
+    [
+     "o00b_b",
+     8
+    ],
+    [
+     "o00b",
+     16
+    ]
+   ]
   },
   "o03a": {
    "texte": "School corridor at sunset, long orange wall, only two black shadows on it, no real people: the shadow of a curly-haired boy offering a flower, and the shadow of a girl with a ponytail turning her back and walking away.",
@@ -87,16 +101,17 @@
    "geste": "His eyes open wide, his pupils shrink and dart from left to right, he holds his breath."
   },
   "o08a": {
-   "texte": "Medium shot, night street: the teenage boy from the reference faces the viewer, tense, hoodie, sports bag on his shoulder.",
+   "texte": "Medium shot, night street: the teenage boy from the reference faces the viewer, tense, off-white hoodie.",
    "refs": [
     "ref_sacha"
    ],
    "graine": 16,
-   "geste": "The boy spins around fast and looks behind him, his bag swings, his hair whips.",
-   "fin": "o08b"
+   "geste": "The boy spins around fast and looks behind him, his hair whips.",
+   "fin": "o08b",
+   "images": 33
   },
   "o08b": {
-   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, a moment later: the boy has spun around, we see his back and the side of his face, he looks at the empty street behind him, the bag swinging.",
+   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, a moment later: the boy has spun around, we see his back and the side of his face, he looks at the empty street behind him.",
    "refs": [
     "o08a"
    ],
@@ -112,7 +127,18 @@
    "texte": "High angle on orange-lit asphalt with white road markings: the black flat shadow of a running boy crosses the ground at full speed toward a wide dark road, no person, only the shadow.",
    "refs": [],
    "graine": 18,
-   "geste": "The black shadow sprints across the asphalt, legs pumping, the camera follows it fast."
+   "geste": "The black shadow sprints fast on the ground, legs and arms swing.",
+   "images": 17,
+   "etapes": [
+    [
+     "o09a_b",
+     8
+    ],
+    [
+     "o09a",
+     16
+    ]
+   ]
   },
   "o10a": {
    "texte": "High angle on a wide road, orange light: the flat black shadow of a boy leaping in the air with both arms stretched forward, on the asphalt, no person, only the shadow.",
@@ -192,16 +218,28 @@
     "ref_sacha"
    ],
    "graine": 29,
-   "geste": "The boy sprints at full speed toward the camera, arms and legs pumping fast, streetlights streak past."
+   "geste": "The boy sprints fast toward the camera, arms and legs swing.",
+   "images": 17,
+   "etapes": [
+    [
+     "o17a_b",
+     8
+    ],
+    [
+     "o17a",
+     16
+    ]
+   ]
   },
   "o17b": {
-   "texte": "Side view, full body: the teenage boy from the reference sprints at full speed along the night road from left to right, no bag, hoodie flapping, orange streetlights.",
+   "texte": "Side view, full body: the teenage boy from the reference, crouched low on the night road like a sprinter about to jump, one knee down, hoodie, looking to the right, orange streetlights.",
    "refs": [
     "ref_sacha"
    ],
    "graine": 5,
-   "geste": "The boy sprints fast, leaps off the ground and dives forward with both arms stretched.",
-   "fin": "o17c"
+   "geste": "The boy pushes off the ground, leaps and dives forward through the air with both arms stretched.",
+   "fin": "o17c",
+   "images": 33
   },
   "o17c": {
    "texte": "Same place, same camera, same characters and same drawing style as the reference picture, a moment later: the boy is now flying in a full horizontal dive, both arms stretched forward, feet off the ground.",
@@ -218,7 +256,8 @@
    ],
    "graine": 30,
    "geste": "The teenager grabs the small boy in his arms and they roll through the air out of the way, the truck rushes past behind them.",
-   "fin": "o18b"
+   "fin": "o18b",
+   "images": 33
   },
   "o18b": {
    "texte": "Same place, same camera, same characters and same drawing style as the reference picture, a moment later: the teenager has wrapped both arms around the small boy, they fly together to the left side in mid-air, the truck is passing right behind them.",
@@ -282,18 +321,21 @@
    "geste": "The dark liquid flows quickly across the ground toward the cable, white sparks jump."
   },
   "o23b": {
-   "texte": "A long orange-lit concrete wall at night filling the whole frame, no real people, only one giant black shadow of a curly-haired teenage boy sprinting to the right while carrying the shadow of a small child in his arms, at the left side of the wall.",
+   "texte": "A long orange-lit concrete wall at night filling the whole frame, no real people, only one giant black shadow of a curly-haired teenage boy sprinting to the right while carrying the shadow of a small child in his arms, in the center of the wall, side view, legs wide apart.",
    "refs": [],
    "graine": 37,
-   "geste": "The black shadow sprints very fast along the wall from left to right, carrying the child, legs pumping.",
-   "fin": "o23c"
-  },
-  "o23c": {
-   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, a moment later: the running black shadow carrying the child has reached the far right edge of the wall, the other leg in front.",
-   "refs": [
-    "o23b"
-   ],
-   "graine": 37
+   "geste": "The black shadow carrying the child sprints fast, legs swing.",
+   "images": 17,
+   "etapes": [
+    [
+     "o23b_b",
+     8
+    ],
+    [
+     "o23b",
+     16
+    ]
+   ]
   },
   "o30a": {
    "texte": "Bright empty kitchen at night, orange lamp, funny framing: the teenage boy from the reference sits on a wooden chair with his arms crossed, very smug, on the wall beside him his black shadow is falling backwards.",
@@ -333,6 +375,41 @@
    ],
    "graine": 27,
    "geste": "The truck grows in the distance, the small child plays with the ball, the teenager lifts his head and understands, his hoodie flaps."
+  },
+  "o00a_b": {
+   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, half a stride later: the boy in front is exactly the same and still, but the giant black shadow on the wall behind him has swapped its legs and arms: the other knee is now up in front, legs close together under the body, arms bent.",
+   "refs": [
+    "o00a"
+   ],
+   "graine": 4
+  },
+  "o00b_b": {
+   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, half a stride later: the running black shadow has swapped its legs and arms, the other knee is up in front, the back leg folded, arms bent.",
+   "refs": [
+    "o00b"
+   ],
+   "graine": 5
+  },
+  "o09a_b": {
+   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, half a stride later: the running black shadow on the ground has swapped its legs and arms, the other knee in front, back leg folded.",
+   "refs": [
+    "o09a"
+   ],
+   "graine": 18
+  },
+  "o17a_b": {
+   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, half a stride later: the running boy has swapped his legs and arms, the other knee is up in front, the other arm forward.",
+   "refs": [
+    "o17a"
+   ],
+   "graine": 29
+  },
+  "o23b_b": {
+   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, half a stride later: the running black shadow has swapped its legs, the other knee is up in front, the back leg folded, still carrying the child.",
+   "refs": [
+    "o23b"
+   ],
+   "graine": 37
   }
  }
 }

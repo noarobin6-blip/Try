@@ -4,7 +4,7 @@
     python studio/animer.py textes images.json dossier     # lit les phrases de mouvement une fois pour toutes
     python studio/animer.py films  images.json dossier [nom,nom…]
 
-Le mouvement vient du champ "geste" de chaque image ; "fin" (nom d'un autre dessin) fixe la pose d'arrivée, "images" la durée (8k+1). Modèle attendu dans $LTX.
+Le mouvement vient du champ "geste" de chaque image ; "fin" (nom d'un autre dessin) fixe la pose d'arrivée, "etapes" ([[dessin, n° d'image]…]) des poses de passage, "images" la durée (8k+1). Modèle attendu dans $LTX.
 """
 
 import hashlib
@@ -61,9 +61,10 @@ else:
         e, m = torch.load(cache(n))
         nb = plan["images"][n].get("images", int(os.environ.get("IMAGES", 49)))
         reperes = [LTXVideoCondition(image=im, frame_index=0)]
-        if plan["images"][n].get("fin"):  # pose d'arrivée : le mouvement va d'un dessin à l'autre
-            fin = Image.open(dossier / f"{plan['images'][n]['fin']}.png").convert("RGB").resize((L, H), Image.LANCZOS)
-            reperes.append(LTXVideoCondition(image=fin, frame_index=nb - 1))
+        poses = plan["images"][n].get("etapes", []) + ([[plan["images"][n]["fin"], nb - 1]] if plan["images"][n].get("fin") else [])
+        for pose, quand in poses:  # le mouvement passe par ces dessins
+            pose = Image.open(dossier / f"{pose}.png").convert("RGB").resize((L, H), Image.LANCZOS)
+            reperes.append(LTXVideoCondition(image=pose, frame_index=quand))
         images = film(conditions=reperes, prompt_embeds=e, prompt_attention_mask=m, width=L, height=H,
                       num_frames=nb, timesteps=[1000, 993, 987, 981, 975, 909, 725, 0.03][:8], guidance_scale=1.0,
                       decode_timestep=0.05, decode_noise_scale=0.025, image_cond_noise_scale=0.0,

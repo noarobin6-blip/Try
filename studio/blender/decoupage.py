@@ -373,14 +373,14 @@ def ombre():
     def D(img, part=1.0, mv="avant", pause=0, **fx):
         return {"img": img, "part": part, "mv": mv, "pause": pause, "fx": fx}
     return [
-        [D("o00a", secousse=18)],
-        [D("o00b", 1.0, "fixe")],
+        [D("o00a", secousse=18, boucle=1)],
+        [D("o00b", 1.0, "fixe", boucle=1)],
         [D("o04a", 1.0), D("o06a", 0.9, secousse=14)],
         [D("o30a", secousse=10)],
         [D("o03a", 0.8), D("o03b", 1.3)],
         [D("o07a")],
         [D("o08a", 1.0, secousse=10), D("o08c", 0.9)],
-        [D("o09a")],
+        [D("o09a", boucle=1)],
         [D("o10a", pause=0.3)],
         [D("o11a", pause=0.5)],
         [D("o12a")],
@@ -389,12 +389,12 @@ def ombre():
         [D("o14b", 1.1, secousse=16), D("o14c", 1.0, secousse=12)],
         [D("o41a")],
         # après « Je lâche le poteau » : sept secondes d'action sans un mot
-        [D("o40a", 1.5), D("o17a", 1.1, pause=1.5, secousse=14), D("o17b", 1.2, pause=1.4, secousse=10), D("o18a", 1.4, pause=1.5, secousse=20),
+        [D("o40a", 1.5), D("o17a", 1.1, pause=1.5, secousse=14, boucle=1), D("o17b", 1.2, pause=1.4, secousse=10), D("o18a", 1.4, pause=1.5, secousse=20),
          D("o19a", 1.3, pause=1.4, secousse=40), D("o19b", 1.6, "arriere", pause=1.6)],
         [D("o20a", pause=0.7)],
         [D("o21a", pause=0.3)],
         [D("o22a", pause=0.2)],
-        [D("o23a", 0.7, pause=0.3), D("o23b", 1.0, "fixe", pause=0.4)],
+        [D("o23a", 0.7, pause=0.3), D("o23b", 1.0, "fixe", pause=0.4, boucle=1)],
     ]
 
 

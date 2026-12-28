@@ -127,7 +127,7 @@ def morceau(nom, numero):
         if images and "jusque" in fx:  # on s'arrête avant que l'animation ne sorte du cadre
             images = images[: int(len(images) * fx["jusque"])]
         if images:  # le film est étiré à la durée du plan, deux images voisines fondues
-            pos = min(tv * 24, u * (len(images) - 1)) if vue["duree"] < len(images) / 24 else u * (len(images) - 1)
+            pos = (tv * 24) % (len(images) - 1) if fx.get("boucle") else min(tv * 24, u * (len(images) - 1)) if vue["duree"] < len(images) / 24 else u * (len(images) - 1)
             k = int(pos)
             a, b = image(vue["img"], k), image(vue["img"], min(k + 1, len(images) - 1))
             source, ampleur = a + (b - a) * (pos - k), 0.45

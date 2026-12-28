@@ -49,6 +49,12 @@ Variante d'accroche : dire d'abord le résultat le plus fou de la fin.
   pertes de monétisation fin décembre 2026. Donc : une vidéo par jour au plus, chacune avec son idée, son personnage et sa mise en scène.
 - Ne jamais reprendre la règle, les personnages ou la chute d'un autre créateur.
 
+## 6 quinquies. Étiquette IA (vérifié le 28/12/2026)
+- YouTube (support.google.com/youtube/answer/14328491) : déclaration exigée si le contenu « semble réaliste » ; pas pour une animation. La déclaration ne limite ni audience ni revenus.
+- TikTok : étiquette exigée pour les images, sons et vidéos **réalistes** générés par IA (newsroom). Aucune exception écrite trouvée pour le dessin animé ; une voix de synthèse très naturelle reste une zone grise.
+- TikTok peut étiqueter lui-même ; cette étiquette ne se retire pas. Ne rien faire pour tromper sa détection ; ne pas nier si on nous le demande.
+- AI Act art. 50(4) : vise les « deep fakes » (qui paraissent authentiques) ; obligation allégée pour les œuvres de fiction. Personnes réelles : toujours étiqueter.
+
 ## 6 bis. Clarté (retour de la personne propriétaire, 28/12/2026 : « trop compliqué »)
 - Une histoire = **une question** que l'on peut dire en une phrase (« va-t-il emporter Lili ? »). Si elle demande de se souvenir de deux chiffres ou de trois suspects, couper.
 - Moins de 340 mots, phrases de moins de 12 mots, un seul retournement principal, expliqué en une phrase simple.

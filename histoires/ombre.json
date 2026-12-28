@@ -1,46 +1,75 @@
 {
  "titre": "Une minute d'avance",
  "accroche": [
-  "ELLE A UNE MINUTE D'AVANCE",
+  "ELLE A 1 MINUTE D'AVANCE",
   "POURQUOI ELLE COURT ?"
  ],
  "accroche_y": 1010,
  "chrono": [
   [
-   6,
+   1,
    60
   ],
   [
+   2,
+   56
+  ],
+  [
+   3,
+   48
+  ],
+  [
+   4,
+   41
+  ],
+  [
+   5,
+   31
+  ],
+  [
+   6,
+   26
+  ],
+  [
    7,
-   57
-  ],
-  [
-   8,
-   50
-  ],
-  [
-   9,
-   40
-  ],
-  [
-   10,
-   30
-  ],
-  [
-   12,
    22
   ],
   [
+   8,
+   18
+  ],
+  [
+   9,
+   15
+  ],
+  [
+   10,
+   13
+  ],
+  [
+   11,
+   9
+  ],
+  [
+   12,
+   7
+  ],
+  [
+   13,
+   5
+  ],
+  [
+   14,
+   2.5
+  ],
+  [
    15,
-   10
+   1
   ],
   [
-   17,
-   3
-  ],
-  [
-   18,
-   0
+   15,
+   0,
+   1.4
   ]
  ],
  "legende": "Mon ombre a une minute d'avance sur moi. Regarde bien la fin : pourquoi elle repart ? #histoire #animation #ombre #suspense #court",
@@ -49,83 +78,67 @@
  "scenes": [
   {
    "voix": "raconteur",
-   "texte": "Mon ombre a une minute d'avance sur moi. Et là, elle vient de se mettre à courir."
+   "texte": "Mon ombre a une minute d'avance sur moi."
   },
   {
    "voix": "raconteur",
-   "texte": "Au début, c'était plutôt pratique. Elle rattrapait un verre. Une minute après, je rattrapais le verre."
+   "texte": "Et là, elle vient de se mettre à courir."
   },
   {
    "voix": "raconteur",
-   "texte": "En cours, elle se levait. Je savais que j'allais passer au tableau."
+   "texte": "Ce qu'elle fait, je le fais une minute après. Toujours. J'ai jamais réussi à y échapper."
   },
   {
    "voix": "raconteur",
-   "texte": "Une fois, elle s'est pris un râteau. J'y suis allé quand même. Moins mille d'aura. Deux fois."
+   "texte": "Une fois, elle est tombée. Alors moi, je me suis assis. La chaise a cassé."
   },
   {
    "voix": "raconteur",
-   "texte": "Et j'ai appris une chose. Ce qu'elle fait, je finis toujours par le faire."
+   "texte": "Hier, elle s'est pris un râteau. J'y suis allé quand même. Moins mille d'aura. Deux fois."
   },
   {
    "voix": "raconteur",
-   "texte": "Ce soir, je rentre de l'entraînement. La rue est vide. Pas un bruit."
+   "texte": "Donc dans trente secondes, je vais courir. Et je sais pas pourquoi."
   },
   {
    "voix": "raconteur",
-   "texte": "Et mon ombre part en courant. Toute seule."
+   "texte": "Derrière moi, personne. Devant, personne."
   },
   {
    "voix": "raconteur",
-   "texte": "Donc j'ai une minute pour comprendre ce qui va m'arriver."
+   "texte": "Sauf qu'elle s'enfuit pas. Elle fonce vers la route."
   },
   {
    "voix": "raconteur",
-   "texte": "Cinquante secondes. Je regarde derrière moi. Personne."
+   "texte": "Elle saute. Elle tombe."
   },
   {
    "voix": "raconteur",
-   "texte": "Quarante. Elle ne s'enfuit pas. Elle fonce vers la route."
+   "texte": "Et elle se relève pas."
   },
   {
    "voix": "raconteur",
-   "texte": "Trente. Elle saute. Elle tombe. Et elle ne bouge plus."
+   "texte": "D'accord. Donc je vais pas courir. Je m'accroche au poteau, et j'attends que ça passe."
   },
   {
    "voix": "raconteur",
-   "texte": "Là, j'ai arrêté de trouver ça pratique."
+   "texte": "Et là, j'entends un ballon."
   },
   {
    "voix": "raconteur",
-   "texte": "Je pouvais rester ici. M'accrocher à ce poteau. Attendre que ça passe."
+   "texte": "Un petit, en pyjama, au milieu de la route."
   },
   {
    "voix": "raconteur",
-   "texte": "Et puis j'ai entendu un ballon."
+   "texte": "Et en haut de la côte, un camion. Pas de phares. Personne au volant."
   },
   {
    "voix": "raconteur",
-   "texte": "Un petit en pyjama, au milieu de la route. Et en haut de la côte, un camion. Sans phares. Sans personne au volant."
+   "texte": "Elle fuyait rien, en fait. Elle allait le chercher."
   },
   {
    "voix": "raconteur",
-   "texte": "Dix secondes."
-  },
-  {
-   "voix": "raconteur",
-   "texte": "Ce qu'elle fait, je finis toujours par le faire. Pour une fois, j'étais d'accord."
-  },
-  {
-   "voix": "raconteur",
-   "texte": "J'ai couru."
-  },
-  {
-   "voix": "raconteur",
-   "texte": "J'ai sauté."
-  },
-  {
-   "voix": "raconteur",
-   "texte": "Le camion a fini dans le mur. Moi, j'étais couché sur la route, avec le petit dans les bras. Je ne bougeais plus. Je regardais le ciel."
+   "texte": "Je lâche le poteau."
   },
   {
    "voix": "garcon",
@@ -133,15 +146,19 @@
   },
   {
    "voix": "raconteur",
-   "texte": "J'ai rigolé. Et j'ai regardé mon ombre."
+   "texte": "Je rigole. Je suis vivant. Et je cherche mon ombre."
   },
   {
    "voix": "raconteur",
-   "texte": "Elle était déjà debout. Elle avait le petit dans les bras."
+   "texte": "Elle est déjà debout. Le petit dans les bras."
   },
   {
    "voix": "raconteur",
-   "texte": "Et elle s'est remise à courir."
+   "texte": "Et elle vient de se mettre à courir."
   }
+ ],
+ "chrono_fin": [
+  19,
+  60
  ]
 }

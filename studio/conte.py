@@ -175,13 +175,17 @@ def morceau(nom, numero):
                     coller(im, texte(tuple(bloc), actif - base, 98, 13, "#07060f"), 1270)
                     break
                 base += len(bloc)
-        reperes = plan.get("chrono") or []
-        if reperes and repliques[reperes[0][0]]["debut"] <= t < repliques[reperes[-1][0]]["debut"] + 2.2:  # compte à rebours calé sur la voix
-            reste = max(0.0, float(np.interp(t, [repliques[i]["debut"] for i, _ in reperes], [s for _, s in reperes])))
+        # compte à rebours calé sur la voix : [réplique, secondes affichées, décalage] ; il se relance à la dernière phrase
+        reperes, reste = [(repliques[r[0]]["debut"] + (r[2] if len(r) > 2 else 0), r[1]) for r in plan.get("chrono") or []], None
+        if reperes and reperes[0][0] <= t < reperes[-1][0] + 0.7:
+            reste = float(np.interp(t, *zip(*reperes)))
+        if plan.get("chrono_fin") and t >= repliques[plan["chrono_fin"][0]]["debut"] + 0.5:
+            reste = plan["chrono_fin"][1] - (t - repliques[plan["chrono_fin"][0]]["debut"] - 0.5)
+        if reste is not None:
             urgence = reste <= 10
-            battre = 1 + (0.10 if urgence else 0.04) * max(0, 1 - (np.ceil(reste) - reste) / 0.25)
-            chiffres = f"00:{int(np.ceil(reste)):02d}"
-            coller(im, texte((chiffres,), 0 if urgence else -1, int((190 if urgence else 150) * battre), 17, "#07060f"), 250)
+            s_ = int(np.ceil(reste))
+            battre = 1 + (0.10 if urgence else 0.04) * max(0, 1 - (s_ - reste) / 0.25)
+            coller(im, texte((f"{s_ // 60:02d}:{s_ % 60:02d}",), 0 if urgence else -1, int((190 if urgence else 150) * battre), 17, "#07060f"), 250)
         if t < 2.6:
             grossir = 1 + 0.35 * max(0, 1 - t / 0.16)
             for r_, ligne in enumerate(plan["accroche"]):

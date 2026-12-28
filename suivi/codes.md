@@ -55,6 +55,13 @@ Variante d'accroche : dire d'abord le résultat le plus fou de la fin.
 - Musique : lente, froide, nostalgique (esprit « Snowfall », « Fallen Down »), composée ici avec `studio/composer.py` ; silences aux moments forts.
 - Ne montrer à la personne propriétaire que des extraits **animés**.
 
+## 6 ter. Rétention (retour de la personne propriétaire, 28/12/2026 : « que les gens ne quittent pas », « pas kitsch, très moderne »)
+- L'accroche ouvre une question **urgente** ; ne jamais repartir ensuite dans un long souvenir. Les règles et les gags se glissent dans l'action, en moins de 8 s chacun.
+- Un compte à rebours visible, calé sur la voix, quand l'histoire s'y prête ; une information nouvelle toutes les 5 s environ.
+- Fausse piste, puis bonne réponse donnée par l'image. Le héros essaie de s'y soustraire, puis choisit.
+- Présent, phrases parlées (« je sais pas »), humour sec, aucune morale dite, pas de larmes : la réplique après le danger est banale.
+- Le grand moment se joue sans un mot. La dernière phrase est la première.
+
 ## 7. Liste à cocher avant de dessiner
 [ ] anomalie en 1 phrase, 1re image forte sans le son · [ ] 3 exemples concrets avant 15 s · [ ] héros à part · [ ] indices semés (3 au moins)
 [ ] solution tirée de la règle · [ ] moment public ou face-à-face · [ ] émotion vraie · [ ] silence avant la fin · [ ] dernière phrase qui reboucle

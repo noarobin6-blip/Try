@@ -32,44 +32,6 @@
    ],
    "graine": 5
   },
-  "o01a": {
-   "texte": "Small kitchen at night, warm orange lamp, a glass stands on the table edge, on the wall behind it a black shadow of a curly-haired boy lunges forward and catches a shadow glass in the air. No real person visible.",
-   "refs": [],
-   "graine": 6,
-   "geste": "The black shadow on the wall lunges and catches the falling shadow glass, very quick. The room does not move."
-  },
-  "o01b": {
-   "texte": "Small kitchen, orange lamp: the teenage boy from the reference leans back on a chair, bored, while a full glass of water tips off the table edge beside him and falls, water splashing out.",
-   "refs": [
-    "ref_sacha"
-   ],
-   "graine": 7,
-   "geste": "The glass falls, the boy shoots out his hand and catches it just above the floor without looking, water splashes.",
-   "fin": "o01c"
-  },
-  "o01c": {
-   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, a moment later: the boy has caught the glass in his right hand just above the floor, arm stretched down, without looking, with a tiny smug smile.",
-   "refs": [
-    "o01b"
-   ],
-   "graine": 7
-  },
-  "o02a": {
-   "texte": "Classroom, afternoon, low orange sun through the blinds: the teenage boy from the reference sits slumped at his desk, chin in hand, while his black shadow on the wall behind him is standing upright. Other bored pupils around.",
-   "refs": [
-    "ref_sacha"
-   ],
-   "graine": 8,
-   "geste": "The boy sits still at his desk, his black shadow on the wall stands up quickly, he rolls his eyes."
-  },
-  "o02b": {
-   "texte": "Classroom: the teenage boy from the reference stands in front of a blackboard covered with abstract scribbles, chalk in hand, shrugging, helpless, seen from the class.",
-   "refs": [
-    "ref_sacha"
-   ],
-   "graine": 9,
-   "geste": "The boy turns from the blackboard to the class and shrugs with both arms, chalk dust falls."
-  },
   "o03a": {
    "texte": "School corridor at sunset, long orange wall, only two black shadows on it, no real people: the shadow of a curly-haired boy offering a flower, and the shadow of a girl with a ponytail turning her back and walking away.",
    "refs": [],
@@ -99,14 +61,6 @@
    ],
    "graine": 12,
    "geste": "The huge shadow raises its hand slowly, then the boy raises his hand the same way, the lamp light trembles."
-  },
-  "o05a": {
-   "texte": "Very high angle over an empty night street with orange streetlights: the teenage boy from the reference, tiny, walks alone in the middle, casting a very long black shadow in front of him.",
-   "refs": [
-    "ref_sacha"
-   ],
-   "graine": 13,
-   "geste": "The boy walks forward along the empty street, his long shadow walks with him, the camera flies slowly above him."
   },
   "o06a": {
    "texte": "Low angle at ground level: the sneakers and legs of the teenage boy from the reference standing still on wet asphalt, his long black shadow stretched on the ground in front of him, attached to his feet, starting to run.",
@@ -232,31 +186,6 @@
    "graine": 25,
    "geste": "The steering wheel turns alone from left to right, streetlights rush past the windscreen, everything shakes."
   },
-  "o15a": {
-   "texte": "Close-up profile of the teenage boy from the reference, jaw clenched, his sports bag slipping from his shoulder, orange rim light, wind in his hair.",
-   "refs": [
-    "ref_sacha"
-   ],
-   "graine": 26,
-   "geste": "The boy breathes out, the bag slips off his shoulder and falls, he looks up with determination."
-  },
-  "o16a": {
-   "texte": "Over the shoulder of the teenage boy from the reference, seen from behind: on the road ahead lies the flat black shadow of a boy, collapsed and still, and further away the small child in pyjamas and the dark truck.",
-   "refs": [
-    "ref_sacha",
-    "ref_petit"
-   ],
-   "graine": 27,
-   "geste": "The boy lifts his head and clenches his fists, the truck grows in the distance, his hoodie flaps."
-  },
-  "o16b": {
-   "texte": "Low angle: the teenage boy from the reference in a sprinter's starting position, one hand on the asphalt, looking straight at the viewer with a small smile, orange light behind him.",
-   "refs": [
-    "ref_sacha"
-   ],
-   "graine": 28,
-   "geste": "The boy pushes off the ground and explodes forward toward the camera."
-  },
   "o17a": {
    "texte": "Front view, very dynamic: the teenage boy from the reference sprints straight toward the viewer, mouth open, hoodie flapping, motion lines, streetlights streaking behind him.",
    "refs": [
@@ -365,6 +294,45 @@
     "o23b"
    ],
    "graine": 37
+  },
+  "o30a": {
+   "texte": "Bright empty kitchen at night, orange lamp, funny framing: the teenage boy from the reference sits on a wooden chair with his arms crossed, very smug, on the wall beside him his black shadow is falling backwards.",
+   "refs": [
+    "ref_sacha"
+   ],
+   "graine": 40,
+   "geste": "The chair legs snap, the chair collapses under the boy and he falls hard on the floor, his arms fly up.",
+   "fin": "o30b"
+  },
+  "o30b": {
+   "texte": "Same place, same camera, same boy and same drawing style as the reference picture, a moment later: the wooden chair has broken into pieces, the boy sits on the floor among the pieces, legs up, stunned.",
+   "refs": [
+    "o30a"
+   ],
+   "graine": 40
+  },
+  "o40a": {
+   "texte": "Extreme close-up at night: two hands of a teenager in white hoodie sleeves gripping a metal streetlight pole very tight, white knuckles, orange light, dark road blurred behind.",
+   "refs": [],
+   "graine": 41,
+   "geste": "The fingers open one after the other, both hands let go of the pole and leave the frame quickly.",
+   "fin": "o40b"
+  },
+  "o40b": {
+   "texte": "Same place, same camera, same drawing style as the reference picture, a moment later: the hands are gone, only the bare metal pole remains, the dark road behind, a white sleeve leaving the frame at the edge.",
+   "refs": [
+    "o40a"
+   ],
+   "graine": 41
+  },
+  "o41a": {
+   "texte": "Over the shoulder of the teenage boy from the reference, seen from behind, still holding a streetlight pole with one arm: on the road ahead lies the flat black shadow of a boy with its arms stretched toward a small child in striped pyjamas who stands there, and a dark truck far up the hill.",
+   "refs": [
+    "ref_sacha",
+    "ref_petit"
+   ],
+   "graine": 27,
+   "geste": "The truck grows in the distance, the small child plays with the ball, the teenager lifts his head and understands, his hoodie flaps."
   }
  }
 }

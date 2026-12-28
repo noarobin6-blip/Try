@@ -4,27 +4,11 @@ import json, pathlib, sys, wave
 import numpy as np
 from scipy.signal import butter, sosfilt, fftconvolve
 ICI = pathlib.Path(__file__).resolve().parent; R = ICI.parents[1]; sys.path[:0] = [str(R / "studio")]
+sys.path[:0] = [str(ICI)]
 import assembler as A
 from faster_whisper import WhisperModel
 SR = A.SR; g = np.random.default_rng(4); dossier = R / sys.argv[1]
-def filtre(x, a, b): return sosfilt(butter(2, [a, b], "band", fs=SR, output="sos"), x)
-def temps(d): return np.arange(int(d * SR)) / SR
-def grince(d=0.85, f=410):
-    t = temps(d); u = t / d; fr = f * (1 + 0.35 * np.sin(np.pi * u) + 0.05 * np.sin(2 * np.pi * 23 * t)); ph = np.cumsum(fr) / SR
-    x = sum(np.sin(2 * np.pi * ph * k) / k for k in (1, 2, 3, 5, 7)) * (0.55 + 0.45 * np.sign(np.sin(2 * np.pi * (38 + 30 * u) * t)))
-    return filtre(x + 0.15 * g.normal(size=t.size), 300, 4200) * np.sin(np.pi * u) ** 0.6
-def coup(f=74): t = temps(0.5); return np.sin(2 * np.pi * f * t * (1 + 0.5 * np.exp(-t * 60))) * np.exp(-t * 14) + 0.5 * filtre(g.normal(size=t.size), 200, 1400) * np.exp(-t * 55)
-def tic(h=1): t = temps(0.09); return filtre(g.normal(size=t.size), 1500 * h, 5200) * np.exp(-t * 90) + 0.4 * np.sin(2 * np.pi * 900 * h * t) * np.exp(-t * 80)
-def pas_neige(): t = temps(0.2); return filtre(g.normal(size=t.size), 900, 5200) * np.sin(np.pi * t / 0.2) ** 2 * (0.5 + 0.5 * np.sign(np.sin(2 * np.pi * 95 * t)))
-def cloche(f=294): t = temps(4.5); return sum(a * np.sin(2 * np.pi * f * k * t) * np.exp(-t * d) for k, a, d in ((0.5, .5, .7), (1, 1, 1), (1.19, .6, 1.4), (1.5, .4, 1.7), (2, .5, 2.2), (2.74, .3, 3)))
-def aboi(): t = temps(0.2); f = 330 + 240 * np.sin(np.pi * t / 0.2); p = np.cumsum(f) / SR; return filtre(np.sign(np.sin(2 * np.pi * p)) + 0.6 * g.normal(size=t.size), 350, 2600) * np.sin(np.pi * t / 0.2) ** 0.7
-def feu(d): x = filtre(g.normal(size=int(d * SR)), 80, 500) * 0.25; [x.__setitem__(slice(i, i + 220), x[i:i + 220] + g.uniform(.3, 1.2) * g.normal(size=len(x[i:i + 220])) * np.exp(-np.arange(len(x[i:i + 220])) / 40)) for i in g.integers(0, len(x) - 300, int(d * 9))]; return x
-def vent(d, a=0.13): t = temps(d); return filtre(g.normal(size=t.size), 160, 720) * (0.55 + 0.45 * np.sin(2 * np.pi * a * t) * np.sin(2 * np.pi * 0.31 * a * t + 1))
-def porte(): return np.concatenate([grince(0.7, 190), grince(0.9, 150)])
-def ding(): t = temps(0.9); return np.sin(2 * np.pi * 1320 * t) * np.exp(-t * 7) + .5 * np.sin(2 * np.pi * 1980 * t) * np.exp(-t * 9)
-def souffle(d=0.6): t = temps(d); return filtre(g.normal(size=t.size), 350, 2200) * np.sin(np.pi * t / d) ** 2
-def salle(d=1.7): t = temps(d); return g.normal(size=t.size) * np.exp(-t * 5 / d)
-
+from bruits import *
 h = json.loads((R / "histoires/ankou.json").read_text())["scenes"]
 PAUSE = {0: .25, 1: .55, 2: 1.7, 3: .45, 4: .5, 5: .55, 6: .35, 7: 1.0, 8: .35, 9: .55, 10: .5, 11: 1.0, 12: 1.3, 13: .9, 14: .6, 15: .9, 16: .8, 17: 2.0, 18: 1.6, 19: 1.0, 20: .9, 21: 1.3, 22: .7, 23: 5.6, 24: .9, 25: .3, 26: .9, 27: .6, 28: 1.3, 29: .45, 30: 1.9}
 m = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=4); t, debuts, fins, mots, voix, faibles = 2.4, [], [], [], [], []

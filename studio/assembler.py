@@ -27,7 +27,7 @@ import decoupage  # noqa: E402
 import voix_qwen  # noqa: E402
 
 SR, IPS, W, H = bande.SR, 30, 1080, 1920
-VITESSE = {"compteur": 1.0, "lili": 1.0, "raconteur": 1.12, "raconteur2": 1.12, "conteur": 1.14, "papi": 1.0, "odette": 1.0, "victor": 1.05, "lulu": 1.0, "maman": 1.0, "garcon": 1.05, "fille": 1.05}
+VITESSE = {"compteur": 1.0, "gaston": 1.12, "lili": 1.0, "raconteur": 1.12, "raconteur2": 1.12, "conteur": 1.14, "papi": 1.0, "odette": 1.0, "victor": 1.05, "lulu": 1.0, "maman": 1.0, "garcon": 1.05, "fille": 1.05}
 CACHE_VUES = RACINE / "sorties/cache_vues"
 MONTEURS = 3  # morceaux montés en parallèle
 # climat musical à partir de chaque réplique

@@ -36,6 +36,8 @@ PERSONNAGES = {  # texte de l'extrait modèle, description de la voix
                "Voix d'un petit garçon français de neuf ans, claire, sincère et enthousiaste, très naturelle."),
     "fille": ("Moi, je suis la fille la plus maladroite de toute la ville !",
               "Voix d'une petite fille française de neuf ans, malicieuse et vive, très naturelle."),
+    "gaston": ("Oh là, petit ! Viens voir par ici. Chez moi, on fait pas n'importe quoi, d'accord ?",
+               "Voix d'un vieux paysan français de soixante-cinq ans, grave, bourrue et drôle, accent du sud bien marqué, débit tranquille, très naturelle."),
     "victor": ("Laissez-moi vous dire une chose. Tout, dans cette ville, finit par m'appartenir.",
                "Voix d'un homme français de soixante ans, riche, pompeux, hautain, qui articule avec mépris."),
     "odette": ("Oh, tu sais, je suis là depuis longtemps. Je regarde passer les gens.",

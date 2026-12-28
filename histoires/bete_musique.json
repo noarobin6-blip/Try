@@ -1,0 +1,30 @@
+{
+ "menace": {
+  "style": "dark cinematic trailer music, huge taiko drums, growling low brass, fast ostinato strings, wild forest chase at night, intense, epic, tight rhythm",
+  "duree": 40,
+  "bpm": 140,
+  "ton": "D minor",
+  "graine": 21
+ },
+ "gazette": {
+  "style": "comic baroque harpsichord and bassoon, marching snare drum, mock heroic royal court music, playful, fast, eighteenth century pastiche, cartoon energy",
+  "duree": 35,
+  "bpm": 138,
+  "ton": "G major",
+  "graine": 22
+ },
+ "malice": {
+  "style": "sneaky comedy score, fast pizzicato strings, upright bass, clarinet, brushed snare, mischievous, cartoon suspense, funky groove, night in the countryside",
+  "duree": 45,
+  "bpm": 126,
+  "ton": "A minor",
+  "graine": 23
+ },
+ "copain": {
+  "style": "joyful fast folk, accordion, banjo, stomps and claps, heartwarming and funny, big playful dog adventure, uplifting animated film ending",
+  "duree": 45,
+  "bpm": 132,
+  "ton": "G major",
+  "graine": 24
+ }
+}

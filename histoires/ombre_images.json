@@ -287,7 +287,7 @@
    "images": 25
   },
   "o19b": {
-   "texte": "Straight top view: the teenage boy from the reference lies on his back on the road, arms open, one foot in a white sock without shoe, the small boy in striped pyjamas sits on his chest holding a red ball. Debris around.",
+   "texte": "Straight top view: the teenage boy from the reference lies on his back on the road, arms open, wearing both dark sneakers, the small boy in striped pyjamas sits on his chest holding a red ball. Debris around.",
    "refs": [
     "ref_sacha",
     "ref_petit"
@@ -306,21 +306,13 @@
    "images": 49
   },
   "o21a": {
-   "texte": "Close-up: the teenage boy from the reference lies on the asphalt, laughing out loud, dust on his cheek.",
+   "texte": "Close-up: the teenage boy from the reference lies on the asphalt, propped on his elbows, very confused, one eyebrow up, dust on his cheek, looking down toward his feet.",
    "refs": [
     "ref_sacha"
    ],
    "graine": 34,
-   "geste": "The teenager laughs, then turns his head to the side and his smile disappears, his eyes widen.",
-   "fin": "o21b",
+   "geste": "The teenager frowns, lifts his head and looks down at his feet, then blinks twice.",
    "images": 25
-  },
-  "o21b": {
-   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, a moment later: the boy has turned his head to the side, his smile is gone, his eyes are wide open with fear.",
-   "refs": [
-    "o21a"
-   ],
-   "graine": 34
   },
   "o22a": {
    "texte": "Wide shot: the teenage boy from the reference sits on the road beside the small boy in pyjamas, seen from behind, both small in the foreground; on the big orange-lit brick wall in front of them, his giant black shadow is standing and carries the black shadow of a small child in its arms.",
@@ -340,7 +332,7 @@
    "images": 25
   },
   "o23b": {
-   "texte": "A long orange-lit concrete wall at night covering the whole picture from the top edge to the bottom edge, full bleed, no black band, no real people, only one giant black shadow of a curly-haired teenage boy sprinting to the right while carrying the shadow of a small child in his arms, in the center of the wall, side view, legs wide apart.",
+   "texte": "A long orange-lit concrete wall at night covering the whole picture from the top edge to the bottom edge, full bleed, no black band, no real people, only one giant black shadow of a curly-haired teenage boy sprinting to the right with one shoe and one bare foot, while carrying the shadow of a small child in his arms, in the center of the wall, side view, legs wide apart.",
    "refs": [],
    "graine": 37,
    "geste": "The black shadow carrying the child sprints fast, legs swing.",
@@ -523,10 +515,13 @@
    "graine": 64
   },
   "o18e": {
-   "texte": "Anime slow motion shot: a single dark sneaker with white laces spins alone in the air in front of the enormous rolling wheel of a truck, sparks and water drops frozen in the orange light, low angle.",
-   "refs": [],
+   "texte": "Anime slow motion close-up: the teenage boy from the reference holds the small child in striped pyjamas tight against him in mid-air, both faces close, eyes shut, raindrops frozen around them like glass beads, the enormous dark wheel of a truck just behind them, orange light.",
+   "refs": [
+    "ref_sacha",
+    "ref_petit"
+   ],
    "graine": 65,
-   "geste": "The sneaker spins slowly in the air, the huge wheel rolls past behind it, sparks and drops float.",
+   "geste": "They float slowly in the air, the frozen drops drift, the huge wheel rolls past behind them.",
    "images": 25
   },
   "o14e": {
@@ -759,20 +754,20 @@
    "images": 33
   },
   "o21c": {
-   "texte": "Medium shot from the side: the teenage boy from the reference lies on his back on the asphalt with one shoe missing, laughing with a hand on his forehead, a small child in striped pyjamas sits next to him, serious.",
+   "texte": "Medium shot from the side: the teenage boy from the reference sits on the asphalt with both dark sneakers on, looking at his own feet, puzzled; the small child in striped pyjamas sits next to him, perfectly calm, looking at the viewer.",
    "refs": [
     "ref_sacha",
     "ref_petit"
    ],
    "graine": 99,
-   "geste": "The teenager shakes with laughter, the small child looks at him without a smile.",
+   "geste": "The teenager looks at his feet then at the child, the child does not move at all and keeps looking at the viewer.",
    "images": 25
   },
   "o21d": {
-   "texte": "Close-up at ground level: one foot in a dark sneaker and one foot in a white sock on orange-lit asphalt, with absolutely no shadow under them.",
+   "texte": "Close-up at ground level: two feet in two dark sneakers with white laces, side by side on orange-lit asphalt, with absolutely no shadow under them.",
    "refs": [],
    "graine": 100,
-   "geste": "The toes in the white sock stop moving, the camera glides along the bare lit ground.",
+   "geste": "Both sneakers wiggle from side to side, the camera moves closer.",
    "images": 17
   },
   "o22b": {
@@ -783,13 +778,13 @@
    "images": 25
   },
   "o22c": {
-   "texte": "Close-up: the small boy from the reference in striped pyjamas points his finger at something behind the viewer, big orange light on his face, serious.",
+   "texte": "Anime close-up of the small boy from the reference in striped pyjamas, strangely calm, a tiny knowing smile, orange light growing brighter on his face, a light wind in his hair.",
    "refs": [
     "ref_petit"
    ],
    "graine": 102,
-   "geste": "The small boy raises his arm and points his finger.",
-   "images": 17
+   "geste": "The small boy slowly tilts his head and smiles a little, the orange light grows on his face.",
+   "images": 25
   },
   "o23d": {
    "texte": "Anime extreme close-up of the eyes of the teenage boy from the reference, terrified, a trail of small white sparks reflected in both pupils, orange light.",

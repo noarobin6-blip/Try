@@ -406,8 +406,8 @@ def ombre():
          D("o19c", 0.8, pause=0.9, son=[("metal", .4)]),
          D("o19b", 1.3, "arriere", pause=1.4)],
         [D("o20a", pause=0.7)],
-        [D("o21c", 1.0), D("o21a", 1.1), D("o21d", 0.9, pause=0.3)],
-        [D("o22a", 1.2, secousse=8), D("o22c", 0.8), D("o22b", 1.0, pause=0.2)],
+        [D("o21a", 1.0), D("o21d", 1.1), D("o21c", 1.0, pause=0.6)],
+        [D("o22c", 1.3), D("o22a", 1.1, secousse=8), D("o22b", 0.9, pause=0.4)],
         [D("o23a", 0.7, pause=0.3), D("o23d", 0.7), D("o23b", 1.0, "fixe", pause=0.5, boucle=1, lignes="cote", echo=1)],
     ]
 

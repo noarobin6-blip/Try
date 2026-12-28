@@ -60,6 +60,7 @@ Variante d'accroche : dire d'abord le résultat le plus fou de la fin.
 - Un compte à rebours visible, calé sur la voix, quand l'histoire s'y prête ; une information nouvelle toutes les 5 s environ.
 - Fausse piste, puis bonne réponse donnée par l'image. Le héros essaie de s'y soustraire, puis choisit.
 - Présent, phrases parlées (« je sais pas »), humour sec, aucune morale dite, pas de larmes : la réplique après le danger est banale.
+- Chute : une phrase banale entendue juste avant devient inquiétante quand on applique la règle de l'histoire. Aucune règle nouvelle à la fin.
 - Le grand moment se joue sans un mot. La dernière phrase est la première.
 
 ## 7. Liste à cocher avant de dessiner

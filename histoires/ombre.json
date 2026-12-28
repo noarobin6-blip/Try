@@ -72,7 +72,7 @@
    1.4
   ]
  ],
- "legende": "Mon ombre a une minute d'avance sur moi. Regarde bien la fin : pourquoi elle repart ? #histoire #animation #ombre #suspense #court",
+ "legende": "Mon ombre a une minute d'avance sur moi. À la fin, écoute bien ce que dit le petit. #histoire #animation #anime #suspense #court",
  "ambiance": "rythme",
  "neige": false,
  "scenes": [
@@ -146,15 +146,15 @@
   },
   {
    "voix": "raconteur",
-   "texte": "Je rigole. Je suis vivant. Et je cherche mon ombre."
+   "texte": "Je regarde mes pieds. J'ai mes deux chaussures."
   },
   {
    "voix": "raconteur",
-   "texte": "Elle est déjà debout. Le petit dans les bras."
+   "texte": "Et là, je comprends. Lui aussi, il a une minute d'avance."
   },
   {
    "voix": "raconteur",
-   "texte": "Et elle vient de se mettre à courir."
+   "texte": "Et mon ombre vient de se remettre à courir."
   }
  ],
  "chrono_fin": [

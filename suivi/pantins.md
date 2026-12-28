@@ -28,3 +28,6 @@ L'Ankou (Bretagne, à sortir avant le 31/12) · les lavandières de la nuit (Bre
 
 ## Ankou, source
 Anatole Le Braz, *La Légende de la mort* : le dernier mort de l'année, dans chaque paroisse, devient l'Ankou de l'année suivante ; sa charrette grince ; elle annonce une mort.
+
+## Marque (proposée le 28/12/2026)
+Nom : **Minuit moins une**, identifiant `minuitmoinsune.fr` (libre en apparence sur TikTok et YouTube le 28/12 ; `minuitmoinsune` est pris). Slogan : « Les légendes de France, avant que ça sonne. » Images : `node studio/pantins/profil.js sorties/marque`.

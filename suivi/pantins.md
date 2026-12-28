@@ -31,3 +31,9 @@ Anatole Le Braz, *La Légende de la mort* : le dernier mort de l'année, dans ch
 
 ## Marque (proposée le 28/12/2026)
 Nom : **Minuit moins une**, identifiant `minuitmoinsune.fr` (libre en apparence sur TikTok et YouTube le 28/12 ; `minuitmoinsune` est pris). Slogan : « Les légendes de France, avant que ça sonne. » Images : `node studio/pantins/profil.js sorties/marque`.
+
+## Fabriquer une légende (chaîne validée avec « L'Ankou », 137 s, 50 plans)
+1. `histoires/<nom>.json` (répliques) ; voix : `studio/voix_qwen.py` ; musiques : `studio/composer.py` (modèle à retélécharger, 11 Go).
+2. `studio/pantins/son_<nom>.py` : écrit `son.wav` et `temps_<nom>.json` (instants des mots, volume de la voix pour les bouches).
+3. `studio/pantins/film_<nom>.js` : une liste de plans par réplique. `plans 0.6` puis `vues …` pour contrôler une image par plan ; `rendu sortie.mp4 début fin` en 4 morceaux.
+4. Réutilisables : `persos.js` (7 personnages), `decors.js` (maison, intérieur, côte, phare, neige, obscurité percée par les lumières), `lande.js`, vitrail et valse dans `film_ankou.js`.

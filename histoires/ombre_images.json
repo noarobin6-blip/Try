@@ -30,9 +30,9 @@
    ]
   },
   "o00b": {
-   "texte": "A long orange-lit concrete wall at night filling the whole frame, no people, only one giant black shadow of a curly-haired teenage boy in a hoodie sprinting to the right, in the center of the wall, side view, legs wide apart.",
+   "texte": "A huge orange-lit concrete wall at night covering the whole picture from the top edge to the bottom edge. On the wall, only one giant black shadow of a curly-haired teenage boy in a hoodie sprinting to the right, side view, legs wide apart. No people. Full bleed illustration, no border, no black band.",
    "refs": [],
-   "graine": 5,
+   "graine": 52,
    "geste": "The black shadow sprints fast, legs and arms swing.",
    "images": 17,
    "etapes": [
@@ -62,11 +62,11 @@
    "fin": "o03c"
   },
   "o03c": {
-   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, a moment later: the girl has gone, the boy stands alone, still holding out the flower, his smile frozen, looking at the viewer.",
+   "texte": "Same street, same camera, same drawing style as the reference picture. The curly-haired boy in the off-white hoodie is now completely alone on the left, still holding out the flower, his smile frozen, looking at the viewer. The right half of the picture is only the empty street: the other person has left, nobody is there.",
    "refs": [
     "o03b"
    ],
-   "graine": 11
+   "graine": 53
   },
   "o04a": {
    "texte": "Bedroom at night, one orange desk lamp on the floor: the teenage boy from the reference sits on the edge of his bed facing his own huge black shadow on the wall, they look at each other like two people talking. The shadow raises one hand.",
@@ -321,7 +321,7 @@
    "geste": "The dark liquid flows quickly across the ground toward the cable, white sparks jump."
   },
   "o23b": {
-   "texte": "A long orange-lit concrete wall at night filling the whole frame, no real people, only one giant black shadow of a curly-haired teenage boy sprinting to the right while carrying the shadow of a small child in his arms, in the center of the wall, side view, legs wide apart.",
+   "texte": "A long orange-lit concrete wall at night covering the whole picture from the top edge to the bottom edge, full bleed, no black band, no real people, only one giant black shadow of a curly-haired teenage boy sprinting to the right while carrying the shadow of a small child in his arms, in the center of the wall, side view, legs wide apart.",
    "refs": [],
    "graine": 37,
    "geste": "The black shadow carrying the child sprints fast, legs swing.",
@@ -388,7 +388,7 @@
    "refs": [
     "o00b"
    ],
-   "graine": 5
+   "graine": 52
   },
   "o09a_b": {
    "texte": "Same place, same camera, same characters and same drawing style as the reference picture, half a stride later: the running black shadow on the ground has swapped its legs and arms, the other knee in front, back leg folded.",

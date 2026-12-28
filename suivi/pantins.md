@@ -30,7 +30,7 @@ L'Ankou (Bretagne, à sortir avant le 31/12) · les lavandières de la nuit (Bre
 Anatole Le Braz, *La Légende de la mort* : le dernier mort de l'année, dans chaque paroisse, devient l'Ankou de l'année suivante ; sa charrette grince ; elle annonce une mort.
 
 ## Marque (proposée le 28/12/2026)
-Nom : **Minuit moins une**, identifiant `minuitmoinsune.fr` (libre en apparence sur TikTok et YouTube le 28/12 ; `minuitmoinsune` est pris). Slogan : « Les légendes de France, avant que ça sonne. » Images : `node studio/pantins/profil.js sorties/marque`.
+Nom : **Minuit moins une**, identifiant `minuitmoinsunefr` partout (libre en apparence sur TikTok et YouTube le 28/12 ; `minuitmoinsune` est pris). Slogan : « Les légendes de France, avant que ça sonne. » Images : `node studio/pantins/profil.js sorties/marque` ; photo générale (lune-horloge) : `profil_general.js`.
 
 ## Fabriquer une légende (chaîne validée avec « L'Ankou », 137 s, 50 plans)
 1. `histoires/<nom>.json` (répliques) ; voix : `studio/voix_qwen.py` ; musiques : `studio/composer.py` (modèle à retélécharger, 11 Go).

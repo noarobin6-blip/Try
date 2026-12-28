@@ -372,29 +372,38 @@ def ombre():
     """Une minute d'avance : actions animées entre deux poses, rythme qui s'accélère jusqu'au saut."""
     def D(img, part=1.0, mv="avant", pause=0, **fx):
         return {"img": img, "part": part, "mv": mv, "pause": pause, "fx": fx}
+    # effets : lignes ("centre" ou "cote"), impact (images négatives puis éclair), echo (traînée), son [(bruit, gain)…] au début du plan
     return [
-        [D("o00a", secousse=18, boucle=1)],
-        [D("o00b", 1.0, "fixe", boucle=1)],
+        [D("o00a", secousse=22, boucle=1, impact=1)],
+        [D("o00d", 1.1, "fixe", boucle=1, lignes="cote", echo=1, secousse=10), D("o00b", 0.9, "fixe", boucle=1, lignes="cote", echo=1)],
         [D("o04a", 1.0), D("o06a", 0.9, secousse=14)],
         [D("o30a", secousse=10)],
         [D("o03a", 0.8), D("o03b", 1.3)],
-        [D("o07a")],
+        [D("o07a", lignes="centre")],
         [D("o08a", 1.0, secousse=10), D("o08c", 0.9)],
-        [D("o09a", boucle=1)],
-        [D("o10a", pause=0.3)],
+        [D("o09a", boucle=1, lignes="cote", echo=1)],
+        [D("o10a", pause=0.3, echo=1)],
         [D("o11a", pause=0.5)],
         [D("o12a")],
         [D("o13a", pause=0.2)],
-        [D("o14a")],
-        [D("o14b", 1.1, secousse=16), D("o14c", 1.0, secousse=12)],
+        [D("o14a", 1.0), D("o14e", 0.8)],
+        [D("o14b", 1.1, secousse=22, lignes="centre"), D("o14c", 1.0, secousse=16)],
         [D("o41a")],
-        # après « Je lâche le poteau » : sept secondes d'action sans un mot
-        [D("o40a", 1.5), D("o17a", 1.1, pause=1.5, secousse=14, boucle=1), D("o17b", 1.2, pause=1.4, secousse=10), D("o18a", 1.4, pause=1.5, secousse=20),
-         D("o19a", 1.3, pause=1.4, secousse=40), D("o19b", 1.6, "arriere", pause=1.6)],
+        # après « Je lâche le poteau » : onze secondes d'action sans un mot
+        [D("o40a", 1.5), D("o17d", 0.5, pause=0.4, secousse=30, son=[("boum", .8), ("verre", .3)]),
+         D("o17a", 0.9, pause=0.7, secousse=14, boucle=1, lignes="centre", echo=1, son=[("souffle", 1)]),
+         D("o17e", 0.9, pause=0.8, secousse=12, boucle=1, lignes="cote", echo=1, son=[("souffle", 1)]),
+         D("o18c", 0.6, pause=0.5, impact=1, son=[("coeur", 1.2)]),
+         D("o17b", 1.2, pause=0.9, secousse=12, lignes="cote", son=[("montee", .6), ("souffle", 1)]),
+         D("o18d", 0.6, pause=0.5, impact=1, secousse=26, lignes="centre", son=[("boum", 1)]),
+         D("o18a", 1.2, pause=1.0, secousse=34, lignes="centre", echo=1, son=[("grondement", 1.2), ("souffle", 1)]),
+         D("o18e", 1.2, pause=1.1, son=[("coeur", .9)]),
+         D("o19a", 1.3, pause=1.2, secousse=60, impact=2, son=[("boum", 1.4), ("metal", 1), ("verre", 1), ("grondement", 1)]),
+         D("o19b", 1.6, "arriere", pause=1.6)],
         [D("o20a", pause=0.7)],
         [D("o21a", pause=0.3)],
-        [D("o22a", pause=0.2)],
-        [D("o23a", 0.7, pause=0.3), D("o23b", 1.0, "fixe", pause=0.4, boucle=1)],
+        [D("o22a", pause=0.2, secousse=8)],
+        [D("o23a", 0.7, pause=0.3), D("o23b", 1.0, "fixe", pause=0.4, boucle=1, lignes="cote", echo=1)],
     ]
 
 

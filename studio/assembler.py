@@ -74,7 +74,6 @@ SONS = {  # n° de réplique : bruitages (nom, position 0-1 dans la réplique, g
     "ombre": {0: [("boum", 0, .9)], 1: [("souffle", .1, 1), ("boum", .55, .8)], 2: [("boum", .5, .4), ("souffle", .7, .9)], 3: [("metal", .88, 1), ("boum", .9, 1)], 4: [("souffle", .2, .6), ("jeu", .78, .9)],
               5: [("coeur", .3, .9)], 6: [("souffle", .1, .9)], 7: [("souffle", .5, .9)], 8: [("souffle", .1, .8), ("boum", .7, 1)], 10: [("metal", .5, .6)], 11: [("toc", .8, .9), ("toc", 1.0, .7)],
               13: [("grondement", .2, 1), ("boum", .3, .8), ("metal", .7, .6)], 14: [("coeur", 0, 1), ("montee", .3, .9)],  # au-delà de 1 : pendant l'action muette
-              15: [("souffle", 1.4, 1), ("souffle", 2.6, 1), ("souffle", 3.8, 1), ("grondement", 3.6, 1), ("boum", 5.6, 1.3), ("metal", 5.62, 1), ("verre", 5.7, .8)],
               17: [("coeur", .7, .8)], 18: [("boum", 0, 1), ("grondement", 0, .7)], 19: [("eclat", 0, .4), ("souffle", .4, 1), ("boum", .9, .9)]},
     "geant": {0: [("grondement", 0, .9), ("boum", 0, 1), ("boum", .62, .9)], 1: [("souffle", 0, .6)], 2: [("boum", .1, .7), ("boum", .5, 1), ("grondement", .45, .8)], 3: [("souffle", 0, .7)],
               4: [("toc", 0, .6), ("souffle", .15, 1)], 5: [("montee", .2, .8), ("boum", .9, .9)], 6: [("cloche", 0, .9)], 7: [("souffle", 0, .7), ("souffle", .5, .6)], 8: [("jeu", .7, 1)], 10: [("eclat", .62, .9)],
@@ -210,6 +209,9 @@ def preparer(nom):
         bande.poser(voix, x, q["debut"] + 0.04)
         for nom_s, place, gain in SONS[nom].get(i, []):
             bande.poser(effets, bande.bruit(nom_s), q["debut"] + place * q["voix"], gain * 0.55)
+    for v in vues:  # bruitages accrochés à un plan
+        for nom_s, gain in v.get("fx", {}).get("son", []):
+            bande.poser(effets, bande.bruit(nom_s), v["debut"], gain * 0.55)
     n = int(fin * SR)
     voix, effets = voix[:n], bande.reverb(effets[:n], 1.6, 0.16)
     if nom in MUSIQUES:
@@ -223,7 +225,7 @@ def preparer(nom):
     presence = np.convolve(presence, np.ones(8820) / 8820, "same")
     mixage = voix + effets + musique * (0.30 - 0.17 * presence)
     (mixage / max(1.0, np.abs(mixage).max())).astype(np.float32).tofile(dossier / "son.f32")
-    (dossier / "plan.json").write_text(json.dumps({"titre": h["titre"], "accroche": h["accroche"], "accroche_y": h.get("accroche_y", 190), "neige": h.get("neige", True), "chrono": h.get("chrono", []), "chrono_fin": h.get("chrono_fin"), "duree": fin, "vues": vues, "repliques": repliques}))
+    (dossier / "plan.json").write_text(json.dumps({"titre": h["titre"], "accroche": h["accroche"], "accroche_y": h.get("accroche_y", 190), "neige": h.get("neige", True), "chrono": h.get("chrono", []), "chrono_fin": h.get("chrono_fin"), "pluie": h.get("pluie", []), "duree": fin, "vues": vues, "repliques": repliques}))
     print(f"{nom} : {fin:.1f} s, {len(vues)} plans, {fin / len(vues):.1f} s par plan", flush=True)
 
 

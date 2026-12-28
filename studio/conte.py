@@ -48,6 +48,36 @@ def morceau(nom, numero):
     h_ = np.random.default_rng(5)
     neige = np.stack([h_.uniform(0, 1, 170), h_.uniform(0, 1, 170), h_.uniform(0, 1, 170) ** 2.6, h_.uniform(0, 6.3, 170)], 1)
 
+    angle = ((np.arctan2(gy - H * 0.46, gx - W / 2) + np.pi) / (2 * np.pi) * 719).astype(np.int32)
+    rayon = np.hypot((gx - W / 2) / W, (gy - H * 0.46) / H).astype(np.float32)
+    gouttes = np.random.default_rng(9).uniform(0, 1, (150, 4))
+
+    def lignes(im, genre, n):
+        """Lignes de vitesse redessinées toutes les deux images, comme à la main."""
+        h_ = np.random.default_rng(n // 2)
+        if genre == "centre":
+            force = np.where(h_.random(720) > 0.80, h_.uniform(0.35, 1, 720), 0).astype(np.float32)
+            bord = h_.uniform(0.30, 0.52, 720).astype(np.float32)
+            masque = force[angle] * np.clip((rayon - bord[angle]) * 7, 0, 1)
+        else:
+            masque = np.zeros((H, W), np.float32)
+            for _ in range(46):
+                y, x, long, ep = h_.integers(0, H), h_.integers(-300, W), h_.integers(250, 900), h_.integers(1, 6)
+                if abs(y / H - 0.5) < 0.17 and h_.random() < 0.75:
+                    continue  # on garde le sujet lisible
+                cv2.line(masque, (int(x), int(y)), (int(x + long), int(y)), float(h_.uniform(0.3, 0.9)), int(ep), cv2.LINE_AA)
+        m = (masque * 0.55)[..., None]
+        return im * (1 - m) + m * np.float32([0.80, 0.93, 1.0])
+
+    def pluie(im, t):
+        calque = np.zeros((H // 2, W // 2), np.float32)
+        for x0, y0, g, _ in gouttes:
+            y = (y0 + t * (1.9 + 1.6 * g)) % 1.25 - 0.15
+            x = (x0 + t * 0.20) % 1.1 - 0.05
+            long = 26 + 70 * g
+            cv2.line(calque, (int(x * W / 2), int(y * H / 2)), (int(x * W / 2 + long * 0.10), int(y * H / 2 + long)), float(0.22 + 0.33 * g), 1 + int(g > 0.8), cv2.LINE_AA)
+        return im + cv2.resize(calque, (W, H))[..., None] * np.float32([0.62, 0.72, 0.80]) * 0.6
+
     def grand(im):
         """Agrandit en gardant les traits d'encre nets."""
         im = cv2.resize(im, (W, H), interpolation=cv2.INTER_LANCZOS4).astype(np.float32) / 255
@@ -131,6 +161,8 @@ def morceau(nom, numero):
             k = int(pos)
             a, b = image(vue["img"], k), image(vue["img"], min(k + 1, len(images) - 1))
             source, ampleur = a + (b - a) * (pos - k), 0.45
+            if fx.get("echo"):  # traînée : les images précédentes restent un instant
+                source = np.minimum(source, 0.45 * source + 0.55 * image(vue["img"], (k - 3) % len(images) if fx.get("boucle") else max(0, k - 3)))
         else:
             source, ampleur = image(vue["img"], -1), 1.0
         rel = profondeur(vue["img"]) * ampleur
@@ -160,6 +192,20 @@ def morceau(nom, numero):
             im = cv2.blur(im, (1 + 2 * int(110 * (1 - tv / 0.12)), 1))
         if v and tv < 0.05 and choc:
             im = im * 1.5 + 0.12
+        if vue["replique"] in plan.get("pluie", []) and vue["img"] != "o19b":
+            im = pluie(im, t)
+        if fx.get("lignes"):
+            im = lignes(im, fx["lignes"], n)
+        if fx.get("impact"):  # deux images négatives en noir, blanc et orange, puis un éclair qui retombe
+            phase = int(tv * IPS)
+            if phase < 2 * fx["impact"]:
+                clair = (im.mean(axis=2, keepdims=True) < 0.30).astype(np.float32)
+                im = clair * (np.float32([0.92, 0.97, 1.0]) if phase % 2 == 0 else np.float32([0.10, 0.52, 1.0])) + 0.02
+            else:
+                im = im + 0.55 * fx["impact"] * np.exp(-(tv - 2 * fx["impact"] / IPS) * 11)
+        if choc > 9:  # les couleurs se décalent sous le choc
+            dec = int(min(14, choc / 3))
+            im = np.dstack([np.roll(im[..., 0], -dec, axis=1), im[..., 1], np.roll(im[..., 2], dec, axis=1)])
         gris = im.mean(axis=2, keepdims=True)
         im = np.clip(gris + (im - gris) * 1.08, 0, 1)
         dx, dy = (n * 37) % 64, (n * 23) % 64

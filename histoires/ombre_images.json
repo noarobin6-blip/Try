@@ -410,6 +410,110 @@
     "o23b"
    ],
    "graine": 37
+  },
+  "o00d": {
+   "texte": "Spectacular wide low angle: one gigantic black shadow of a curly-haired teenage boy, as tall as the buildings, sprints across the orange-lit facades of a night street, side view, legs wide apart, tiny parked cars below, wet asphalt reflections. No real people. Full bleed.",
+   "refs": [],
+   "graine": 60,
+   "geste": "The gigantic black shadow sprints across the building facades, legs and arms swing.",
+   "images": 17,
+   "etapes": [
+    [
+     "o00d_b",
+     8
+    ],
+    [
+     "o00d",
+     16
+    ]
+   ]
+  },
+  "o00d_b": {
+   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, half a stride later: the gigantic running black shadow has swapped its legs and arms, the other knee is up in front, the back leg folded.",
+   "refs": [
+    "o00d"
+   ],
+   "graine": 60
+  },
+  "o17d": {
+   "texte": "Anime action shot, extreme close-up at ground level: a dark sneaker of a sprinting teenager hangs just above a puddle on the night asphalt, about to land, orange reflections, extreme wide-angle perspective.",
+   "refs": [],
+   "graine": 61,
+   "geste": "The sneaker slams into the puddle, water explodes in all directions.",
+   "images": 17,
+   "fin": "o17f"
+  },
+  "o17f": {
+   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, an instant later: the sneaker has slammed into the puddle, a big crown of orange-lit water explodes around it.",
+   "refs": [
+    "o17d"
+   ],
+   "graine": 61
+  },
+  "o17e": {
+   "texte": "Anime action shot, side view, full body: the teenage boy from the reference sprints at full speed to the right, body leaning far forward, teeth clenched, hoodie flapping behind, left knee up, orange streetlights stretched into streaks by speed.",
+   "refs": [
+    "ref_sacha"
+   ],
+   "graine": 62,
+   "geste": "The boy sprints extremely fast to the right, arms and legs swing.",
+   "images": 17,
+   "etapes": [
+    [
+     "o17e_b",
+     8
+    ],
+    [
+     "o17e",
+     16
+    ]
+   ]
+  },
+  "o17e_b": {
+   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, half a stride later: the running boy has swapped his legs and arms, the right knee is up in front, the other arm forward.",
+   "refs": [
+    "o17e"
+   ],
+   "graine": 62
+  },
+  "o18c": {
+   "texte": "Anime extreme close-up: one wide open eye of the teenage boy from the reference, filling the frame, wet dark curls, the dark grille of a huge truck reflected in the pupil, hard orange rim light.",
+   "refs": [
+    "ref_sacha"
+   ],
+   "graine": 63,
+   "geste": "The eye opens wide, the pupil shrinks to a tiny dot, the eyebrow frowns.",
+   "images": 25
+  },
+  "o18d": {
+   "texte": "Anime action close-up: a teenager's outstretched hand in a white hoodie sleeve reaches from the left toward the small arm of a child in blue and white striped pyjamas on the right, the fingertips almost touch, a huge dark truck blurred behind them, water drops frozen in the air.",
+   "refs": [],
+   "graine": 64,
+   "geste": "The hand shoots forward and grabs the striped sleeve hard.",
+   "images": 17,
+   "fin": "o18g"
+  },
+  "o18g": {
+   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, an instant later: the hand has grabbed the striped pyjama sleeve firmly and pulls the arm to the left.",
+   "refs": [
+    "o18d"
+   ],
+   "graine": 64
+  },
+  "o18e": {
+   "texte": "Anime slow motion shot: a single dark sneaker with white laces spins alone in the air in front of the enormous rolling wheel of a truck, sparks and water drops frozen in the orange light, low angle.",
+   "refs": [],
+   "graine": 65,
+   "geste": "The sneaker spins slowly in the air, the huge wheel rolls past behind it, sparks and drops float."
+  },
+  "o14e": {
+   "texte": "Close-up of the small boy from the reference in striped pyjamas on the night road, he looks up from the ball toward the viewer, orange light, his hair blown by the wind.",
+   "refs": [
+    "ref_petit"
+   ],
+   "graine": 66,
+   "geste": "The small boy lifts his head slowly, his hair starts to blow, his eyes widen a little.",
+   "images": 33
   }
  }
 }

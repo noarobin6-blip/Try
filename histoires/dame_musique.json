@@ -1,0 +1,23 @@
+{
+ "route": {
+  "style": "minimal cinematic night drive score, slow pulsing analog synth bass, distant piano notes, rain ambience, melancholic and mysterious, wide reverb, slow build of tension, modern thriller film",
+  "duree": 60,
+  "bpm": 80,
+  "ton": "C minor",
+  "graine": 31
+ },
+ "danger": {
+  "style": "rising horror tension, fast heartbeat drum, screeching strings glissando, sub bass drone growing louder, cinematic climax build",
+  "duree": 30,
+  "bpm": 120,
+  "ton": "C minor",
+  "graine": 32
+ },
+ "merci": {
+  "style": "tender emotional solo piano with soft warm strings, quiet, moving, bittersweet revelation, film ending, intimate",
+  "duree": 45,
+  "bpm": 70,
+  "ton": "E flat major",
+  "graine": 33
+ }
+}

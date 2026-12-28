@@ -6,6 +6,7 @@ const TYPES = {
   malo: { peau: "#f7cfb0", ombre: "#e3a583", corps: "#2c4a7c", corps2: "#223a63", bas: "#6a5344", pied: "#33272a", tete: 94, larg: 70 },
   mam: { peau: "#eec3a4", ombre: "#cf977a", corps: "#26222f", corps2: "#1a1722", bas: "#26222f", pied: "#4a3428", tete: 92, larg: 88, jupe: true, h: 0.84 },
   yann: { peau: "#eebd96", ombre: "#cf976d", corps: "#1d1a2b", corps2: "#12101c", bas: "#2a2540", pied: "#5b4030", tete: 94, larg: 80 },
+  papa: { peau: "#eebf9b", ombre: "#cf9772", corps: "#4f7a78", corps2: "#3b5f5e", bas: "#3a3f58", pied: "#33272a", tete: 94, larg: 90 },
   gaston: { peau: "#e9b48f", ombre: "#c98a66", corps: "#f1ece0", corps2: "#d6cfbf", bas: "#4b5f86", pied: "#4a3428", tete: 94, larg: 98, moustache: true, gros: true, h: 1.12 },
   soldat: { peau: "#eec0a0", ombre: "#cf9676", corps: "#2f55a4", corps2: "#23407c", bas: "#efe8d8", pied: "#1e1a24", tete: 90, larg: 78, noir: true },
   bergere: { peau: "#eec0a0", ombre: "#cf9676", corps: "#d9879a", corps2: "#b9667b", bas: "#fff", pied: "#1e1a24", tete: 90, larg: 84, jupe: true, noir: true },
@@ -88,6 +89,7 @@ function perso(c, type, o) {
   if (P.moustache) { for (const k of [-1, 1]) forme(c, [[fx, 34], [fx + k * 40, 30], [fx + k * 96, 58], [fx + k * 120, 34], [fx + k * 84, 78], [fx + k * 30, 58]], "#ece8ee", "#c4bfca", 3); }
   if (type === "boulanger") { forme(c, [[-78, -66], [-74, -104], [-116, -150], [-70, -208], [0, -222], [72, -206], [114, -150], [74, -104], [78, -66]], M.degrade(c, -110, 0, 110, 0, "#ffffff", "#ddd3c4"), "#d8d0c2", 4); }
   if (type === "voisin") { forme(c, [[-90, -56], [-86, -106], [0, -128], [86, -106], [90, -56]], "#33415c"); forme(c, [[d * 30, -70], [d * 120, -68], [d * 132, -52], [d * 30, -46]], "#26314a"); }
+  if (type === "papa") { forme(c, [[-R + 2, 14], [-58, 48], [fx, 78], [58, 48], [R - 2, 14], [R * 0.86, 66], [R * 0.4, R + 3], [-R * 0.4, R + 3], [-R * 0.86, 66]], "rgba(92,60,40,.55)"); bouche(c, fx + d * 4, 56, o.bouche || "plat", o.voix); forme(c, [[-100, -16], [-106, -70], [-56, -122], [24, -130], [92, -98], [106, -40], [98, -10], [80, -56], [30, -78], [-30, -70], [-76, -50]], M.degrade(c, 0, -130, 0, -10, "#7a5238", "#4a3022")); for (const k of [-1, 1]) { c.beginPath(); c.roundRect(fx + k * 38 - 33, -38, 66, 58, 20); c.strokeStyle = "#1c1826"; c.lineWidth = 8; c.stroke(); c.fillStyle = "rgba(190,225,255,.12)"; c.fill(); } c.beginPath(); c.moveTo(fx - 5, -14); c.lineTo(fx + 5, -14); c.strokeStyle = "#1c1826"; c.lineWidth = 8; c.stroke(); }
   if (type === "maire" || type === "gaston") rond(c, -d * 88, -14, 26, "#ece8ee", 34);
   if (P.noir) { for (const k of [-1, 1]) forme(c, [[fx, 36], [fx + k * 40, 30], [fx + k * 82, 12], [fx + k * 66, 46], [fx + k * 28, 58]], "#231a22"); }
   if (type === "gaston") { forme(c, [[-104, -54], [-96, -104], [-20, -134], [84, -118], [112, -74], [60, -62], [-40, -58]], M.degrade(c, 0, -134, 0, -54, "#3a3f58", "#1f2234")); rond(c, 6, -132, 9, "#1f2234"); }

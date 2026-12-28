@@ -152,12 +152,13 @@
    "geste": "The girl smirks and taps her knee, the lamp flickers."
   },
   "g07a": {
-   "texte": "Comic daydream: Jade, the girl from image 1 (dark skin, short curly hair, yellow raincoat, striped sweater), stands heroically with huge red boxing gloves, a cape in the wind and a crown, one foot on the giant black top hat of a defeated giant, sparkles, over the top and funny.",
+   "texte": "Comic daydream, over the top and funny: Jade, the girl from image 1 (dark skin, short curly black hair, yellow raincoat, striped sweater), wears huge red boxing gloves, a superhero cape and a golden crown, and stands victorious with one foot on top of the round cracked white moon head of the giant from image 2, who lies knocked out in the snow with stars spinning around his tall black hat.",
    "refs": [
-    "ref_jade"
+    "ref_jade",
+    "ref_compteur"
    ],
    "geste": "The girl throws punches with her boxing gloves, her cape flaps in the wind, sparkles explode, she grins proudly.",
-   "graine": 34
+   "graine": 51
   },
   "p08a": {
    "texte": "Timeo, the blank-faced boy from image 1 (blond bowl haircut, yellow raincoat) sits alone on a school chair under a hanging interrogation lamp, staring straight ahead with empty eyes, other children in yellow raincoats lean in from the shadows.",
@@ -269,12 +270,12 @@
    "graine": 8
   },
   "g17b": {
-   "texte": "the Counter from image 1 (gigantic gaunt man, round cracked white moon head, wide black stitched smile, black coat, tall black top hat, long white fingers) in the distance freezes and turns his huge moon head back over his shoulder, eyes wide, silent snowy street.",
+   "texte": "Street at night: the giant from image 1 (round cracked white moon head with exactly two small round eyes, wide black stitched smile, tall black top hat, long black coat) has stopped walking away and looks back over his shoulder straight at the viewer, face clearly visible, two eyes only, snow falling, lantern in hand, ominous silence.",
    "refs": [
     "ref_compteur"
    ],
    "geste": "The giant stops walking and slowly turns his head back toward the viewer, staring.",
-   "graine": 9
+   "graine": 52
   },
   "g18a": {
    "texte": "Two enormous white fingers delicately lift a yellow raincoat into the air like a tiny cloth, uncovering Nino, the boy from image 1 (freckles, dark hair, yellow hooded raincoat, red scarf) with Lili, the tiny girl from image 2 (blond pigtails, oversized yellow raincoat, green mittens) sitting on his shoulders, both terrified, snow, light from above.",
@@ -366,10 +367,12 @@
    "graine": 38
   },
   "g26a": {
-   "texte": "A snowy village at night seen from outside, one single window glows warmly with a candle and a cup of hot chocolate on the sill, and far away between the houses a giant silhouette with a tall hat raises his hat to say thank you.",
-   "refs": [],
+   "texte": "Snowy village at night seen through an open window: on the window sill in the foreground a lit candle and a steaming cup of hot chocolate, and outside in the street the giant from image 1 (round cracked white moon head, gentle smile, long black coat) politely holds his tall black top hat against his heart in one hand, bowing his head to say thank you, warm light on his face.",
+   "refs": [
+    "ref_compteur"
+   ],
    "geste": "The candle flickers in the window, the distant giant slowly lifts his hat and bows, snow falls.",
-   "graine": 14
+   "graine": 53
   },
   "p27a": {
    "texte": "A severe old school teacher with round glasses holds a list and a pencil in front of a classroom in the morning, her face suddenly pale and terrified, blue morning light.",

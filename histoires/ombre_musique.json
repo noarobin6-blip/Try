@@ -1,0 +1,23 @@
+{
+ "filature": {
+  "style": "minimal dark electronic score, dry muted bass guitar ostinato, ticking muted percussion, sparse rhodes, cool detached night city groove, modern thriller film score, catchy bass riff",
+  "duree": 60,
+  "bpm": 96,
+  "ton": "D minor",
+  "graine": 7
+ },
+ "chrono": {
+  "style": "relentless modern thriller score, fast ticking clock, pulsing synth bass, driving toms, rising strings, breathless chase, tight and dry production, building intensity",
+  "duree": 60,
+  "bpm": 132,
+  "ton": "D minor",
+  "graine": 8
+ },
+ "ciel": {
+  "style": "quiet restrained ambient, lone electric guitar with reverb, soft warm synth, breathing space after an accident, understated, modern film score, not sentimental",
+  "duree": 45,
+  "bpm": 70,
+  "ton": "D minor",
+  "graine": 9
+ }
+}

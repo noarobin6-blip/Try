@@ -38,7 +38,8 @@ CLIMATS = {"treize": [(0, "danger"), (1, "vif"), (2, "danger"), (4, "vide"), (5,
 
 
 # musiques composées (studio/composer.py) : morceau à partir de chaque réplique, "" = silence
-MUSIQUES = {"geant": [(0, "menace"), (3, "nuit"), (6, "menace"), (10, "nuit"), (11, "menace"), (15, ""), (16, "nuit"), (17, ""), (18, "menace"), (19, ""), (21, "coeur"), (27, "nuit")]}
+MUSIQUES = {"ombre": [(0, "chrono"), (1, "filature"), (6, "chrono"), (11, ""), (12, "filature"), (13, ""), (14, "chrono"), (18, ""), (19, "ciel"), (22, ""), (23, "chrono")],
+            "geant": [(0, "menace"), (3, "nuit"), (6, "menace"), (10, "nuit"), (11, "menace"), (15, ""), (16, "nuit"), (17, ""), (18, "menace"), (19, ""), (21, "coeur"), (27, "nuit")]}
 
 
 def bande_composee(nom, repliques, fin):
@@ -70,6 +71,11 @@ def cle_vue(v):
 
 
 SONS = {  # n° de réplique : bruitages (nom, position 0-1 dans la réplique, gain)
+    "ombre": {0: [("boum", 0, .9), ("souffle", .5, 1)], 1: [("souffle", .2, .8), ("souffle", .72, .8), ("verre", .95, .25)], 2: [("souffle", .2, .6), ("toc", .9, .6)], 3: [("souffle", .2, .6), ("jeu", .78, .9)], 4: [("boum", .3, .5)],
+              5: [("coupure", .55, .5)], 6: [("souffle", .1, 1), ("montee", .3, .7)], 7: [("coeur", .2, .9)], 8: [("souffle", .3, .9)], 9: [("souffle", .5, .9)], 10: [("souffle", .2, .8), ("boum", .5, 1)], 12: [("metal", .55, .6)],
+              13: [("toc", .7, .9), ("toc", .95, .7)], 14: [("grondement", .4, 1), ("boum", .5, .8), ("metal", .75, .6)], 15: [("coeur", 0, 1), ("toc", .9, .7)], 16: [("coeur", 0, .8), ("montee", .4, .9)], 17: [("souffle", 0, 1), ("souffle", .8, 1)],
+              18: [("souffle", 0, 1), ("grondement", 1.4, 1), ("souffle", 2.2, 1)], 19: [("boum", 0, 1.3), ("metal", .02, 1), ("verre", .04, .9), ("grondement", 0, 1)], 21: [("coeur", .7, .8)], 22: [("boum", 0, 1), ("grondement", 0, .7)],
+              23: [("eclat", 0, .4), ("souffle", .4, 1), ("montee", .2, .8)]},
     "geant": {0: [("grondement", 0, .9), ("boum", 0, 1), ("boum", .62, .9)], 1: [("souffle", 0, .6)], 2: [("boum", .1, .7), ("boum", .5, 1), ("grondement", .45, .8)], 3: [("souffle", 0, .7)],
               4: [("toc", 0, .6), ("souffle", .15, 1)], 5: [("montee", .2, .8), ("boum", .9, .9)], 6: [("cloche", 0, .9)], 7: [("souffle", 0, .7), ("souffle", .5, .6)], 8: [("jeu", .7, 1)], 10: [("eclat", .62, .9)],
               11: [("cloche", 0, 1), ("boum", .6, 1), ("grondement", .5, 1)], 12: [("boum", k, .7) for k in (.45, .55, .65, .75, .85, .95)], 13: [("boum", .02, .9), ("coeur", .45, .9)], 14: [("coeur", .1, 1)],
@@ -217,7 +223,7 @@ def preparer(nom):
     presence = np.convolve(presence, np.ones(8820) / 8820, "same")
     mixage = voix + effets + musique * (0.30 - 0.17 * presence)
     (mixage / max(1.0, np.abs(mixage).max())).astype(np.float32).tofile(dossier / "son.f32")
-    (dossier / "plan.json").write_text(json.dumps({"titre": h["titre"], "accroche": h["accroche"], "accroche_y": h.get("accroche_y", 190), "duree": fin, "vues": vues, "repliques": repliques}))
+    (dossier / "plan.json").write_text(json.dumps({"titre": h["titre"], "accroche": h["accroche"], "accroche_y": h.get("accroche_y", 190), "neige": h.get("neige", True), "chrono": h.get("chrono", []), "duree": fin, "vues": vues, "repliques": repliques}))
     print(f"{nom} : {fin:.1f} s, {len(vues)} plans, {fin / len(vues):.1f} s par plan", flush=True)
 
 

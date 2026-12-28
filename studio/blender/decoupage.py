@@ -368,4 +368,36 @@ def geant():
     ]
 
 
-HISTOIRES = {"geant": geant, "treize": treize, "gomme": gomme, "couleurs": couleurs, "pardon": pardon, "chaise": chaise}
+def ombre():
+    """Une minute d'avance : actions animées entre deux poses, rythme qui s'accélère jusqu'au saut."""
+    def D(img, part=1.0, mv="avant", pause=0, **fx):
+        return {"img": img, "part": part, "mv": mv, "pause": pause, "fx": fx}
+    return [
+        [D("o00a", 1.2, secousse=18), D("o00b", 1.1, "fixe")],
+        [D("o01a", 1.0), D("o01b", 1.0, secousse=8)],
+        [D("o02a", 1.0), D("o02b", 1.0)],
+        [D("o03a", 1.0), D("o03b", 1.3)],
+        [D("o04a")],
+        [D("o05a", pause=0.2)],
+        [D("o06a", 1.0, secousse=14)],
+        [D("o07a", 1.0)],
+        [D("o08a", 1.0, secousse=10), D("o08c", 0.9)],
+        [D("o09a", 1.0)],
+        [D("o10a", pause=0.5)],
+        [D("o11a", pause=0.5)],
+        [D("o12a")],
+        [D("o13a", pause=0.3)],
+        [D("o14a", 0.9), D("o14b", 1.0, secousse=16), D("o14c", 0.8, secousse=12)],
+        [D("o15a", 1.0)],
+        [D("o16a", 1.2), D("o16b", 0.9)],
+        [D("o17a", 1.0, pause=0.8, secousse=14)],
+        [D("o17b", 1.0, pause=0.6, secousse=10), D("o18a", 1.4, pause=1.0, secousse=20)],
+        [D("o19a", 1.0, pause=0.8, secousse=40), D("o19b", 2.0, "arriere")],
+        [D("o20a", pause=0.7)],
+        [D("o21a", pause=0.3)],
+        [D("o22a", pause=0.3)],
+        [D("o23a", 0.8, pause=0.5), D("o23b", 1.0, "fixe", pause=0.5)],
+    ]
+
+
+HISTOIRES = {"ombre": ombre, "geant": geant, "treize": treize, "gomme": gomme, "couleurs": couleurs, "pardon": pardon, "chaise": chaise}

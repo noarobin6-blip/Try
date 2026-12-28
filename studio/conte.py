@@ -148,7 +148,7 @@ def morceau(nom, numero):
         im = im * (1 + 0.16 * (flamme - 0.5) * (chaud > 0.05)) + (0.55 + 0.35 * flamme) * cv2.resize(petit, (W, H))
         # neige devant l'objectif
         calque = np.zeros((H // 2, W // 2), np.float32)
-        for x0, y0, g, ph in neige:
+        for x0, y0, g, ph in neige if plan.get("neige", True) else []:
             if vue["img"] == "p19a":  # le temps s'est arrêté
                 y, x = y0, x0
             else:
@@ -175,6 +175,13 @@ def morceau(nom, numero):
                     coller(im, texte(tuple(bloc), actif - base, 98, 13, "#07060f"), 1270)
                     break
                 base += len(bloc)
+        reperes = plan.get("chrono") or []
+        if reperes and repliques[reperes[0][0]]["debut"] <= t < repliques[reperes[-1][0]]["debut"] + 2.2:  # compte à rebours calé sur la voix
+            reste = max(0.0, float(np.interp(t, [repliques[i]["debut"] for i, _ in reperes], [s for _, s in reperes])))
+            urgence = reste <= 10
+            battre = 1 + (0.10 if urgence else 0.04) * max(0, 1 - (np.ceil(reste) - reste) / 0.25)
+            chiffres = f"00:{int(np.ceil(reste)):02d}"
+            coller(im, texte((chiffres,), 0 if urgence else -1, int((190 if urgence else 150) * battre), 17, "#07060f"), 250)
         if t < 2.6:
             grossir = 1 + 0.35 * max(0, 1 - t / 0.16)
             for r_, ligne in enumerate(plan["accroche"]):

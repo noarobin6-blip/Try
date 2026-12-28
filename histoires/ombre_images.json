@@ -1,0 +1,370 @@
+{
+ "style": "Contemporary graphic novel film still, confident black ink line work, flat bold shapes with subtle print grain, limited palette of deep teal night, black and hard sodium orange streetlight with small accents of white, very long hard cast shadows, dynamic wide-angle cinematic composition, realistic teenage proportions, no text, no letters.",
+ "images": {
+  "ref_sacha": {
+   "texte": "Character portrait, waist up, of Sacha, sixteen year old teenage boy, lanky, dark curly hair, sharp eyebrows, tired amused eyes, thin face, wearing an oversized plain off-white hoodie and a black sports bag strap across the chest. Empty street at night behind, orange streetlight from one side.",
+   "graine": 3
+  },
+  "ref_petit": {
+   "texte": "Full body character sheet of a small five year old boy, bed hair, serious unimpressed face, wearing blue and white striped pyjamas, barefoot, standing on a night street, orange streetlight.",
+   "refs": [],
+   "graine": 4
+  },
+  "o00a": {
+   "texte": "Low angle: the teenage boy from the reference stands perfectly still in the middle of an empty night street, hands in hoodie pockets, seen from the front, full body. On the big orange-lit concrete wall behind him, his giant black shadow is running at full speed, legs wide apart, arms pumping, clearly in a sprint pose different from him.",
+   "refs": [
+    "ref_sacha"
+   ],
+   "graine": 4,
+   "geste": "The boy stands still and breathes. Behind him his huge black shadow on the wall runs at full speed, legs and arms pumping quickly. Static camera."
+  },
+  "o00b": {
+   "texte": "A long orange-lit concrete wall at night filling the whole frame, no people, only one giant black shadow of a curly-haired teenage boy in a hoodie sprinting to the right, at the left side of the wall, legs wide apart.",
+   "refs": [],
+   "graine": 5,
+   "geste": "The black shadow sprints very fast along the wall from left to right, legs and arms pumping.",
+   "fin": "o00c"
+  },
+  "o00c": {
+   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, a moment later: the running black shadow has reached the far right edge of the wall, the other leg in front, almost leaving the frame.",
+   "refs": [
+    "o00b"
+   ],
+   "graine": 5
+  },
+  "o01a": {
+   "texte": "Small kitchen at night, warm orange lamp, a glass stands on the table edge, on the wall behind it a black shadow of a curly-haired boy lunges forward and catches a shadow glass in the air. No real person visible.",
+   "refs": [],
+   "graine": 6,
+   "geste": "The black shadow on the wall lunges and catches the falling shadow glass, very quick. The room does not move."
+  },
+  "o01b": {
+   "texte": "Small kitchen, orange lamp: the teenage boy from the reference leans back on a chair, bored, while a full glass of water tips off the table edge beside him and falls, water splashing out.",
+   "refs": [
+    "ref_sacha"
+   ],
+   "graine": 7,
+   "geste": "The glass falls, the boy shoots out his hand and catches it just above the floor without looking, water splashes.",
+   "fin": "o01c"
+  },
+  "o01c": {
+   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, a moment later: the boy has caught the glass in his right hand just above the floor, arm stretched down, without looking, with a tiny smug smile.",
+   "refs": [
+    "o01b"
+   ],
+   "graine": 7
+  },
+  "o02a": {
+   "texte": "Classroom, afternoon, low orange sun through the blinds: the teenage boy from the reference sits slumped at his desk, chin in hand, while his black shadow on the wall behind him is standing upright. Other bored pupils around.",
+   "refs": [
+    "ref_sacha"
+   ],
+   "graine": 8,
+   "geste": "The boy sits still at his desk, his black shadow on the wall stands up quickly, he rolls his eyes."
+  },
+  "o02b": {
+   "texte": "Classroom: the teenage boy from the reference stands in front of a blackboard covered with abstract scribbles, chalk in hand, shrugging, helpless, seen from the class.",
+   "refs": [
+    "ref_sacha"
+   ],
+   "graine": 9,
+   "geste": "The boy turns from the blackboard to the class and shrugs with both arms, chalk dust falls."
+  },
+  "o03a": {
+   "texte": "School corridor at sunset, long orange wall, only two black shadows on it, no real people: the shadow of a curly-haired boy offering a flower, and the shadow of a girl with a ponytail turning her back and walking away.",
+   "refs": [],
+   "graine": 10,
+   "geste": "The shadow of the girl turns around and walks away quickly, the shadow of the boy drops his arm and the flower."
+  },
+  "o03b": {
+   "texte": "Same school corridor at sunset: the teenage boy from the reference holds out a single flower with a confident smile to a teenage girl with a ponytail and a denim jacket who raises one eyebrow.",
+   "refs": [
+    "ref_sacha"
+   ],
+   "graine": 11,
+   "geste": "The girl turns away sharply, her ponytail whips, she walks out of the frame, the boy stays with the flower in his hand.",
+   "fin": "o03c"
+  },
+  "o03c": {
+   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, a moment later: the girl has gone, the boy stands alone, still holding out the flower, his smile frozen, looking at the viewer.",
+   "refs": [
+    "o03b"
+   ],
+   "graine": 11
+  },
+  "o04a": {
+   "texte": "Bedroom at night, one orange desk lamp on the floor: the teenage boy from the reference sits on the edge of his bed facing his own huge black shadow on the wall, they look at each other like two people talking. The shadow raises one hand.",
+   "refs": [
+    "ref_sacha"
+   ],
+   "graine": 12,
+   "geste": "The huge shadow raises its hand slowly, then the boy raises his hand the same way, the lamp light trembles."
+  },
+  "o05a": {
+   "texte": "Very high angle over an empty night street with orange streetlights: the teenage boy from the reference, tiny, walks alone in the middle, casting a very long black shadow in front of him.",
+   "refs": [
+    "ref_sacha"
+   ],
+   "graine": 13,
+   "geste": "The boy walks forward along the empty street, his long shadow walks with him, the camera flies slowly above him."
+  },
+  "o06a": {
+   "texte": "Low angle at ground level: the sneakers and legs of the teenage boy from the reference standing still on wet asphalt, his long black shadow stretched on the ground in front of him, attached to his feet, starting to run.",
+   "refs": [
+    "ref_sacha"
+   ],
+   "graine": 14,
+   "geste": "The black shadow on the ground tears away from the boy's feet and runs away fast down the street. The boy's legs do not move.",
+   "fin": "o06b"
+  },
+  "o06b": {
+   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, a moment later: the black shadow has detached from his feet and runs far away down the street, a gap of bright asphalt between the shoes and the shadow.",
+   "refs": [
+    "o06a"
+   ],
+   "graine": 14
+  },
+  "o07a": {
+   "texte": "Extreme close-up of the eyes of the teenage boy from the reference, orange light, a drop of sweat, the reflection of a tiny running silhouette in his pupils.",
+   "refs": [
+    "ref_sacha"
+   ],
+   "graine": 15,
+   "geste": "His eyes open wide, his pupils shrink and dart from left to right, he holds his breath."
+  },
+  "o08a": {
+   "texte": "Medium shot, night street: the teenage boy from the reference faces the viewer, tense, hoodie, sports bag on his shoulder.",
+   "refs": [
+    "ref_sacha"
+   ],
+   "graine": 16,
+   "geste": "The boy spins around fast and looks behind him, his bag swings, his hair whips.",
+   "fin": "o08b"
+  },
+  "o08b": {
+   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, a moment later: the boy has spun around, we see his back and the side of his face, he looks at the empty street behind him, the bag swinging.",
+   "refs": [
+    "o08a"
+   ],
+   "graine": 16
+  },
+  "o08c": {
+   "texte": "Empty night street in one-point perspective, a row of orange streetlights fading into the dark, nobody, one far streetlight off, a plastic bag floating in the wind.",
+   "refs": [],
+   "graine": 17,
+   "geste": "The plastic bag flies across the empty street in the wind, one streetlight flickers, the camera moves forward fast."
+  },
+  "o09a": {
+   "texte": "High angle on orange-lit asphalt with white road markings: the black flat shadow of a running boy crosses the ground at full speed toward a wide dark road, no person, only the shadow.",
+   "refs": [],
+   "graine": 18,
+   "geste": "The black shadow sprints across the asphalt, legs pumping, the camera follows it fast."
+  },
+  "o10a": {
+   "texte": "High angle on a wide road, orange light: the flat black shadow of a boy leaping in the air with both arms stretched forward, on the asphalt, no person, only the shadow.",
+   "refs": [],
+   "graine": 19,
+   "geste": "The black shadow leaps, falls and collapses flat on the road, then stays completely still.",
+   "fin": "o10b"
+  },
+  "o10b": {
+   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, a moment later: the black shadow is now lying flat on the road, collapsed, arms spread, completely still, like a body outline.",
+   "refs": [
+    "o10a"
+   ],
+   "graine": 19
+  },
+  "o11a": {
+   "texte": "Wide shot, deadpan: the teenage boy from the reference stands alone under a streetlight, arms hanging, staring at the ground, no shadow at all at his feet, empty street.",
+   "refs": [
+    "ref_sacha"
+   ],
+   "graine": 20,
+   "geste": "The boy slowly lowers his head and looks at the ground around his feet, then swallows. The wind moves his hoodie."
+  },
+  "o12a": {
+   "texte": "Medium shot: the teenage boy from the reference hugs a streetlight pole with both arms and both legs, cheek pressed against the metal, eyes shut, ridiculous and scared.",
+   "refs": [
+    "ref_sacha"
+   ],
+   "graine": 21,
+   "geste": "The boy squeezes the pole tighter, slides down a little, opens one eye and looks aside."
+  },
+  "o13a": {
+   "texte": "Low angle at ground level, wet asphalt, orange light: a bright red ball bounces in the air toward the viewer, its small round shadow below.",
+   "refs": [],
+   "graine": 22,
+   "geste": "The red ball bounces twice toward the camera and rolls on the wet asphalt.",
+   "fin": "o13b"
+  },
+  "o13b": {
+   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, a moment later: the red ball has rolled to the very front, huge and close to the viewer, resting on the ground.",
+   "refs": [
+    "o13a"
+   ],
+   "graine": 22
+  },
+  "o14a": {
+   "texte": "Night, wide empty road: the small boy from the reference in striped pyjamas stands barefoot in the exact middle of the road, seen from the front, reaching out his hand toward a red ball.",
+   "refs": [
+    "ref_petit"
+   ],
+   "graine": 23,
+   "geste": "The small boy toddles forward and bends down to pick up the red ball."
+  },
+  "o14b": {
+   "texte": "Top of a steep night street: a big old dark tanker truck with its headlights off starts rolling down the hill toward the viewer, orange streetlights on both sides, menacing low angle.",
+   "refs": [],
+   "graine": 24,
+   "geste": "The dark truck rolls down the hill toward the camera, faster and faster, getting bigger, shaking.",
+   "fin": "o14d"
+  },
+  "o14d": {
+   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, a moment later: the truck is much closer, it fills most of the frame, tilted, headlights off, sparks under its wheels.",
+   "refs": [
+    "o14b"
+   ],
+   "graine": 24
+  },
+  "o14c": {
+   "texte": "Inside the cab of the old truck at night, seen from the passenger seat: the driver's seat is empty, the steering wheel turns alone, the steep street rushes behind the windscreen.",
+   "refs": [],
+   "graine": 25,
+   "geste": "The steering wheel turns alone from left to right, streetlights rush past the windscreen, everything shakes."
+  },
+  "o15a": {
+   "texte": "Close-up profile of the teenage boy from the reference, jaw clenched, his sports bag slipping from his shoulder, orange rim light, wind in his hair.",
+   "refs": [
+    "ref_sacha"
+   ],
+   "graine": 26,
+   "geste": "The boy breathes out, the bag slips off his shoulder and falls, he looks up with determination."
+  },
+  "o16a": {
+   "texte": "Over the shoulder of the teenage boy from the reference, seen from behind: on the road ahead lies the flat black shadow of a boy, collapsed and still, and further away the small child in pyjamas and the dark truck.",
+   "refs": [
+    "ref_sacha",
+    "ref_petit"
+   ],
+   "graine": 27,
+   "geste": "The boy lifts his head and clenches his fists, the truck grows in the distance, his hoodie flaps."
+  },
+  "o16b": {
+   "texte": "Low angle: the teenage boy from the reference in a sprinter's starting position, one hand on the asphalt, looking straight at the viewer with a small smile, orange light behind him.",
+   "refs": [
+    "ref_sacha"
+   ],
+   "graine": 28,
+   "geste": "The boy pushes off the ground and explodes forward toward the camera."
+  },
+  "o17a": {
+   "texte": "Front view, very dynamic: the teenage boy from the reference sprints straight toward the viewer, mouth open, hoodie flapping, motion lines, streetlights streaking behind him.",
+   "refs": [
+    "ref_sacha"
+   ],
+   "graine": 29,
+   "geste": "The boy sprints at full speed toward the camera, arms and legs pumping fast, streetlights streak past."
+  },
+  "o17b": {
+   "texte": "Side view, full body: the teenage boy from the reference sprints at full speed along the night road from left to right, no bag, hoodie flapping, orange streetlights.",
+   "refs": [
+    "ref_sacha"
+   ],
+   "graine": 5,
+   "geste": "The boy sprints fast, leaps off the ground and dives forward with both arms stretched.",
+   "fin": "o17c"
+  },
+  "o17c": {
+   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, a moment later: the boy is now flying in a full horizontal dive, both arms stretched forward, feet off the ground.",
+   "refs": [
+    "o17b"
+   ],
+   "graine": 6
+  },
+  "o18a": {
+   "texte": "Spectacular: the teenage boy from the reference dives horizontally in front of a huge dark truck, arms stretched toward the small boy in striped pyjamas who stands in the road, both lit by orange light, the truck grille filling the background.",
+   "refs": [
+    "ref_sacha",
+    "ref_petit"
+   ],
+   "graine": 30,
+   "geste": "The teenager grabs the small boy in his arms and they roll through the air out of the way, the truck rushes past behind them.",
+   "fin": "o18b"
+  },
+  "o18b": {
+   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, a moment later: the teenager has wrapped both arms around the small boy, they fly together to the left side in mid-air, the truck is passing right behind them.",
+   "refs": [
+    "o18a"
+   ],
+   "graine": 30
+  },
+  "o19a": {
+   "texte": "The dark tanker truck has crashed nose first into a brick wall, bricks and dust flying, bent hood, smoke, orange streetlight, dramatic wide angle, nobody inside.",
+   "refs": [],
+   "graine": 31,
+   "geste": "The truck smashes into the brick wall, bricks fly, dust and smoke spread, the truck shakes and stops."
+  },
+  "o19b": {
+   "texte": "Straight top view: the teenage boy from the reference lies on his back on the road, arms open, one foot in a white sock without shoe, the small boy in striped pyjamas sits on his chest holding a red ball. Debris around.",
+   "refs": [
+    "ref_sacha",
+    "ref_petit"
+   ],
+   "graine": 32,
+   "geste": "The teenager breathes hard, his chest goes up and down, he blinks at the sky, dust falls, the camera slowly rises."
+  },
+  "o20a": {
+   "texte": "Low angle from the ground: the small boy from the reference leans over the viewer, unimpressed face, red ball under his arm, night sky and stars behind him.",
+   "refs": [
+    "ref_petit"
+   ],
+   "graine": 33,
+   "geste": "The small boy looks down, speaks a few words with a serious face, then tilts his head."
+  },
+  "o21a": {
+   "texte": "Close-up: the teenage boy from the reference lies on the asphalt, laughing out loud, dust on his cheek.",
+   "refs": [
+    "ref_sacha"
+   ],
+   "graine": 34,
+   "geste": "The teenager laughs, then turns his head to the side and his smile disappears, his eyes widen.",
+   "fin": "o21b"
+  },
+  "o21b": {
+   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, a moment later: the boy has turned his head to the side, his smile is gone, his eyes are wide open with fear.",
+   "refs": [
+    "o21a"
+   ],
+   "graine": 34
+  },
+  "o22a": {
+   "texte": "Wide shot: the teenage boy from the reference sits on the road beside the small boy in pyjamas, seen from behind, both small in the foreground; on the big orange-lit brick wall in front of them, his giant black shadow is standing and carries the black shadow of a small child in its arms.",
+   "refs": [
+    "ref_sacha",
+    "ref_petit"
+   ],
+   "graine": 35,
+   "geste": "The two boys sit still, the giant shadow on the wall lifts the child higher in its arms and turns its head toward them."
+  },
+  "o23a": {
+   "texte": "Extreme close-up at ground level: a dark shiny liquid flows from under the wrecked truck across the asphalt toward a broken electric cable throwing small white sparks. Orange reflections.",
+   "refs": [],
+   "graine": 36,
+   "geste": "The dark liquid flows quickly across the ground toward the cable, white sparks jump."
+  },
+  "o23b": {
+   "texte": "A long orange-lit concrete wall at night filling the whole frame, no real people, only one giant black shadow of a curly-haired teenage boy sprinting to the right while carrying the shadow of a small child in his arms, at the left side of the wall.",
+   "refs": [],
+   "graine": 37,
+   "geste": "The black shadow sprints very fast along the wall from left to right, carrying the child, legs pumping.",
+   "fin": "o23c"
+  },
+  "o23c": {
+   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, a moment later: the running black shadow carrying the child has reached the far right edge of the wall, the other leg in front.",
+   "refs": [
+    "o23b"
+   ],
+   "graine": 37
+  }
+ }
+}

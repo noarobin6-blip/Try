@@ -209,6 +209,12 @@ def preparer(nom):
         bande.poser(voix, x, q["debut"] + 0.04)
         for nom_s, place, gain in SONS[nom].get(i, []):
             bande.poser(effets, bande.bruit(nom_s), q["debut"] + place * q["voix"], gain * 0.55)
+    dessins = RACINE / f"histoires/{nom}_images.json"
+    if dessins.exists():  # un mouvement qui va jusqu'à une pose dessinée doit l'atteindre, même dans un plan court
+        poses = json.loads(dessins.read_text())["images"]
+        for v in vues:
+            if poses.get(v.get("img"), {}).get("fin"):
+                v["fx"] = {**v.get("fx", {}), "tout": 1}
     for v in vues:  # bruitages accrochés à un plan
         for nom_s, gain in v.get("fx", {}).get("son", []):
             bande.poser(effets, bande.bruit(nom_s), v["debut"], gain * 0.55)

@@ -37,3 +37,6 @@ Nom : **Minuit moins une**, identifiant `minuitmoinsunefr` partout (libre en app
 2. `studio/pantins/son_<nom>.py` : écrit `son.wav` et `temps_<nom>.json` (instants des mots, volume de la voix pour les bouches).
 3. `studio/pantins/film_<nom>.js` : une liste de plans par réplique. `plans 0.6` puis `vues …` pour contrôler une image par plan ; `rendu sortie.mp4 début fin` en 4 morceaux.
 4. Réutilisables : `persos.js` (7 personnages), `decors.js` (maison, intérieur, côte, phare, neige, obscurité percée par les lumières), `lande.js`, vitrail et valse dans `film_ankou.js`.
+
+### Identité retenue le 28/12/2026
+La personne propriétaire veut une identité sympa, liée à toutes les vidéos, hors du thème « minuit » : **Petit Froussard**, pseudo `petitfroussard` ; mascotte : le narrateur en ciré jaune et un monstre gentil (`node studio/pantins/mascotte.js sortie.png`).

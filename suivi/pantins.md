@@ -40,3 +40,6 @@ Nom : **Minuit moins une**, identifiant `minuitmoinsunefr` partout (libre en app
 
 ### Identité retenue le 28/12/2026
 La personne propriétaire veut une identité sympa, liée à toutes les vidéos, hors du thème « minuit » : **Petit Froussard**, pseudo `petitfroussard` ; mascotte : le narrateur en ciré jaune et un monstre gentil (`node studio/pantins/mascotte.js sortie.png`).
+
+## Codes ajoutés avec « La Dame blanche » v2 (28/12/2026)
+Fiche de la créature, origine dans un autre style (papier découpé : `papier`, `origine1-3` dans `film_dame.js`), accroche en trois éclairs, créature toujours en mouvement (`folle`), caméra portée et coup de zoom à chaque coupe. Réutilisables : `calque` (spectres, reflets), `pluie3d`, `foudre`, `givre`, `dessus` (dérapage vu du ciel), `fiche`.

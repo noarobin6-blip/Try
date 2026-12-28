@@ -12,6 +12,10 @@
   },
   {
    "voix": "conteur",
+   "texte": "Voici la Dame blanche."
+  },
+  {
+   "voix": "conteur",
    "texte": "Ce soir-là, il pleuvait. Papa conduisait. Moi, j'étais à l'arrière."
   },
   {
@@ -77,6 +81,18 @@
   {
    "voix": "conteur",
    "texte": "Sa place était vide. Juste mouillée."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Il y a cinquante ans, elle a pris ce virage, la nuit. Personne ne l'avait prévenue."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Et elle n'avait pas mis sa ceinture."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Depuis, elle prévient les autres."
   },
   {
    "voix": "conteur",

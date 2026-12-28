@@ -374,7 +374,7 @@ def ombre():
         return {"img": img, "part": part, "mv": mv, "pause": pause, "fx": fx}
     # effets : lignes ("centre" ou "cote"), impact (images négatives puis éclair), echo (traînée), son [(bruit, gain)…] au début du plan
     return [
-        [D("o00a", 1.5, secousse=22, boucle=1, impact=1), D("o00e", 0.8)],
+        [D("o00a", 1.5, "fixe", secousse=22, impact=1), D("o00e", 0.8)],
         [D("o00d", 1.1, "fixe", boucle=1, lignes="cote", echo=1, secousse=10), D("o00f", 0.8, secousse=34, son=[("boum", 1)]), D("o00b", 0.9, "fixe", boucle=1, lignes="cote", echo=1)],
         [D("o04a", 1.2), D("o04b", 1.0), D("o06a", 1.0, secousse=14), D("o06c", 1.2)],
         [D("o30c", 1.0), D("o30a", 1.4), D("o30d", 0.7, secousse=26, lignes="centre")],

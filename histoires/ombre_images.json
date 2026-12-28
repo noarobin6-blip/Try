@@ -16,18 +16,9 @@
     "ref_sacha"
    ],
    "graine": 4,
-   "geste": "The black shadow on the wall runs fast, legs and arms swing. The boy in front stands perfectly still. Static camera.",
-   "images": 17,
-   "etapes": [
-    [
-     "o00a_b",
-     8
-    ],
-    [
-     "o00a",
-     16
-    ]
-   ]
+   "geste": "The giant black shadow on the wall runs away fast to the right and leaves the frame. The boy in front does not move at all. Static camera.",
+   "images": 33,
+   "fin": "o00z"
   },
   "o00b": {
    "texte": "A huge orange-lit concrete wall at night covering the whole picture from the top edge to the bottom edge. On the wall, only one giant black shadow of a curly-haired teenage boy in a hoodie sprinting to the right, side view, legs wide apart. No people. Full bleed illustration, no border, no black band.",
@@ -163,14 +154,22 @@
    "graine": 119,
    "nu": true
   },
-  "o11a": {
+  "o11s": {
    "texte": "Wide shot, deadpan: the teenage boy from the reference stands alone, tiny, in a round pool of bright orange light on completely clean empty ground. The ground around his feet is bright and bare, there is no shadow anywhere. He stares down at the ground. Dark empty street around.",
    "refs": [
     "ref_sacha"
    ],
+   "graine": 120
+  },
+  "o11a": {
+   "texte": "Remove the black shadow of the boy from the ground. The orange circle of light on the ground is now completely clean and empty. Keep everything else exactly identical.",
+   "refs": [
+    "o11s"
+   ],
    "graine": 120,
    "geste": "The boy slowly lowers his head and looks at the ground around his feet, then swallows. The wind moves his hoodie.",
-   "images": 25
+   "images": 25,
+   "nu": true
   },
   "o12a": {
    "texte": "Medium shot: the teenage boy from the reference hugs a streetlight pole with both arms and both legs, cheek pressed against the metal, eyes shut, ridiculous and scared.",
@@ -272,17 +271,8 @@
     "ref_petit"
    ],
    "graine": 130,
-   "geste": "The teenager grabs the small boy in his arms and they roll through the air out of the way, the truck rushes past behind them.",
-   "fin": "o18b",
+   "geste": "The teenager flies forward and grabs the small child, both are pulled away out of the path of the truck, the truck rushes past.",
    "images": 33
-  },
-  "o18b": {
-   "texte": "The teenager now holds the small child tightly against his chest with both arms, both are flying together through the air toward the left edge, feet off the ground, the road under them is empty, the dark truck passes behind. Keep the same background, the same light and the same ink drawing style.",
-   "refs": [
-    "o18a"
-   ],
-   "graine": 130,
-   "nu": true
   },
   "o19a": {
    "texte": "The dark tanker truck has crashed nose first into a brick wall, bricks and dust flying, bent hood, smoke, orange streetlight, dramatic wide angle, nobody inside. The front of the truck is completely dark: two empty black holes instead of headlights, no lamp lit on the truck.",
@@ -395,14 +385,6 @@
    "geste": "The truck grows in the distance, the small child plays with the ball, the teenager lifts his head and understands, his hoodie flaps.",
    "images": 25
   },
-  "o00a_b": {
-   "texte": "Change the pose completely: the giant black shadow on the wall (the boy in front does not change) is now in the middle of the stride, both legs close together under the body, one knee folded high in front, the other leg straight below, both feet off the ground, elbows tucked against the chest, the body higher in the picture. Keep the same background, the same light and the same ink drawing style.",
-   "refs": [
-    "o00a"
-   ],
-   "graine": 104,
-   "nu": true
-  },
   "o00b_b": {
    "texte": "Change the pose completely: the black shadow is now in the middle of the stride, both legs close together under the body, one knee folded high in front, the other leg straight below, both feet off the ground, elbows tucked against the chest, the body higher in the picture. Keep the same background, the same light and the same ink drawing style.",
    "refs": [
@@ -428,11 +410,11 @@
    "nu": true
   },
   "o23b_b": {
-   "texte": "Change the pose completely: the black shadow carrying the child is now in the middle of the stride, both legs close together under the body, one knee folded high in front, the other leg straight below, both feet off the ground, elbows tucked against the chest, the body higher in the picture. Keep the same background, the same light and the same ink drawing style.",
+   "texte": "Change only the legs of the black shadow: both legs are now close together under the body, one knee folded high in front, feet off the ground. The small child is still in its arms, exactly at the same place. Keep everything else exactly identical.",
    "refs": [
     "o23b"
    ],
-   "graine": 137,
+   "graine": 211,
    "nu": true
   },
   "o00d": {
@@ -515,16 +497,8 @@
    "texte": "Anime action close-up: a teenager's outstretched hand in a white hoodie sleeve reaches from the left toward the small arm of a child in blue and white striped pyjamas on the right, the fingertips almost touch, a huge dark truck blurred behind them, water drops frozen in the air.",
    "refs": [],
    "graine": 64,
-   "geste": "The hand shoots forward and grabs the striped sleeve hard.",
-   "images": 17,
-   "fin": "o18g"
-  },
-  "o18g": {
-   "texte": "Same place, same camera, same characters and same drawing style as the reference picture, an instant later: the hand has grabbed the striped pyjama sleeve firmly and pulls the arm to the left.",
-   "refs": [
-    "o18d"
-   ],
-   "graine": 64
+   "geste": "The hand squeezes the small hand and pulls hard to the left, the arms shake, water drops fly.",
+   "images": 17
   },
   "o18e": {
    "texte": "Anime slow motion close-up: the teenage boy from the reference holds the small child in striped pyjamas tight against him in mid-air, both faces close, eyes shut, raindrops frozen around them like glass beads, the enormous dark wheel of a truck just behind them, orange light.",
@@ -806,6 +780,14 @@
    "graine": 103,
    "geste": "The sparks in his eyes grow brighter, his pupils shrink.",
    "images": 17
+  },
+  "o00z": {
+   "texte": "Remove the giant black shadow from the wall. The wall is now empty and orange. Keep everything else exactly identical.",
+   "refs": [
+    "o00a"
+   ],
+   "graine": 7,
+   "nu": true
   }
  }
 }

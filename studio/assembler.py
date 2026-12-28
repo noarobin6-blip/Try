@@ -192,7 +192,7 @@ def preparer(nom):
         if accord < 0.84:
             print(f"  à vérifier, réplique {i} ({accord:.2f}) : {s['texte']!r} entendu {entendu!r}", flush=True)
         pause = sum(p.get("pause", 0) for p in plans)
-        duree = x.size / SR + (0.1 if h["ambiance"] == "rythme" else 0.2) + pause
+        duree = x.size / SR + (0.1 if h["ambiance"] == "rythme" else 0.2) + pause + h.get("respiration", 0)
         total = sum(p["part"] for p in plans)
         u = t
         for p in plans:

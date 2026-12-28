@@ -1,6 +1,11 @@
 {
  "style": "Contemporary graphic novel film still, confident black ink line work, flat bold shapes with subtle print grain, limited palette of deep teal night, black and hard sodium orange streetlight with small accents of white, very long hard cast shadows, dynamic wide-angle cinematic composition, realistic teenage proportions, no text, no letters.",
  "images": {
+  "o18hs": {
+   "texte": "Anime extreme close-up: the enormous dark metal grille of an old truck with headlights off charges straight at the viewer, wet, rust, sparks, motion streaks.",
+   "refs": [],
+   "graine": 96
+  },
   "ref_sacha": {
    "texte": "Character portrait, waist up, of Sacha, sixteen year old teenage boy, lanky, dark curly hair, sharp eyebrows, tired amused eyes, thin face, wearing an oversized plain off-white hoodie, no bag, nothing on the shoulders. Empty street at night behind, orange streetlight from one side.",
    "graine": 3
@@ -9,6 +14,24 @@
    "texte": "Full body character sheet of a small five year old boy, bed hair, serious unimpressed face, wearing blue and white striped pyjamas, barefoot, standing on a night street, orange streetlight.",
    "refs": [],
    "graine": 4
+  },
+  "o17gs": {
+   "texte": "Spectacular straight top view: the teenage boy from the reference sprints along a wet night road from the bottom, a small child stands in the center, a huge dark truck comes from the top, converging.",
+   "refs": [
+    "ref_sacha",
+    "ref_petit"
+   ],
+   "graine": 95
+  },
+  "o14hs": {
+   "texte": "Aerial view from above: a long dark tanker truck with no lights speeds down a steep night street between two rows of orange streetlights.",
+   "refs": [],
+   "graine": 91
+  },
+  "o09cs": {
+   "texte": "Anime extreme low angle at ground level: a black flat shadow of a running boy rushes along the wet asphalt straight toward the viewer, one giant shadow hand in front, orange reflections. No real people, only the shadow.",
+   "refs": [],
+   "graine": 82
   },
   "o00a": {
    "texte": "Low angle: the teenage boy from the reference stands perfectly still in the middle of an empty night street, hands in hoodie pockets, seen from the front, full body. On the big orange-lit concrete wall behind him, his giant black shadow is running at full speed, legs wide apart, arms pumping, clearly in a sprint pose different from him.",
@@ -603,11 +626,14 @@
    "images": 17
   },
   "o09c": {
-   "texte": "Anime extreme low angle at ground level: a black flat shadow of a running boy rushes along the wet asphalt straight toward the viewer, one giant shadow hand in front, orange reflections. No real people, only the shadow.",
-   "refs": [],
+   "texte": "The running person is now a completely flat black silhouette without face, without clothes, without any detail, pure black like a shadow. Keep everything else exactly identical.",
+   "refs": [
+    "o09cs"
+   ],
    "graine": 82,
    "geste": "The black shadow rushes toward the camera and covers everything.",
-   "images": 17
+   "images": 17,
+   "nu": true
   },
   "o10c": {
    "texte": "Close-up at ground level: the black shadow of a boy slams flat on the wet road, water and dust burst around its outline, orange light. No real people, only the shadow.",
@@ -676,11 +702,14 @@
    "images": 17
   },
   "o14h": {
-   "texte": "Aerial view from above: a long dark tanker truck with no lights speeds down a steep night street between two rows of orange streetlights.",
-   "refs": [],
+   "texte": "Turn off the truck: all its headlights are now completely black and dark, like empty holes, no light comes from the truck. Keep everything else exactly identical.",
+   "refs": [
+    "o14hs"
+   ],
    "graine": 91,
    "geste": "The truck speeds down the street, the camera follows it from above.",
-   "images": 17
+   "images": 17,
+   "nu": true
   },
   "o41b": {
    "texte": "High close-up on wet asphalt: the black shadow of an outstretched arm on the ground reaches toward the small bare feet of a child in striped pyjama trousers.",
@@ -706,21 +735,24 @@
    "images": 17
   },
   "o17g": {
-   "texte": "Spectacular straight top view: the teenage boy from the reference sprints along a wet night road from the bottom, a small child stands in the center, a huge dark truck comes from the top, converging.",
+   "texte": "Turn off the truck: all its headlights are now completely black and dark, like empty holes, no light comes from the truck. Keep everything else exactly identical.",
    "refs": [
-    "ref_sacha",
-    "ref_petit"
+    "o17gs"
    ],
    "graine": 95,
    "geste": "The boy sprints up, the truck rushes down, they get closer to the child very fast.",
-   "images": 17
+   "images": 17,
+   "nu": true
   },
   "o18h": {
-   "texte": "Anime extreme close-up: the enormous dark metal grille of an old truck with headlights off charges straight at the viewer, wet, rust, sparks, motion streaks.",
-   "refs": [],
+   "texte": "Turn off the truck: all its headlights are now completely black and dark, like empty holes, no light comes from the truck. Keep everything else exactly identical.",
+   "refs": [
+    "o18hs"
+   ],
    "graine": 96,
    "geste": "The truck grille rushes at the camera and fills the whole frame, everything shakes.",
-   "images": 17
+   "images": 17,
+   "nu": true
   },
   "o18i": {
    "texte": "Anime action shot at ground level: the teenage boy from the reference curled around a small child in striped pyjamas rolls on wet asphalt, water splashing around them, orange light.",

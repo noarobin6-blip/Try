@@ -8,11 +8,21 @@ from bruits import *
 from faster_whisper import WhisperModel
 A.VITESSE.update(conteur=1.36, gaston=1.24); A.SERRE = "silenceremove=stop_periods=-1:stop_duration=0.13:stop_silence=0.09:stop_threshold=-40dB,"; dossier = R / sys.argv[1]
 h = json.loads((R / "histoires/bete.json").read_text())["scenes"]
+def etaler(inst, w, fin):
+    """Des mots collés au même instant (mal reconnus) sont répartis jusqu'au mot suivant bien placé."""
+    i = 0
+    while i < len(inst):
+        j = i + 1
+        while j < len(inst) and inst[j] - inst[i] < .05: j += 1
+        if j - i > 1:
+            b = inst[j] if j < len(inst) else fin; poids = np.cumsum([0] + [len(m) + 2 for m in w[i:j]]); inst[i:j] = [inst[i] + (b - inst[i]) * float(q) / float(poids[-1]) for q in poids[:-1]]
+        i = j
+    return inst
 PAUSE = {2: .22, 7: .06, 11: .05, 14: .05, 17: .06, 20: .38, 21: .05, 23: .05, 24: .06, 25: .06, 30: .9}
 m = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=4); t, D, fins, mots, voix, faibles = .55, [], [], [], [], []
 for i, s in enumerate(h):
     x, inst, accord, ent = A.replique(m, s); fin_x = np.flatnonzero(np.abs(x) > .012); x = x[: fin_x[-1] + int(.03 * SR)] if fin_x.size else x
-    D.append(t); voix.append(x); fins.append(t + x.size / SR); w = A.decoupe(s["texte"]); k = 0; inst = [min(v, x.size / SR) for v in inst]
+    D.append(t); voix.append(x); fins.append(t + x.size / SR); w = A.decoupe(s["texte"]); k = 0; inst = [min(v, x.size / SR) for v in inst]; inst = etaler(inst, w, x.size / SR)
     if accord < .8: faibles.append((i, round(accord, 2), ent))
     while k < len(w):
         j = k + 1

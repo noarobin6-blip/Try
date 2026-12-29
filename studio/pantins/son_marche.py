@@ -6,7 +6,7 @@ ICI = pathlib.Path(__file__).resolve().parent; R = ICI.parents[1]; sys.path[:0] 
 import assembler as A
 from bruits import *
 from faster_whisper import WhisperModel
-A.VITESSE.update(conteur=1.02); A.SERRE = "silenceremove=stop_periods=-1:stop_duration=0.55:stop_silence=0.50:stop_threshold=-40dB,"; dossier = R / sys.argv[1]
+A.VITESSE.update(conteur=1.17, mamgoz=1.08); A.SERRE = "silenceremove=stop_periods=-1:stop_duration=0.24:stop_silence=0.22:stop_threshold=-40dB,"; dossier = R / sys.argv[1]
 h = json.loads((R / "histoires/marche.json").read_text())["scenes"]
 PAUSE = {0: .30, 1: .25, 2: .20, 3: .22, 4: .20, 5: .25, 6: .45, 7: .35, 8: .70, 9: .75, 10: .55, 11: .45, 12: .80, 13: .25, 14: .20, 15: .35, 16: .55, 17: .25, 18: .45, 19: .55, 20: .55, 21: .35, 22: .35, 23: 2.0}
 def etaler(inst, w, fin):
@@ -19,14 +19,14 @@ def etaler(inst, w, fin):
     return inst
 m = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=4); t, D, F, mots, voix, faibles = .85, [], [], [], [], []
 for i, s in enumerate(h):
-    n0 = A.VITESSE["conteur"]; A.VITESSE["conteur"] = .98 if s.get("calme") else n0; x, inst, accord, ent = A.replique(m, s); A.VITESSE["conteur"] = n0; w = A.decoupe(s["texte"]); D.append(t); voix.append(x); F.append(t + x.size / SR); k = 0; inst = etaler([min(v, x.size / SR) for v in inst], w, x.size / SR)
+    n0 = A.VITESSE["conteur"]; x, inst, accord, ent = A.replique(m, s); A.VITESSE["conteur"] = n0; w = A.decoupe(s["texte"]); D.append(t); voix.append(x); F.append(t + x.size / SR); k = 0; inst = etaler([min(v, x.size / SR) for v in inst], w, x.size / SR)
     if accord < .8: faibles.append((i, round(accord, 2), ent))
     while k < len(w):
         j = k + 1
         while j < len(w) and j - k < 3 and len(" ".join(w[k:j + 1])) < 17 and w[j - 1][-1] not in ".!?:,": j += 1
         mots.append({"mots": w[k:j], "instants": [t + v for v in inst[k:j]], "debut": t + inst[k], "fin": t + (inst[j] if j < len(w) else x.size / SR + .15)}); k = j
     t += x.size / SR + PAUSE[i]
-fin = t; assert fin > 61.5, fin; n = int(fin * SR); print("à vérifier", faibles); print("durée", round(fin, 1), "s", [round(b - a, 1) for a, b in zip(D, F)])
+fin = t; assert fin > 60.5, fin; n = int(fin * SR); print("à vérifier", faibles); print("durée", round(fin, 1), "s", [round(b - a, 1) for a, b in zip(D, F)])
 V, E, MU = np.zeros(n), np.zeros((2, n)), np.zeros(n)
 for q, x in zip(D, voix): i = int(q * SR); x = x[: n - i]; V[i:i + len(x)] += x
 env = [round(float(np.sqrt((V[int(k / 30 * SR): int(k / 30 * SR) + SR // 20] ** 2).mean() + 1e-12) * 7), 2) for k in range(int(fin * 30) - 2)]
@@ -80,7 +80,7 @@ def morceau(nom, a, b, v, depart=0.0, entree=.4, sortie=.3):
     x = A.lire(dossier / f"musique/{nom}.wav").astype(np.float64); x *= .17 / (np.sqrt((x ** 2).mean()) + 1e-9); k = int((b - a) * SR); y = np.take(x, np.arange(int(depart * SR), int(depart * SR) + k), mode="wrap") * v
     e, s = int(entree * SR), int(sortie * SR); y[:e] *= np.linspace(0, 1, e); y[-s:] *= np.linspace(1, 0, s); i = int(a * SR); y = y[: n - i]; MU[i:i + len(y)] += y
 morceau("escalier", 0, d(7) - .02, 1.15, 1, .05, .25); morceau("porte", d(7), sil, 1.25, 1, .8, .03); morceau("porte", d(10), d(11) + .1, 1.1, 22, .3, .1); morceau("mamie", d(12), d(19), 1.05, 1, 1.2, .3); morceau("mamie", d(19) + .02, g0 - .02, .8, 24, .1, .02); morceau("mamie", d(20), fin, 1.25, 28, .25, 1.0)
-q = np.ones(4410) / 4410; pr = np.convolve(np.clip(np.sqrt(np.convolve(V ** 2, q, "same")) * 9, 0, 1), np.ones(8820) / 8820, "same"); MU *= .72 - .42 * pr; MU[int(noirq * SR):int(z_ * SR)] = 0
+q = np.ones(4410) / 4410; pr = np.convolve(np.clip(np.sqrt(np.convolve(V ** 2, q, "same")) * 9, 0, 1), np.ones(8820) / 8820, "same"); MU *= .72 - .42 * pr
 ir = salle(2.2); ir /= np.sqrt((ir ** 2).sum()); fant = np.zeros(n)
 for i, s in enumerate(h):
     if False: a, b = int(D[i] * SR), int((F0[i] + .1) * SR); fant[a:b] = V[a:b]

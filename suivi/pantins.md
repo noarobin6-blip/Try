@@ -81,3 +81,10 @@ Reste à faire : lire la mesure `forge-mesure`, porter les plans de « Lou Drap�
 - **Inventé par nous** : le visiteur qui « porte déjà » son masque, « papa », et le souvenir d'enfance.
 - **Prononciation** : éviter « la mer » près de « père » et « fille », on entend « la mère ».
 
+## Nouvelle direction : marionnettes en volume (demandée le 29/12/2026)
+La personne propriétaire n'aime pas le style de « La ville d'Ys » (silhouettes et décors 3D) : ne pas le refaire. Elle veut du suspense dès la première phrase, du rythme, de l'émotion, un côté froussard et cinéma, rien de kitsch, une histoire qui plaise aussi aux enfants, et une source clairement dite. Les vidéos plafonnent à 100-200 vues : viser le temps de visionnage.
+- **Moteur** : `studio/forge/marionnettes.py` (Garcon, Mamie, Chat, seau ; regards, paupières, sourcils, bouche) et `film_marche.py` (35 plans, décors miniatures). 12 images par seconde, façon image par image. 648 px, 8 échantillons + débruitage : environ 8 s par image sur 4 cœurs, soit 2 h pour 77 s.
+- **Assemblage** : `studio/pantins/compose_marche.js` (sous-titres Baloo 2, source à l'écran, grain, lumière diffuse), son : `son_marche.py`.
+- **Règle de suspense** : un compte à rebours visible (trois marches, deux, une, la porte), un indice à chaque étape (flaques, eau salée, souffle lourd) que la révélation explique tous. Une blague au milieu de la peur (le chat). Pas de carte ni de question finale : la dernière image est la chute.
+- **Source lue** : Le Braz, *La Légende de la mort*, « Il ne faut point trop pleurer l'Anaon », LXXXVI « La jeune fille de Coray », conté par Marie Hostiou, Quimper, 1889. Authentique : la morte revient la nuit, courbée sous un puis deux seaux remplis des larmes de sa fille. Inventé : l'enfant, l'escalier, le chat, le gâteau, le droit de pleurer (la morte du conte interdit les larmes).
+

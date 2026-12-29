@@ -318,8 +318,8 @@ def decoupe():
         a = 0 if i == 0 else t[i]; D = t[i + 1] - a
         for n, p in l: L.append((n, a, a + D * p, i)); a += D * p
     return L, T
-def preparer(nom, d, larg, ech=16):
-    N.MAT.clear(); s = S.raz(); S.ciel(s, (.030, .050, .11) if nom not in ("gateau_",) else (.5, .35, .2), .42); maj = P[nom](d); S.regler(s, "", larg, ech); s.cycles.max_bounces = 4; s.cycles.transmission_bounces = 3; s.cycles.adaptive_threshold = .06; s.render.use_persistent_data = True; s.render.film_transparent = nom == 'maison'; s.render.image_settings.color_mode = 'RGBA' if nom == 'maison' else 'RGB'; s.render.threads_mode = "FIXED"; s.render.threads = int(os.environ.get("FILS", 4)); s.view_settings.exposure = .35; return s, maj
+def preparer(nom, d, larg, ech=8):
+    N.MAT.clear(); s = S.raz(); S.ciel(s, (.030, .050, .11) if nom not in ("gateau_",) else (.5, .35, .2), .42); maj = P[nom](d); S.regler(s, "", larg, ech); s.cycles.max_bounces = 3; s.cycles.transmission_bounces = 3; s.cycles.adaptive_threshold = .1; s.cycles.adaptive_min_samples = 4; s.render.use_persistent_data = True; s.render.film_transparent = nom == 'maison'; s.render.image_settings.color_mode = 'RGBA' if nom == 'maison' else 'RGB'; s.render.threads_mode = "FIXED"; s.render.threads = int(os.environ.get("FILS", 4)); s.view_settings.exposure = .35; return s, maj
 def main_():
     if sys.argv[1] == "liste": L, _ = decoupe(); print(json.dumps([[n, round(a, 3), round(b, 3), i] for n, a, b, i in L])); return
     if sys.argv[1] == "vue":

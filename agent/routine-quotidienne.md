@@ -1,5 +1,8 @@
 # Routine quotidienne de l'agent
 
+> **Depuis le 29/12/2026 : style définitif dans `suivi/style.md` (« Suis le rouge »).** Un film de 30 à 45 s par jour, sans parole.
+> En cas de contradiction avec la suite de ce fichier (anciens formats, 6 vidéos par jour, voix, blocs), `suivi/style.md` l'emporte.
+
 Rythme demandé : **6 vidéos par jour**, sans dépense. Objectif : des vidéos de qualité, puis apprendre de leurs chiffres.
 Six vidéos = six règles, héros et structures différents. Chaque vidéo part sur **TikTok et YouTube Shorts**, jamais l'un sans l'autre (si un compte n'est pas relié, le signaler à chaque compte rendu).
 Réglages TikTok choisis par la personne propriétaire : visible par tous, commentaires ouverts, confirmation musique acceptée.

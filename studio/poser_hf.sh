@@ -1,0 +1,3 @@
+#!/bin/sh
+# Dépose des images sur un service Hugging Face et affiche leur adresse publique : poser_hf.sh sous-domaine fichier…
+h=$1; shift; for f in "$@"; do p=$(curl -sS -m 60 -F "files=@$f" "https://$h.hf.space/gradio_api/upload" | sed 's/^\["//; s/"\]$//'); echo "$(basename "$f") https://$h.hf.space/gradio_api/file=$p"; done

@@ -1,0 +1,141 @@
+{
+ "style": "Frame from a dark hand-drawn 2D animated film. Black dip-pen ink drawing with dense nervous cross-hatching and scratchy uneven outlines over a softly painted background. Crooked gothic old town, leaning houses, fog, enormous shadows. Characters are tall, thin and spindly with paper-white faces, huge round white eyes with tiny pinpoint black pupils, long bony fingers, and a high black collar that hides the mouth. Colours: soot black, deep petrol blue-green night, a little dim amber candlelight. The ONLY saturated colour in the image is vivid crimson red. High contrast, cinematic composition, film grain, no text.",
+ "images": {
+  "ref_homme": {
+   "texte": "Full body character design, standing, front view, plain dark petrol background: a gaunt adult man in his thirties, narrow long paper-white face, messy black hair, huge round white eyes with tiny pupils, wearing a long white nightshirt with a high black scarf covering his mouth. A thin crimson red thread is tied around his index finger.",
+   "graine": 4,
+   "taille": [
+    576,
+    1024
+   ]
+  },
+  "ref_creature": {
+   "texte": "Character design, a colossal spindly creature as tall as a cathedral, made of black ink rags and long thin arms, small paper-white mask face with two huge round white eyes with tiny pupils, no mouth, very long bony fingers, crouching over tiny crooked rooftops at night in fog, holding a huge wooden spool of crimson red thread in its fingers.",
+   "graine": 7,
+   "taille": [
+    576,
+    1024
+   ]
+  },
+  "ref_enfant": {
+   "texte": "Full body character design, standing, front view, plain dark petrol background: a small boy of six, big round paper-white head, huge round white eyes with tiny pupils, short black hair, striped dark pyjamas, high black scarf covering his mouth. A thin crimson red thread is tied around his index finger.",
+   "graine": 3,
+   "taille": [
+    576,
+    1024
+   ]
+  },
+  "p01": {
+   "texte": "Extreme close-up of a long bony white hand resting on a dark crumpled pillow at night, a thin crimson red thread knotted tightly around the index finger, the thread stretched perfectly taut and leading out of the frame to the upper right, dim blue moonlight, a sleeping white face out of focus behind.",
+   "refs": [
+    "ref_homme"
+   ],
+   "graine": 11,
+   "taille": [
+    576,
+    1024
+   ]
+  },
+  "p02": {
+   "texte": "Low angle in a long narrow crooked corridor with old portraits: the man is being violently dragged feet-up along the floor towards us by a taut crimson red thread tied to his finger, his arm stretched forward, eyes wide with terror, nightshirt flying, candles blown out.",
+   "refs": [
+    "ref_homme"
+   ],
+   "graine": 12,
+   "taille": [
+    576,
+    1024
+   ]
+  },
+  "p03": {
+   "texte": "Dynamic wide shot of a steep crooked cobbled street at night in fog: the man is dragged through the air just above the cobblestones by a taut crimson red thread that goes up into the fog above the rooftops, his body horizontal, one arm stretched ahead, his nightshirt flapping, crows scattering.",
+   "refs": [
+    "ref_homme"
+   ],
+   "graine": 13,
+   "taille": [
+    576,
+    1024
+   ]
+  },
+  "p04": {
+   "texte": "The man clings with one arm to a bent iron street lamp, his body pulled horizontal in the air, his other arm stretched up by a taut crimson red thread rising into the fog, amber lamp light on his terrified face.",
+   "refs": [
+    "ref_homme"
+   ],
+   "graine": 14,
+   "taille": [
+    576,
+    1024
+   ]
+  },
+  "p05": {
+   "texte": "View from street level looking up: above the leaning rooftops, in the fog, the colossal creature leans over the town and stares down with two huge round white eyes, winding a crimson red thread around its long fingers, the thread comes straight down towards us.",
+   "refs": [
+    "ref_creature"
+   ],
+   "graine": 15,
+   "taille": [
+    576,
+    1024
+   ]
+  },
+  "p06": {
+   "texte": "Extreme close-up: large rusty black scissors held in a trembling bony white hand, blades open around a single taut crimson red thread, one huge round white eye with a tiny pupil behind it, intense.",
+   "refs": [
+    "ref_homme"
+   ],
+   "graine": 16,
+   "taille": [
+    576,
+    1024
+   ]
+  },
+  "p07": {
+   "texte": "Epic wide shot from behind the small silhouette of the man standing in a crooked street: a gigantic black wave of ink as high as a cathedral rises over the leaning houses and is about to swallow the town, foam like white scratches, terrifying scale.",
+   "refs": [
+    "ref_homme"
+   ],
+   "graine": 17,
+   "taille": [
+    576,
+    1024
+   ]
+  },
+  "p08": {
+   "texte": "Epic high wide shot: the colossal creature stands knee-deep in a black flood over the drowned gothic town, arms spread, hundreds of taut crimson red threads fan out from its long fingers, each thread lifting a tiny person in a nightshirt out of a window into the air to safety.",
+   "refs": [
+    "ref_creature"
+   ],
+   "graine": 18,
+   "taille": [
+    576,
+    1024
+   ]
+  },
+  "p09": {
+   "texte": "On a rooftop above rising black water, the man leans back with all his strength and pulls a taut crimson red thread with both hands, the thread goes down into the black water, behind him the huge white face of the creature leans close and pulls with him with two giant fingers.",
+   "refs": [
+    "ref_homme",
+    "ref_creature"
+   ],
+   "graine": 19,
+   "taille": [
+    576,
+    1024
+   ]
+  },
+  "p10": {
+   "texte": "Close shot, tender: the man kneels on a rooftop hugging a small wet boy against him, both with huge round white eyes, a crimson red thread joins the boy's finger to the man's finger, behind them the giant creature's bony finger gently ties the knot, faint amber dawn light.",
+   "refs": [
+    "ref_homme",
+    "ref_enfant"
+   ],
+   "graine": 20,
+   "taille": [
+    576,
+    1024
+   ]
+  }
+ }
+}

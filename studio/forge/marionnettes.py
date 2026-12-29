@@ -78,7 +78,7 @@ class Tube:
 
 class Visage:
     """Yeux ronds mobiles, paupières, sourcils et bouche, sur un pivot de tête."""
-    def __init__(s, tete, peau, poil, r=.062, x=.205, ecart=.098, z=.02, iris=(.10, .05, .02), sourcil=.013, bouche=(.235, -.125)):
+    def __init__(s, tete, peau, poil, r=.062, x=.205, ecart=.098, z=.02, iris=(.10, .05, .02), sourcil=.013, bouche=(.219, -.125)):
         s.t, s.r, s.pos, s.b = tete, r, [], bouche; blanc = simple("blanc_oeil", (.86, .84, .78), Roughness=.12, Coat_Weight=.6); noir = simple("pupille", (.004, .003, .004), Roughness=.05); ir = simple("iris" + str(iris), iris, Roughness=.1, Coat_Weight=1.0); s.pup, s.paup, s.sour = [], [], []
         for k in (-1, 1):
             p = np.array([x, k * ecart, z]); s.pos.append(p); sphere(r, blanc, p, parent=tete); q = pivot("regard", p, tete); sphere(r * .52, ir, (r * .80, 0, 0), (.42, 1, 1), q); sphere(r * .30, noir, (r * .97, 0, 0), (.32, 1, 1), q); s.pup.append(q); P = []
@@ -91,7 +91,7 @@ class Visage:
         for i, k in enumerate((-1, 1)):
             s.pup[i].rotation_euler = (0, -regard[1], regard[0]); s.paup[i][0].rotation_euler = (0, lerp(1.25, -.62, ouvert), 0); s.paup[i][1].rotation_euler = (math.pi, -lerp(1.30, -.62, 1 - bas) if bas else .55, 0); p = s.pos[i]; h = s.r * 1.55 + .035 * haut; X = p[0] + s.r * .62
             s.sour[i].arc((X, p[1] - k * .050, p[2] + h + .038 * sourcil), (X - .035, p[1] + k * .058, p[2] + h - .030 * sourcil), (.012, 0, .014))
-        x, z = s.b; s.levre.arc((x - .018, -large, z + .030 * sourire), (x - .018, large, z + .030 * sourire), (.018, 0, -.034 * sourire)); o = bouche > .03; s.levre.o.hide_render = o; s.trou.hide_render = not o; s.dent.hide_render = bouche < .35; s.trou.location = (x - .012, 0, z - .01); s.trou.scale = (.45, (large / .05) * (1 - .25 * bouche), .15 + 1.0 * bouche); s.dent.location = (x + .001, 0, z + .030 * bouche); s.dent.scale = (.42, large / .052, .26)
+        x, z = s.b; s.levre.arc((x - .006, -large, z + .030 * sourire), (x - .006, large, z + .030 * sourire), (.012, 0, -.034 * sourire)); o = bouche > .03; s.levre.o.hide_render = o; s.trou.hide_render = not o; s.dent.hide_render = bouche < .35; s.trou.location = (x - .012, 0, z - .01); s.trou.scale = (.34, (large / .05) * (1 - .25 * bouche), .15 + 1.0 * bouche); s.dent.location = (x - .006, 0, z + .030 * bouche); s.dent.scale = (.42, large / .052, .26)
 
 
 lerp = lambda a, b, u: a + (b - a) * u
@@ -135,11 +135,11 @@ class Mamie:
         s.T = pivot("tete", (.085, 0, .375), s.B); s.C = pivot("crane", (.03, 0, .165), s.T)
         def tt(P): q = C.union([C.boule(P, (0, 0, .015), (.195, .195, .205)), C.boule(P, (.075, .085, -.075), (.100, .100, .080)), C.boule(P, (.075, -.085, -.075), (.100, .100, .080)), C.boule(P, (.085, 0, -.165), (.095, .090, .060))], .06); return q + .0045 * np.sin(P[:, 2] * 150 + 2 * np.cos(P[:, 1] * 14)) * np.clip((P[:, 2] - .085) * 30, 0, 1) * (P[:, 0] > .05) + .005 * np.sin(np.abs(P[:, 1]) * 130 + P[:, 2] * 40) * np.clip((np.abs(P[:, 1]) - .10) * 30, 0, 1) * (P[:, 0] > .03)
         sculpte("tete", tt, (-.26, -.26, -.27), (.26, .26, .27), .0085, peau, s.C); sculpte("nez", lambda P: C.union([C.cone(P, (.17, 0, .035), (.235, 0, -.045), .018, .030), C.boule(P, (.232, 0, -.052), (.036, .040, .032))], .02), (.12, -.07, -.12), (.30, .07, .08), .006, peau, s.C)
-        s.V = Visage(s.C, peau, laine, .043, .168, .076, .012, (.06, .16, .20), .010, (.198, -.122)); metal = simple("monture", (.62, .42, .16), Metallic=1.0, Roughness=.25)
+        s.V = Visage(s.C, peau, laine, .043, .168, .076, .012, (.06, .16, .20), .010, (.190, -.122)); metal = simple("monture", (.62, .42, .16), Metallic=1.0, Roughness=.25)
         for k in (-1, 1): tore(.062, .0052, metal, (.222, k * .076, .006), (0, math.pi / 2, 0), s.C); Tube("branche", .004, metal, 4, s.C).trace([(.222, k * .138, .012), (.15, k * .185, .02), (.06, k * .200, .02), (-.02, k * .200, .0)])
         Tube("pont", .0045, metal, 5, s.C, 1).arc((.222, -.016, .012), (.222, .016, .012), (.006, 0, .012)); r = np.random.default_rng(8); u = np.linspace(0, 1, 9); L = []
-        for i in range(620):
-            w = r.uniform(-2.0, 2.0) if i < 480 else r.uniform(-.35, .35); el = min(.42, .55 - .30 * abs(w)); a0 = np.array([math.cos(w), math.sin(w), 0]) * math.cos(el) + [0, 0, math.sin(el)]; a1 = np.array([-.30, .18 * math.sin(w), .94]); k = 1.045 + .06 * r.random(); L.append(np.array([(lambda d: d / np.linalg.norm(d) * [.195, .197, .205] * (k + .05 * math.sin(v * 3.14)) + [0, 0, .015])(a0 * (1 - v) + a1 * v + np.array([0, 0, .25]) * v * (1 - v)) for v in u]))
+        for i in range(900):
+            w = r.uniform(-2.0, 2.0) if i < 480 else r.uniform(-.35, .35) if i < 620 else r.uniform(1.8, 4.48); el = min(.42, .55 - .30 * abs(w)) if i < 620 else -.45; a0 = np.array([math.cos(w), math.sin(w), 0]) * math.cos(el) + [0, 0, math.sin(el)]; a1 = np.array([-.30, .18 * math.sin(w), .94]); k = 1.045 + .06 * r.random(); L.append(np.array([(lambda d: d / np.linalg.norm(d) * [.195, .197, .205] * (k + .05 * math.sin(v * 3.14)) + [0, 0, .015])(a0 * (1 - v) + a1 * v + np.array([0, 0, .25]) * v * (1 - v)) for v in u]))
         S.meches("chignon", L, .0072, laine).parent = s.C; cyl(.088, .22, toile, (-.035, 0, .315), (0, -.10, 0), s.C, .074, 40, .012); tore(.093, .012, toile, (-.024, 0, .212), (0, -.10, 0), s.C)
         for q in range(9): tore(.0125, .0035, toile, (-.024 + .098 * math.cos(q * .698), .098 * math.sin(q * .698), .235), (0, math.pi / 2, q * .698), s.C)
         for k in (-1, 1): t = Tube("ruban", .012, toile, 10, s.C, 1); t.trace([(-.08 - .02 * v, k * (.075 + .05 * v), .22 - .42 * v) for v in np.linspace(0, 1, 10)])

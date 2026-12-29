@@ -1,0 +1,23 @@
+{
+ "conte": {
+  "style": "dark folk ambient, solo viola da gamba, low bowed drones, distant frame drum, ancient Occitan mood, sparse, mysterious, cinematic, no vocals",
+  "duree": 60,
+  "bpm": 60,
+  "ton": "D minor",
+  "graine": 71
+ },
+ "monte": {
+  "style": "slow dread build, deep sub bass pulses, bowed metal, dissonant string clusters rising, breathing textures, cinematic horror, no vocals",
+  "duree": 45,
+  "bpm": 70,
+  "ton": "D minor",
+  "graine": 72
+ },
+ "noyade": {
+  "style": "submerged requiem, low male choir hum, muffled strings, vast underwater reverb, tragic, very slow, cinematic",
+  "duree": 45,
+  "bpm": 50,
+  "ton": "D minor",
+  "graine": 73
+ }
+}

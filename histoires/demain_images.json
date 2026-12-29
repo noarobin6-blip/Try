@@ -121,6 +121,33 @@
     1024
    ],
    "graine": 112
+  },
+  "r01": {
+   "texte": "Wide interior shot, front view, tiny attic bedroom at night, empty of people: in the centre a very large open square window showing only a stormy moonlit sky with pale clouds, wooden frame; below the window a big old wooden bed with a big pillow on the left and a patched blanket, a small wooden stool at the foot of the bed on the right, one lit candle on a small bedside table on the left. Sloped beams. Colours: warm amber candlelight on soot-black shadows. ",
+   "taille": [
+    576,
+    1024
+   ],
+   "graine": 201
+  },
+  "r02": {
+   "texte": "Three-quarter back view from behind, low angle: the small boy of the reference image (big round paper-white head, perfectly round white eyes with tiny black dot pupils, short black hair, striped dark pyjamas, thick black scarf covering his mouth) sits on a small stool seen from the back, small in the lower part of the frame, looking up at a very large open window that fills the upper two thirds of the image and shows only a stormy moonlit sky with pale clouds. Dark attic, candle glow on the edges.",
+   "refs": [
+    "e"
+   ],
+   "taille": [
+    576,
+    1024
+   ],
+   "graine": 202
+  },
+  "r03": {
+   "texte": "Night bed scene seen from above at an angle: a very old thin grandfather with a long bone-white wrinkled face, huge white moustache and beard hiding his mouth, a drooping nightcap and closed eyes sleeps deeply under a patched blanket, both hands on the blanket, a crimson red thread tied around his index finger lies on the blanket. Colours: warm amber candlelight on soot-black shadows. ",
+   "taille": [
+    576,
+    1024
+   ],
+   "graine": 203
   }
  }
 }

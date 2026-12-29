@@ -62,3 +62,5 @@ On ne reprend ni le tireur, ni la balle, ni le baiser.
 6. Humour noir, puis tendresse.
 Yeux ronds à petite pupille et bouches cachées : on anime le regard par code, au dessin près, et aucune bouche à synchroniser.
 Film 1 : « Demain » (`histoires/demain.json`). « Le fil » est abandonné ; son vol au-dessus des toits est réutilisé.
+
+**Référence du trait (30/12/2026)** : `d09` de « Demain » (le Petit au doigt levé) et `d10` (le Passeur). Visages griffés, couleur os, murs sales. Jamais de joues roses, de contour propre ni d'aplat lisse : la personne propriétaire l'a remarqué tout de suite.

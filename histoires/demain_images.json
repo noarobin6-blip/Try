@@ -25,15 +25,16 @@
    "graine": 102
   },
   "d04": {
-   "texte": "Medium close-up, front view, centred, looking straight at the camera and slightly up: the small boy of the reference image (big round paper-white head, huge perfectly round white eyes with tiny black dot pupils, short black hair, striped dark pyjamas, thick black scarf covering his mouth and chin completely) sits with crossed arms, completely unimpressed and calm, straight flat eyebrows. A candle beside him, dark attic wall behind. Colours: warm amber candlelight on soot-black shadows. ",
+   "texte": "The same boy as in the reference image (scratched bone-white round face, perfectly round white eyes with tiny black dot pupils, messy black hair, thick black scarf over his mouth, hatched striped pyjamas) sits cross-legged on the floor with his arms crossed, front view, centred, looking straight ahead, bored and unimpressed, both hands tucked in his arms, a dripping candle on the floor at the right. Dark dirty attic. Exactly the same drawing style as the reference image: rough scratched pen lines all over the bone-white face, dirty stained wall, heavy black hatching, no pink cheeks, no clean cartoon look. Colours: dim amber candlelight on soot-black shadows. ",
    "refs": [
-    "e"
+    "d09"
    ],
+   "nu": 1,
    "taille": [
     576,
     1024
    ],
-   "graine": 103
+   "graine": 311
   },
   "d05": {
    "texte": "Close-up seen from inside a dark room through an open wooden window frame: the enormous face of the gigantic creature of the reference image (tilted plank-shaped pale wooden face, two perfectly round white eyes with tiny black dot pupils, no mouth, body of ragged black ink) fills the whole window, front view, centred, eyes looking down at us, black ragged ink strands blowing in the wind around it, moonlit clouds behind. Colours: cold petrol-blue moonlight and soot black, dirty bone white. ",
@@ -131,9 +132,9 @@
    "graine": 201
   },
   "r02": {
-   "texte": "Three-quarter back view from behind, low angle: the small boy of the reference image (big round paper-white head, perfectly round white eyes with tiny black dot pupils, short black hair, striped dark pyjamas, thick black scarf covering his mouth) sits on a small stool seen from the back, small in the lower part of the frame, looking up at a very large open window that fills the upper two thirds of the image and shows only a stormy moonlit sky with pale clouds. Dark attic, candle glow on the edges.",
+   "texte": "Three-quarter back view from behind, low angle: the boy of the reference image sits on a small stool seen from the back, small in the lower part of the frame, looking up at a very large open window that fills the upper two thirds of the image and shows only a stormy moonlit sky with pale clouds. Dark attic, candle glow on the edges.",
    "refs": [
-    "e"
+    "d09"
    ],
    "taille": [
     576,

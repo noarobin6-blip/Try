@@ -73,3 +73,11 @@ La personne propriétaire veut des visuels plus spectaculaires, moins kitsch, pl
 ## Moteur 3D « forge » (29/12/2026, demandé : « un moteur beaucoup plus puissant »)
 `studio/forge/chair.py` sculpte cheval et enfants par champs de distance (maillage recalculé à chaque pose, dos extensible) ; `scene.py` : Blender/Cycles, brume en volume, eau, lune, crins, robe ; `nuage.py` : rendu sur carte graphique gratuite Kaggle (30 h par semaine). Ici, sur processeur : 25 à 45 s par image en petite taille, donc aperçus seulement.
 Reste à faire : lire la mesure `forge-mesure`, porter les plans de « Lou Drapé » (caméras, animation), rendre par morceaux. Gros plans du cheval : rester à contre-jour, sinon effet argile.
+
+## La ville d'Ys (29/12/2026) : décors 3D + effets d'animé
+- **Décors** : `studio/forge/ys.py` (mer, digue, cité, vague, Paris) et `cheval_seq.py galop` (roi et Dahut). Brouillard calculé dans les matières au lieu d'un volume : 10 à 40 s par image sur processeur. 322 images, environ 1 h à trois processus. À réutiliser : la mer (`mer`), la vague (`Vague`), la ville (`cite`).
+- **Film** : `film_ys.js`, `son_ys.py`, `papier.js` (carte et question communes à la série).
+- **Sources** : Sébillot, *Le Folk-lore de France*, t. II (Moreau : la clé au cou du roi ; Cambry : « secoue le diable qui te suit en croupe » ; Souvestre : le masque qui étrangle, la baie qui reflète les étoiles). Dicton : Brizeux, *Sagesse de Bretagne*, 1874 : « Quand des eaux sortira Ker-Is, Dans les eaux entrera Paris. »
+- **Inventé par nous** : le visiteur qui « porte déjà » son masque, « papa », et le souvenir d'enfance.
+- **Prononciation** : éviter « la mer » près de « père » et « fille », on entend « la mère ».
+

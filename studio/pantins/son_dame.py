@@ -8,8 +8,8 @@ from bruits import *
 from faster_whisper import WhisperModel
 A.VITESSE.update(conteur=1.21, papa=1.12, dame=.97); A.SERRE = "silenceremove=stop_periods=-1:stop_duration=0.30:stop_silence=0.24:stop_threshold=-40dB,"; dossier = R / sys.argv[1]
 h = json.loads((R / "histoires/dame.json").read_text())["scenes"]
-m_ = lambda r: r + 3 * (r >= 19) # anciennes répliques -> nouvelles
-PAUSE = {m_(k): v for k, v in {0: .30, 1: .45, 2: .20, 3: .15, 4: .50, 5: .35, 6: .25, 7: .50, 8: .45, 9: .60, 10: .55, 11: .45, 12: .45, 13: .12, 14: .50, 15: 2.1, 16: .80, 17: .40, 18: .70, 19: .65, 20: .85, 21: .35, 22: 1.9}.items()} | {19: .25, 20: .55, 21: .70}
+m_ = lambda r: r + (r >= 2) + 3 * (r >= 19) # anciennes répliques -> nouvelles
+PAUSE = {m_(k): v for k, v in {0: .30, 1: .45, 2: .20, 3: .15, 4: .50, 5: .35, 6: .25, 7: .50, 8: .45, 9: .60, 10: .55, 11: .45, 12: .45, 13: .12, 14: .50, 15: 2.1, 16: .80, 17: .40, 18: .70, 19: .65, 20: .85, 21: .35, 22: 1.1}.items()} | {2: .30, 20: .25, 21: .55, 22: .70, 27: 1.0}
 def etaler(inst, w, fin):
     i = 0
     while i < len(inst):
@@ -20,7 +20,7 @@ def etaler(inst, w, fin):
     return inst
 m = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=4); t, D, F, mots, voix, faibles = .9, [], [], [], [], []
 for i, s in enumerate(h):
-    x, inst, accord, ent = A.replique(m, s); w = A.decoupe(s["texte"]); D.append(t); voix.append(x); F.append(t + x.size / SR); k = 0; inst = etaler([min(v, x.size / SR) for v in inst], w, x.size / SR)
+    n0 = A.VITESSE["conteur"]; A.VITESSE["conteur"] = .98 if s.get("calme") else n0; x, inst, accord, ent = A.replique(m, s); A.VITESSE["conteur"] = n0; w = A.decoupe(s["texte"]); D.append(t); voix.append(x); F.append(t + x.size / SR); k = 0; inst = etaler([min(v, x.size / SR) for v in inst], w, x.size / SR)
     if accord < .8: faibles.append((i, round(accord, 2), ent))
     while k < len(w):
         j = k + 1
@@ -35,7 +35,7 @@ env = [round(float(np.sqrt((V[int(k / 30 * SR): int(k / 30 * SR) + SR // 20] ** 
 (ICI / "temps_dame.json").write_text(json.dumps({"t": D, "fin": fin, "mots": mots, "env": env}, ensure_ascii=False))
 C = json.loads(subprocess.run(["node", "film_dame.js", "coupes"], cwd=ICI, capture_output=True, text=True, check=True).stdout); P = {}
 for x in C: P.setdefault(x["r"], []).append((x["d"], x["f"]))
-print(len(C), "plans,", round(fin / len(C), 2), "s par plan"); N = P; P = {r: N[m_(r)] for r in range(23)}; D0, F0 = D, F; F = [F0[m_(r)] for r in range(23)]; d = lambda r, k=0: P[r][k][0]; f = lambda r, k=0: P[r][k][1]; e = lambda r, k=0: N[r - 1][k][0]
+print(len(C), "plans,", round(fin / len(C), 2), "s par plan"); N = P; P = {r: N[m_(r)] for r in range(23)}; D0, F0 = D, F; F = [F0[m_(r)] for r in range(23)]; d = lambda r, k=0: P[r][k][0]; f = lambda r, k=0: P[r][k][1]; e = lambda r, k=0: N[r][k][0]
 def poser(x, q, v=1.0, pan=0.0):
     i = int(max(0, q) * SR); x = np.asarray(x)[: max(0, n - i)]; E[0, i:i + len(x)] += v * x * np.sqrt((1 - pan) / 2) * 1.41; E[1, i:i + len(x)] += v * x * np.sqrt((1 + pan) / 2) * 1.41
 def fondu(x, a=.25): k = min(int(a * SR), x.size // 3); x = x.copy(); x[:k] *= np.linspace(0, 1, k); x[-k:] *= np.linspace(1, 0, k); return x
@@ -67,6 +67,9 @@ poser(tonnerre(2.2), d(1) + .35, .45, -.5); poser(claque(), d(1) + .35, .25, -.5
 poser(vent(d(17) - d(16) + .6, .3), d(16), .30); [poser(poc(180 - 12 * k), d(16) + .3 + k * .28, .10 * .85 ** k, .3) for k in range(8)]; poser(tonnerre(3), d(16, 1) + .4, .7)
 poser(boum, d(18) + .25, .5); [poser(goutte(), q, .12, .5) for q in np.arange(d(18) + .5, d(20), .52) if not e(20) - .2 < q < d(19)]; poser(clic(), d(19, 1) + .25, .22); poser(coeur, d(20), 1.0)
 a22 = d(22, 1) + (f(22, 1) - d(22, 1)) * .56; poser(souffle(.6), a22 - .6, .10, .5); poser(clic(), a22, .75); poser(coup(120), a22, .22); poser(tonnerre(2.5), a22 + .15, .25)
+def ding(a=880, b=1320): q = temps(.55); return (np.sin(2 * np.pi * a * q) * np.exp(-q * 9) + np.where(q > .11, np.sin(2 * np.pi * b * (q - .11)) * np.exp(-np.maximum(0, q - .11) * 8), 0)) * np.minimum(1, q * 200)
+e_, z_ = e(2), e(27)
+poser(cloche(196), e_, .12); poser(cloche(294), e_ + .06, .06); poser(souffle(.7), e_ - .1, .22); poser(ding(784, 1175), e_ + .25, .08); poser(cloche(147), z_, .12); [poser(ding(660 + 55 * (k % 6), 990), z_ + .15 + k * .09, .035, .6 - .06 * k) for k in range(18)]
 def morceau(nom, a, b, v, depart=0.0, entree=.5, sortie=.4):
     x = A.lire(dossier / f"musique/{nom}.wav").astype(np.float64); x *= .17 / (np.sqrt((x ** 2).mean()) + 1e-9); k = int((b - a) * SR); y = np.take(x, np.arange(int(depart * SR), int(depart * SR) + k), mode="wrap") * v
     e, s = int(entree * SR), int(sortie * SR); y[:e] *= np.linspace(0, 1, e); y[-s:] *= np.linspace(1, 0, s); i = int(a * SR); y = y[: n - i]; MU[i:i + len(y)] += y

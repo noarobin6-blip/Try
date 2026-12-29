@@ -1,10 +1,15 @@
 {
  "titre": "La lavandière de la nuit",
- "legende": "Range tout avant de dormir. Vraiment tout. 🧦 #bretagne #legende #histoire #humour #frisson",
+ "legende": "Une vraie légende bretonne. Et chez toi, c'est quoi la légende ? Dis-moi ta région 👇 #legendesdefrance #bretagne #legende #histoire #humour",
  "scenes": [
   {
    "voix": "conteur",
    "texte": "Derrière cette porte, il y a une dame. Si elle entre... elle m'essore."
+  },
+  {
+   "voix": "conteur",
+   "texte": "C'est une vraie légende bretonne.",
+   "calme": 1
   },
   {
    "voix": "conteur",
@@ -117,6 +122,11 @@
   {
    "voix": "maison",
    "texte": "Bien sûr."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Et chez toi... c'est quoi, la légende ?",
+   "calme": 1
   }
  ]
 }

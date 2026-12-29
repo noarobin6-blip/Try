@@ -1,6 +1,6 @@
 {
  "titre": "La Dame blanche",
- "legende": "La nuit, si une dame en blanc fait du stop… arrête-toi. Regarde bien la fin 🌧️ #dameblanche #legende #histoire #frisson #animation",
+ "legende": "Une vraie légende française. Et chez toi, c'est quoi la légende ? Dis-moi ta région 👇 #legendesdefrance #dameblanche #legende #histoire #frisson",
  "scenes": [
   {
    "voix": "conteur",
@@ -9,6 +9,11 @@
   {
    "voix": "conteur",
    "texte": "Ceux qui ne s'arrêtent pas... n'arrivent jamais."
+  },
+  {
+   "voix": "conteur",
+   "texte": "C'est une vraie légende française.",
+   "calme": 1
   },
   {
    "voix": "conteur",
@@ -105,6 +110,11 @@
   {
    "voix": "conteur",
    "texte": "Et mets ta ceinture. Sinon, c'est elle qui le fait."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Et chez toi... c'est quoi, la légende ?",
+   "calme": 1
   }
  ]
 }

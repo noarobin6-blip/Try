@@ -1,6 +1,6 @@
 // « La lavandière de la nuit » d'après Le Braz (La Légende de la mort, CIV) : les objets de la maison répondent.
 const fs = require("fs"), { spawn } = require("child_process");
-const M = require("./moteur.js"), D = require("./decors.js"), { perso } = require("./persos.js");
+const M = require("./moteur.js"), D = require("./decors.js"), { perso } = require("./persos.js"), CARTE = require("./carte.js");
 const { W, H, IPS, hasard, lerp, doux, elan, borne, forme, poly, rond, membre, halo, degrade } = M;
 const T = JSON.parse(fs.readFileSync(process.env.TEMPS || "temps_lavandiere.json"));
 const toile = M.createCanvas(W * M.R, H * M.R), toile2 = M.createCanvas(W * M.R, H * M.R); let c = toile.getContext("2d");
@@ -117,6 +117,7 @@ const S = [
   [[0.45, (t, u) => salle(t, -90, 960, lerp(2.3, 2.7, u), () => lit(t, { mam: 0, haut: 0, P: { x: -110, oeil: u > 0.4 ? "peur" : "ferme", bouche: "plat", tremble: 0, regard: [1, 0] } }), { feu: 0.2, trous: [[-90, 960, 300, 0.9]] })], [0.55, (t, u) => perron(t, lerp(760, 740, u), 1130, lerp(1.6, 1.85, u), () => { laveuse({ x: 850, y: 1440 + Math.abs(Math.sin(t * 13)) * -9, e: 0.9, t, dir: -1, vent: 1, folle: 0.4, parle: 0.4 + 0.6 * Math.abs(Math.sin(t * 13)), regard: [0, 0], penche: -0.08, d: [140, -270] }); doudou(730, 1215, 0.45, t, 0, Math.sin(t * 13) * 0.12); }, { lum: 0.05 })]],
   O[28], O[29],
 ];
+S.splice(1, 0, [[1, (t, u) => CARTE.signature(c, t, u, { zone: "bretagne", titre: "BRETAGNE", sous: "conte recueilli à Plougastel, 1890" })]]); S.push([[1, (t, u) => CARTE.question(c, t, u)]]);
 
 // ---------- lecture
 const plans = []; S.forEach((liste, i) => { const d0 = i ? T.t[i] : 0, d1 = T.t[i + 1] ?? T.fin, tot = liste.reduce((a, x) => a + x[0], 0); let q = d0; for (const [part, g] of liste) { const f = q + ((d1 - d0) * part) / tot; plans.push({ d: q, f, r: i, g }); q = f; } });

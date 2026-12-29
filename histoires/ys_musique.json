@@ -1,0 +1,30 @@
+{
+ "ville": {
+  "style": "mysterious celtic dark score, low harp, distant female wordless choir, deep sea drone, slow, majestic, cinematic",
+  "duree": 50,
+  "bpm": 66,
+  "ton": "E minor",
+  "graine": 81
+ },
+ "bal": {
+  "style": "sinister masquerade waltz, hurdy-gurdy, plucked strings, whispering percussion, seductive and dangerous, baroque dark, cinematic",
+  "duree": 45,
+  "bpm": 108,
+  "ton": "E minor",
+  "graine": 82
+ },
+ "deluge": {
+  "style": "epic anime battle score, massive taiko drums, full orchestra, soaring strings, choir shouting, relentless chase, heroic and tragic, huge climax",
+  "duree": 50,
+  "bpm": 150,
+  "ton": "E minor",
+  "graine": 83
+ },
+ "baie": {
+  "style": "heartbreaking solo cello and piano, quiet, vast empty reverb, starlight, grief, slow, film ending",
+  "duree": 50,
+  "bpm": 56,
+  "ton": "E minor",
+  "graine": 84
+ }
+}

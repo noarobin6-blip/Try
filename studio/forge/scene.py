@@ -30,7 +30,7 @@ def crins(R, ext, t, m, graine=3, vent=.12):
         v = g.random(); a = (T + [-.05, 0, .085]) * (1 - v) ** 2 + 2 * v * (1 - v) * (N + [-.17, 0, .10]) + v * v * G; l = g.uniform(.34, .62); s = g.choice([-1, -1, 1]) * g.uniform(.08, .20); w = np.sin(t * 2 + v * 5 + g.random()) * vent
         L.append(np.c_[a[0] - u * (.10 + vent) - u ** 2 * w, a[1] + s * np.sin(u * 1.7) + g.normal(0, .008), a[2] + .03 * np.sin(u * 3) - l * u ** 1.5])
     for i in range(320): v = g.random(); s = g.uniform(-.055, .055); l = g.uniform(.14, .30); L.append(np.c_[T[0] - .04 + u * (.12 + .05 * v), T[1] + s * (1 + u * .8), T[2] + .095 + .03 * np.sin(u * 3) - l * u ** 1.4])
-    for i in range(900): s = g.normal(0, .035); l = g.uniform(.75, 1.15); w = np.sin(t * 2 + g.random()) * vent; L.append(np.c_[-1.36 - ext - .20 * np.sin(u * 2.2) - u * w - g.random() * .05 * u, s * (1 + 2.2 * u), 1.36 - .02 * g.random() - l * u ** 1.25])
+    for i in range(900): s = g.normal(0, .035); l = g.uniform(.75, 1.15); w = np.sin(t * 2 + g.random()) * vent; fl = max(0, vent - .15) * 2.6; L.append(np.c_[-1.36 - ext - .20 * np.sin(u * 2.2) - u * w * (1 - .6 * fl) - g.random() * .05 * u - fl * l * u, s * (1 + 2.2 * u), 1.36 - .02 * g.random() - l * (1 - .85 * min(1, fl)) * u ** 1.25 + .07 * fl * np.sin(6 * u - 2 * t * 2 + s * 9) * u])
     return meches("crins", L, .0028, m)
 
 def camera(pos, cible, foc=50, ouv=None):

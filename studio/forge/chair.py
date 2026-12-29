@@ -44,10 +44,11 @@ def genou(a, b, l0, l1, sens):
     a, b = np.array(a, float), np.array(b, float); d = b - a; L = min(np.linalg.norm(d), (l0 + l1) * .999); u = d / np.linalg.norm(d); x = (l0 ** 2 - l1 ** 2 + L * L) / (2 * L); h = np.sqrt(max(0, l0 ** 2 - x * x)); n = np.array([-u[2], 0, u[0]]) * sens; return a + u * x + n * h
 
 
-def cheval(m=None, ext=0.0, baisse=0.0, foulee=.46, tour=0.0):
+def cheval(m=None, ext=0.0, baisse=0.0, foulee=.46, tour=0.0, galop=False):
     """Renvoie (f, boîte, repères). ext allonge le dos ; m est la phase du pas."""
     e = ext; R = {}
     pattes = [(0.30, .15, 0.00, 0), (0.30, -.15, .50, 0), (-1.00 - e, .16, .72, 1), (-1.00 - e, -.16, .22, 1)]
+    if galop: pattes = [(.30, .15, .52, 0), (.30, -.15, .64, 0), (-1.0, .16, .0, 1), (-1.0, -.16, .13, 1)]
     q = int(round(e / 1.7))
     for i in range(1, q + 1):
         x = .30 - i * (1.30 + e) / (q + 1); pattes += [(x, .16, .31 * i, i % 2), (x, -.16, .31 * i + .5, i % 2)]
@@ -70,6 +71,7 @@ def cheval(m=None, ext=0.0, baisse=0.0, foulee=.46, tour=0.0):
         d = union([d, tete], .05)
         for x, y, ph, ar in pattes:
             if m is None: dx, dz = ((-.05 if y < 0 else .20) if ar else (.03 if y < 0 else -.17)), 0  # à l'arrêt, pattes décalées
+            elif galop: k_ = 2 * np.pi * (m + ph); dx, dz = .62 * np.cos(k_) + (.10 if not ar else -.06), max(0, .30 * np.sin(k_) + .10)
             else: dx, dz = appui(m + ph, foulee, .17)
             if ar: H = np.array([x, y, 1.02]); pied = np.array([x - .10 + dx, y, .13 + dz]); g = np.array([x + .13 + dx * .25, y * 1.05, .80 + dz * .25]); j = genou(g, pied, .345, .395, 1); L = [cone(P, H, g, .20, .125, .75), cone(P, g, j, .118, .052, .8), boule(P, j + [-.03, 0, .02], (.045, .034, .055)), cone(P, j, pied, .042, .034, .8), boule(P, pied, (.043, .038, .045)), cone(P, pied, pied + [.055, 0, -.085], .034, .036)]
             else: H = np.array([x, y, 1.02]); pied = np.array([x + .01 + dx, y, .13 + dz]); j = genou(H, pied, .50, .42, 1); L = [cone(P, H, j, .125, .054, .8), boule(P, j + [.012, 0, 0], (.052, .046, .062)), cone(P, j, pied, .040, .034, .8), boule(P, pied, (.043, .038, .045)), cone(P, pied, pied + [.055, 0, -.085], .034, .036)]

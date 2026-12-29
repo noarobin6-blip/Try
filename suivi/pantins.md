@@ -62,3 +62,10 @@ Réutilisables dans `film_lavandiere.js` : `laveuse`, objets à visage (`trepied
 ## « Lou Drapé » (Camargue, 29/12/2026) : l'épisode qui fait peur
 Source lue : Collin de Plancy, *Dictionnaire infernal* (éd. 1818 et suivantes, archive.org `bub_gb_DotbAAAAQAAJ`), article « Drapé » : cheval fabuleux d'Aigues-Mortes qui ramasse les enfants égarés, croupe qui s'allonge « jusqu'à contenir cinquante et cent enfants, qu'il emporte on ne sait où ». D'après Wikipédia (sources secondaires, non lues directement) : blancheur, promenade nocturne autour des remparts, comptine « Toi ou moi ? », dernier enfant monté qui peut sauver les autres. Inventé : les quatre enfants, l'étang, le narrateur qui n'a pas sauté.
 Réutilisables dans `film_drape.js` : `cheval` (n places), `face`, `gosse` (enfants d'autrefois ou fantômes), `remparts`, `etang`. Ne jamais lancer deux synthèses de voix à la fois : 8 Go chacune, mémoire saturée.
+
+## Direction « conte pour adultes » (demandée le 29/12/2026 pour « Lou Drapé »)
+La personne propriétaire veut des visuels plus spectaculaires, moins kitsch, plus adultes, et un récit de conteur. Réponse : `studio/pantins/ombres.js` (silhouettes à contre-jour, volumes, brume texturée, reflets, lanterne) et `film_drape2.js`.
+- Pas de visages dessinés, pas de gros yeux ni de bouches : profils, mains, nuques, lumière. Palette presque monochrome, une seule couleur chaude (la lanterne).
+- Récit à la troisième personne, phrases courtes, imparfait puis passé composé, voix du conteur à vitesse normale. Montrer la source (page de 1818).
+- Sous-titres en caractères à empattement, carte et question finale sur parchemin.
+- Rendu : `NETTETE=1.5`, 8 morceaux, 4 à la fois.

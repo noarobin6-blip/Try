@@ -52,3 +52,9 @@ Réutilisables dans `film_lavandiere.js` : `laveuse`, objets à visage (`trepied
 - **Plus de fiche de présentation de la créature** : elle casse l'élan. (Annule ce point dans la structure relevée plus haut.)
 - **Aucun moment de mou.** Chaque réplique doit apporter un danger, une question ou un rire ; sinon on la supprime. Pas de mise en place : on commence au milieu du danger, on explique après, en deux répliques au plus.
 - Dire l'enjeu dans la première phrase (« si elle entre, elle m'essore »). Une aggravation toutes les 5 à 8 secondes. Fausse victoire, puis rechute. L'objet de la chute est montré juste avant de servir. Finir sur l'action, sans morale.
+
+## Série « Légendes de France » (demandée le 29/12/2026 pour créer une tendance)
+- Une région, une vraie légende. Accroche d'abord ; puis, en 2 s environ, la carte s'allume sur la région et le conteur calme dit « C'est une vraie légende bretonne » (`CARTE.signature`, réplique marquée `"calme": 1`). Fin : « Et chez toi... c'est quoi, la légende ? » (`CARTE.question`).
+- Mot-dièse commun : `#legendesdefrance`. Les régions citées en commentaire donnent les épisodes suivants (« tu as dit Alsace… »).
+- N'écrire « vraie légende » que si la source a été lue ; ajouter une zone dans `ZONES` pour chaque nouvelle région.
+- Faits : La Dame blanche (partout), La lavandière (Bretagne). À relier à la série : L'Ankou (Bretagne), la Bête du Gévaudan (Lozère).

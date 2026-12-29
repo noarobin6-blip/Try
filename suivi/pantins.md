@@ -88,3 +88,6 @@ La personne propriétaire n'aime pas le style de « La ville d'Ys » (silhouette
 - **Règle de suspense** : un compte à rebours visible (trois marches, deux, une, la porte), un indice à chaque étape (flaques, eau salée, souffle lourd) que la révélation explique tous. Une blague au milieu de la peur (le chat). Pas de carte ni de question finale : la dernière image est la chute.
 - **Source lue** : Le Braz, *La Légende de la mort*, « Il ne faut point trop pleurer l'Anaon », LXXXVI « La jeune fille de Coray », conté par Marie Hostiou, Quimper, 1889. Authentique : la morte revient la nuit, courbée sous un puis deux seaux remplis des larmes de sa fille. Inventé : l'enfant, l'escalier, le chat, le gâteau, le droit de pleurer (la morte du conte interdit les larmes).
 
+
+### Histoires en plusieurs parties (accord de la personne propriétaire, 29/12/2026)
+Autorisées quand l'histoire le demande, jamais pour étirer. Règles : 60 à 80 s par partie ; chaque partie a sa propre accroche et une vraie réponse à la question posée au début ; coupure sur une révélation qui ouvre une question plus grande, pas au milieu d'un geste ; la partie suivante se comprend sans la précédente (rappel d'une phrase au plus) ; toutes les parties sont prêtes avant de publier la première. « La douzième marche » reste en une seule partie : la peur et l'émotion doivent se suivre.

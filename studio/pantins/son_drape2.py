@@ -49,6 +49,8 @@ def cri(s=1.3): q = temps(s); y = np.zeros(q.size); [y.__iadd__(np.sin(2 * np.pi
 def fer(a=310): q = temps(1.0); return sum(np.sin(2 * np.pi * a * r * q) * np.exp(-q * (4 + 2 * k)) / (1 + k) for k, r in enumerate((1, 2.76, 5.4)))
 def feu(s): x = bruit(s, 200, 1200) * .3; [x.__setitem__(slice(k, k + 300), x[k:k + 300] + g.normal(size=300)[: max(0, x.size - k)] * np.exp(-np.arange(300) / 40)[: max(0, x.size - k)]) for k in g.integers(0, max(1, x.size - 300), int(s * 9))]; return x
 boum = A.bande.bruit("boum"); coeur = A.bande.bruit("coeur"); montee = A.bande.bruit("montee")
+def os_(): q = temps(.14); return bruit(.14, 700, 5200) * np.exp(-q * 60) + .7 * np.sin(2 * np.pi * 210 * q) * np.exp(-q * 45)
+def craque(k=7): y = np.zeros(int(.9 * SR)); [y.__setitem__(slice(i, i + os_().size), y[i:i + os_().size] + os_()[: max(0, y.size - i)]) for i in sorted(g.integers(0, int(.72 * SR), k))]; return y + .06 * grince(.9)[: y.size]
 def eau(s, bas=250, haut=1500): q = temps(s); return bruit(s, bas, haut) * (.45 + .3 * np.sin(2 * np.pi * .43 * q) + .25 * np.sin(2 * np.pi * .71 * q + 1))
 def page(): q = temps(.7); return bruit(.7, 1200, 7000) * np.sin(np.pi * q / .7) ** 2 * (1 + .7 * np.sin(2 * np.pi * 19 * q))
 def bois(): q = temps(.5); return (np.sin(2 * np.pi * 105 * q) + .5 * np.sin(2 * np.pi * 231 * q)) * np.exp(-q * 14) + .3 * bruit(.5, 300, 2200) * np.exp(-q * 30)

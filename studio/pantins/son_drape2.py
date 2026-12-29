@@ -60,6 +60,10 @@ nuit_ = lambda a, b, v=.10: poser(vent(b - a + .3), a, v)
 for a, b in ((0, d(1)), (d(2), d(16)), (d(18), z_)): nuit_(a, b); poser(eau(b - a), a, .028, -.2)
 poser(boum, .3, .7); poser(cloche(73), .35, .20); poser(boum, d(0, 1), .4); poser(boum, d(0, 2), .8); poser(profond(f(0, 2) - d(0, 2)), d(0, 2), .10); poser(souffle(1.2), d(0, 2) + .6, .10, -.5)
 poser(feu(f(1, 1) - d(1)), d(1), .05, .3); poser(page(), d(1) + .05, .16); poser(page(), d(1, 1) - .15, .22, .3); poser(cloche(98), d(1) + .3, .07); poser(bois(), L(2, 1, .62), .30, .2); poser(bois(), L(2, 1, .92), .5); poser(grince(.8), L(2, 1, .45), .05)
+def aile(): q = temps(.13); return bruit(.13, 260, 2400) * np.sin(np.pi * q / .13) ** 1.5
+def cri_(): q = temps(.16); fr = 430 + 90 * np.sin(np.pi * q / .16) + g.uniform(-60, 60); ph = np.cumsum(fr) / SR; return (np.sign(np.sin(2 * np.pi * ph)) * .5 + np.sin(4 * np.pi * ph)) * np.sin(np.pi * q / .16) * (1 + .5 * np.sin(2 * np.pi * 47 * q))
+for r_, k_, v_ in ((3, 0, 1.0), (2, 0, .35)):
+    a_, b_ = d(r_, k_), f(r_, k_); [poser(aile(), q, .10 * v_ * g.uniform(.4, 1), g.uniform(-.8, .8)) for q in g.uniform(a_, b_ + .2, int((b_ - a_) * 30))]; [poser(cri_(), q, .030 * v_, g.uniform(-.8, .8)) for q in g.uniform(a_, b_, int((b_ - a_) * 7))]
 poser(cloche(82), d(3, 1), .10); poser(souffle(1.3), d(3, 2), .22, .3); [poser(goutte(420), d(3, 3) + .2 + k * .8, .09, .2) for k in range(3)]; poser(boum, d(4, 1), .6); poser(souffle(1.0), d(4, 1) + .25, .28, .4); poser(cloche(65), d(4, 1), .15)
 poser(souffle(.8), d(5) + .3, .14, .4); [poser(poc(90), d(5, k) + .35, .12) for k in (1, 2)]; [poser(coeur, q, .55 + .1 * i) for i, q in enumerate(np.arange(d(6, 1), f(6), .95))]
 cr = d(7) + .25; poser(craque(16), cr, .85); poser(craque(14), cr + .55, .75, .3); poser(craque(9), cr + 1.2, .5, -.3); poser(profond(f(7) - d(7)), d(7), .22); poser(boum, cr, .9); poser(boum, d(7, 1), .8); poser(cloche(58), d(7, 1), .25)

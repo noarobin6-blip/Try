@@ -30,7 +30,7 @@ def crins(R, ext, t, m, graine=3, vent=.12):
         v = g.random(); a = (T + [-.05, 0, .085]) * (1 - v) ** 2 + 2 * v * (1 - v) * (N + [-.17, 0, .10]) + v * v * G; l = g.uniform(.34, .62); s = g.choice([-1, -1, 1]) * g.uniform(.08, .20); w = np.sin(t * 2 + v * 5 + g.random()) * vent
         L.append(np.c_[a[0] - u * (.10 + vent) - u ** 2 * w, a[1] + s * np.sin(u * 1.7) + g.normal(0, .008), a[2] + .03 * np.sin(u * 3) - l * u ** 1.5])
     for i in range(320): v = g.random(); s = g.uniform(-.055, .055); l = g.uniform(.14, .30); L.append(np.c_[T[0] - .04 + u * (.12 + .05 * v), T[1] + s * (1 + u * .8), T[2] + .095 + .03 * np.sin(u * 3) - l * u ** 1.4])
-    for i in range(900): s = g.normal(0, .035); l = g.uniform(.75, 1.15); w = np.sin(t * 1.6 + g.random()) * vent; L.append(np.c_[-1.36 - ext - .20 * np.sin(u * 2.2) - u * w - g.random() * .05 * u, s * (1 + 2.2 * u), 1.36 - .02 * g.random() - l * u ** 1.25])
+    for i in range(900): s = g.normal(0, .035); l = g.uniform(.75, 1.15); w = np.sin(t * 2 + g.random()) * vent; L.append(np.c_[-1.36 - ext - .20 * np.sin(u * 2.2) - u * w - g.random() * .05 * u, s * (1 + 2.2 * u), 1.36 - .02 * g.random() - l * u ** 1.25])
     return meches("crins", L, .0028, m)
 
 def camera(pos, cible, foc=50, ouv=None):
@@ -62,7 +62,7 @@ def lune(pos, r, force=6):
 
 def monter(o, m): o.data.materials.clear(); o.data.materials.append(m)
 def robe():
-    m = mat("robe", Roughness=.50, Sheen_Weight=.25); n = m.node_tree; b = n.nodes["Principled BSDF"]; g = n.nodes.new("ShaderNodeNewGeometry"); x = n.nodes.new("ShaderNodeTexNoise"); x.inputs["Scale"].default_value = 5.5; x.inputs["Detail"].default_value = 6; k = n.nodes.new("ShaderNodeValToRGB"); k.color_ramp.elements[0].position = .36; k.color_ramp.elements[0].color = (.23, .24, .28, 1); k.color_ramp.elements[1].position = .60; k.color_ramp.elements[1].color = (.60, .61, .64, 1); n.links.new(g.outputs["Position"], x.inputs["Vector"]); n.links.new(x.outputs[0], k.inputs[0]); n.links.new(k.outputs[0], b.inputs["Base Color"])
+    m = mat("robe", Roughness=.50, Sheen_Weight=.25); n = m.node_tree; b = n.nodes["Principled BSDF"]; g = n.nodes.new("ShaderNodeNewGeometry"); x = n.nodes.new("ShaderNodeTexNoise"); x.inputs["Scale"].default_value = 5.5; x.inputs["Detail"].default_value = 6; k = n.nodes.new("ShaderNodeValToRGB"); k.color_ramp.elements[0].position = .30; k.color_ramp.elements[0].color = (.46, .48, .53, 1); k.color_ramp.elements[1].position = .62; k.color_ramp.elements[1].color = (.80, .81, .83, 1); n.links.new(g.outputs["Position"], x.inputs["Vector"]); n.links.new(x.outputs[0], k.inputs[0]); n.links.new(k.outputs[0], b.inputs["Base Color"])
     f = n.nodes.new("ShaderNodeTexNoise"); f.inputs["Scale"].default_value = 210; f.inputs["Detail"].default_value = 2; u = n.nodes.new("ShaderNodeBump"); u.inputs["Strength"].default_value = .22; u.inputs["Distance"].default_value = .004; n.links.new(g.outputs["Position"], f.inputs["Vector"]); n.links.new(f.outputs[0], u.inputs["Height"]); n.links.new(u.outputs[0], b.inputs["Normal"]); return m
 
 def poser_cheval(t=0, m=None, ext=0.0, baisse=0.0, pas=.012, x=0, y=0):

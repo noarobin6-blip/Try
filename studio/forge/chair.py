@@ -71,7 +71,7 @@ def cheval(m=None, ext=0.0, baisse=0.0, foulee=.46, tour=0.0):
         for x, y, ph, ar in pattes:
             if m is None: dx, dz = (0, 0)
             else: dx, dz = appui(m + ph, foulee, .17)
-            if ar: H = np.array([x, y, 1.02]); pied = np.array([x - .10 + dx, y, .13 + dz]); g = np.array([x + .13 + dx * .25, y * 1.05, .80 + dz * .25]); j = genou(g, pied, .40, .44, 1); L = [cone(P, H, g, .20, .125, .75), cone(P, g, j, .118, .052, .8), boule(P, j + [-.03, 0, .02], (.045, .034, .055)), cone(P, j, pied, .042, .034, .8), boule(P, pied, (.043, .038, .045)), cone(P, pied, pied + [.055, 0, -.085], .034, .036)]
+            if ar: H = np.array([x, y, 1.02]); pied = np.array([x - .10 + dx, y, .13 + dz]); g = np.array([x + .13 + dx * .25, y * 1.05, .80 + dz * .25]); j = genou(g, pied, .345, .395, 1); L = [cone(P, H, g, .20, .125, .75), cone(P, g, j, .118, .052, .8), boule(P, j + [-.03, 0, .02], (.045, .034, .055)), cone(P, j, pied, .042, .034, .8), boule(P, pied, (.043, .038, .045)), cone(P, pied, pied + [.055, 0, -.085], .034, .036)]
             else: H = np.array([x, y, 1.02]); pied = np.array([x + .01 + dx, y, .13 + dz]); j = genou(H, pied, .50, .42, 1); L = [cone(P, H, j, .125, .054, .8), boule(P, j + [.012, 0, 0], (.052, .046, .062)), cone(P, j, pied, .040, .034, .8), boule(P, pied, (.043, .038, .045)), cone(P, pied, pied + [.055, 0, -.085], .034, .036)]
             d = union([d, union(L, .035)], .06); s = pied + [.075, 0, -.10]; d = union([d, np.maximum(cone(P, s + [-.012, 0, .035], s + [0, 0, -.02], .043, .062), -(P[:, 2] - (s[2] - .025)))], .012)
         return d

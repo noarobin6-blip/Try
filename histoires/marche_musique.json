@@ -1,0 +1,23 @@
+{
+ "escalier": {
+  "style": "tiptoe suspense, sneaky pizzicato strings, celesta, ticking clock, soft low cello, mischievous and creepy, stop motion animated film score",
+  "duree": 50,
+  "bpm": 92,
+  "ton": "D minor",
+  "graine": 91
+ },
+ "porte": {
+  "style": "rising dread, tremolo strings, deep heartbeat drum, slow crescendo, dark cinematic, unresolved",
+  "duree": 35,
+  "bpm": 70,
+  "ton": "D minor",
+  "graine": 92
+ },
+ "mamie": {
+  "style": "tender felt piano, warm solo cello, music box, bittersweet, grandmother love, intimate animated film ending, gentle hope",
+  "duree": 55,
+  "bpm": 72,
+  "ton": "D major",
+  "graine": 93
+ }
+}

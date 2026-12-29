@@ -51,3 +51,14 @@ Ne plus lui demander de créer de compte ou de clé : elle veut que l'agent se d
 5. **Trait** : milliers de griffures à l'encre, contours tremblés, pas de contour propre de dessin animé, pas d'aplat lisse.
 6. Un décor plein de vie : corbeaux, fumée, cartes, éclats, tissus au vent.
 On ne reprend ni le tireur, ni la balle, ni le baiser.
+
+## Ce que montrent deux autres films de la référence (30/12/2026 ; 87 k et 60 k j'aime)
+**La force n'est pas la caméra, c'est le jeu.** Règles qui remplacent « aucune parole » :
+1. **Des personnages qui jouent** : une intention par plan (il s'inquiète, il se vexe, il ment). Yeux, paupières, tête, mains.
+2. **Des répliques de 1 à 5 mots**, à froid, pince-sans-rire, sous-titrées. Une réplique = un plan. Un temps de silence avant la réponse.
+3. **Un duo** qui revient d'un film à l'autre : le Passeur (géant à face de planche, coupe les fils rouges) et le Petit (garçon imperturbable à l'écharpe).
+4. **Une lumière par camp** : bleu lune pour le Passeur, ambre pour les vivants, rouge pour le fil de vie seulement.
+5. Images simples, lisibles en une demi-seconde. La caméra ne vole que pour emmener quelque part.
+6. Humour noir, puis tendresse.
+Yeux ronds à petite pupille et bouches cachées : on anime le regard par code, au dessin près, et aucune bouche à synchroniser.
+Film 1 : « Demain » (`histoires/demain.json`). « Le fil » est abandonné ; son vol au-dessus des toits est réutilisé.

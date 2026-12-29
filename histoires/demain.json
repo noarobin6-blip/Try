@@ -1,0 +1,53 @@
+{
+ "titre": "Demain",
+ "scenes": [
+  {
+   "voix": "passeur",
+   "texte": "C'est l'heure."
+  },
+  {
+   "voix": "petit",
+   "texte": "Encore toi."
+  },
+  {
+   "voix": "passeur",
+   "texte": "Je viens chercher ton grand-père."
+  },
+  {
+   "voix": "petit",
+   "texte": "Il dort."
+  },
+  {
+   "voix": "passeur",
+   "texte": "Justement."
+  },
+  {
+   "voix": "petit",
+   "texte": "J'ai fait un nœud."
+  },
+  {
+   "voix": "passeur",
+   "texte": "Un nœud ?"
+  },
+  {
+   "voix": "petit",
+   "texte": "Si tu coupes le sien, tu coupes le mien."
+  },
+  {
+   "voix": "passeur",
+   "texte": "Un double nœud ?"
+  },
+  {
+   "voix": "petit",
+   "texte": "Oui."
+  },
+  {
+   "voix": "passeur",
+   "texte": "Demain, alors."
+  },
+  {
+   "voix": "petit",
+   "texte": "Tu dis ça tous les soirs."
+  }
+ ]
+}

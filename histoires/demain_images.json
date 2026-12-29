@@ -1,0 +1,126 @@
+{
+ "style": "Frame from a dark hand-drawn animated short film. Everything is drawn with thousands of rough nervous black ink pen scratches: dense messy cross-hatching, scribbled overlapping lines like an old etching, shaky uneven contours, no clean cartoon outline, no smooth flat areas. Muted painted background, smoky murky sky, film grain, deep vignette. The thin thread is the only vivid colour: bright crimson red. Extreme cinematic framing, strong depth, no text. ",
+ "images": {
+  "d01": {
+   "texte": "Extreme macro close-up: gigantic old rusty tailor scissors, wide open, held by enormous bony white fingers; between the two blades a single taut bright crimson red thread. A huge pale full moon behind, black clouds. Colours: cold petrol-blue moonlight and soot black, dirty bone white. ",
+   "refs": [
+    "c"
+   ],
+   "taille": [
+    576,
+    1024
+   ],
+   "graine": 101
+  },
+  "d03": {
+   "texte": "Wide interior shot, tiny attic bedroom at night: on the left the small boy of the reference image (big round paper-white head, huge perfectly round white eyes with tiny black dot pupils, short black hair, striped dark pyjamas, thick black scarf covering his mouth and chin completely) sits on a small wooden stool beside a big old bed, his back straight; in the bed a very old thin grandfather with a long bone-white wrinkled face, a huge white moustache and beard hiding his mouth, a drooping nightcap, closed eyes sleeps under a patched blanket, one hand on the blanket with a crimson red thread tied around the finger, the thread goes out through the big open window in the middle. Outside the window, filling it completely, the huge pale plank face with two round white eyes looks in. One candle. Colours: warm amber candlelight on soot-black shadows. ",
+   "refs": [
+    "e",
+    "c"
+   ],
+   "taille": [
+    576,
+    1024
+   ],
+   "graine": 102
+  },
+  "d04": {
+   "texte": "Medium close-up, front view, centred, looking straight at the camera and slightly up: the small boy of the reference image (big round paper-white head, huge perfectly round white eyes with tiny black dot pupils, short black hair, striped dark pyjamas, thick black scarf covering his mouth and chin completely) sits with crossed arms, completely unimpressed and calm, straight flat eyebrows. A candle beside him, dark attic wall behind. Colours: warm amber candlelight on soot-black shadows. ",
+   "refs": [
+    "e"
+   ],
+   "taille": [
+    576,
+    1024
+   ],
+   "graine": 103
+  },
+  "d05": {
+   "texte": "Close-up seen from inside a dark room through an open wooden window frame: the enormous face of the gigantic creature of the reference image (tilted plank-shaped pale wooden face, two perfectly round white eyes with tiny black dot pupils, no mouth, body of ragged black ink) fills the whole window, front view, centred, eyes looking down at us, black ragged ink strands blowing in the wind around it, moonlit clouds behind. Colours: cold petrol-blue moonlight and soot black, dirty bone white. ",
+   "refs": [
+    "c"
+   ],
+   "taille": [
+    576,
+    1024
+   ],
+   "graine": 104
+  },
+  "d06": {
+   "texte": "Close-up from the side, bed at night: a very old thin grandfather with a long bone-white wrinkled face, a huge white moustache and beard hiding his mouth, a drooping nightcap, closed eyes sleeps peacefully on a big pillow, one long bony old hand rests on the patched blanket in the foreground, a bright crimson red thread is tied around its index finger and rises taut to the upper right corner. Candlelight. Colours: warm amber candlelight on soot-black shadows. ",
+   "taille": [
+    576,
+    1024
+   ],
+   "graine": 105
+  },
+  "d07": {
+   "texte": "Dramatic interior shot, low angle from the bed: a gigantic bony white hand reaches in through the open attic window holding enormous rusty open scissors, the blades about to close on a single taut crimson red thread that rises from the bed at the bottom. Cold blue moonlight from the window, small warm candle at the left. Colours: cold petrol-blue moonlight and soot black, dirty bone white. ",
+   "refs": [
+    "c"
+   ],
+   "taille": [
+    576,
+    1024
+   ],
+   "graine": 106
+  },
+  "d08": {
+   "texte": "Extreme macro close-up: two bright crimson red threads tied together in one big clumsy childish double knot with two loops, hanging in the air above a patched blanket, very detailed fibres, dark blurred background, warm candlelight. Colours: warm amber candlelight on soot-black shadows. ",
+   "taille": [
+    576,
+    1024
+   ],
+   "graine": 107
+  },
+  "d09": {
+   "texte": "Medium close-up, front view, centred, looking up at the camera: the small boy of the reference image (big round paper-white head, huge perfectly round white eyes with tiny black dot pupils, short black hair, striped dark pyjamas, thick black scarf covering his mouth and chin completely) raises one small white hand beside his face and shows his index finger with a bright crimson red thread tied around it, proud and calm. Dark attic wall behind, candle. Colours: warm amber candlelight on soot-black shadows. ",
+   "refs": [
+    "e"
+   ],
+   "taille": [
+    576,
+    1024
+   ],
+   "graine": 108
+  },
+  "d10": {
+   "texte": "Extreme close-up: the enormous wooden plank face of the gigantic creature of the reference image (tilted plank-shaped pale wooden face, two perfectly round white eyes with tiny black dot pupils, no mouth, body of ragged black ink) very near, front view, filling the frame, wood grain, cracks and nails, two perfectly round white eyes with tiny black dot pupils, moonlight from one side, a tiny warm candle reflection. Colours: cold petrol-blue moonlight and soot black, dirty bone white. ",
+   "refs": [
+    "c"
+   ],
+   "taille": [
+    576,
+    1024
+   ],
+   "graine": 109
+  },
+  "d11": {
+   "texte": "Vast night landscape: the gigantic creature of the reference image (tilted plank-shaped pale wooden face, two perfectly round white eyes with tiny black dot pupils, no mouth, body of ragged black ink) seen from behind, as tall as a cathedral, walks away stooped over a sleeping crooked gothic town, enormous scissors hanging from its hand, hundreds of thin crimson red threads rise from the chimneys and windows of the houses up to its shoulders. Huge full moon. Colours: cold petrol-blue moonlight and soot black, dirty bone white. ",
+   "refs": [
+    "c"
+   ],
+   "taille": [
+    576,
+    1024
+   ],
+   "graine": 110
+  },
+  "d12": {
+   "texte": "Tender close-up in candlelight: the long bony old hand of a grandfather holds the tiny white hand of a child on a patched blanket, a bright crimson red thread with a big clumsy knot links their two index fingers. Colours: warm amber candlelight on soot-black shadows. ",
+   "taille": [
+    576,
+    1024
+   ],
+   "graine": 111
+  },
+  "d13": {
+   "texte": "Close-up on a pillow: the long bone-white wrinkled face of a very old grandfather with a drooping nightcap, huge white moustache and beard hiding his mouth, one round white eye wide open with a tiny black dot pupil looking sideways, the other eye closed in a wink. Candlelight. Colours: warm amber candlelight on soot-black shadows. ",
+   "taille": [
+    576,
+    1024
+   ],
+   "graine": 112
+  }
+ }
+}

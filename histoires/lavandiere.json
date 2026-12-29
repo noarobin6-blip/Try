@@ -1,0 +1,126 @@
+{
+ "titre": "La lavandière de la nuit",
+ "legende": "En Bretagne, range tout avant de dormir. Sinon, c'est ton balai qui ouvre la porte 🧹 #bretagne #legende #lavandiere #histoire #humour",
+ "scenes": [
+  {
+   "voix": "conteur",
+   "texte": "En Bretagne, range toujours tout avant de dormir."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Sinon, la nuit, c'est ton balai qui ouvre la porte."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Voici la lavandière de la nuit."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Ce soir-là, mon doudou était tombé dans la boue. Alors je suis allé le laver. À minuit."
+  },
+  {
+   "voix": "laveuse",
+   "texte": "Donne, petit. Je te le rapporte tout propre."
+  },
+  {
+   "voix": "conteur",
+   "texte": "J'ai dit merci. Je suis poli."
+  },
+  {
+   "voix": "mamgoz",
+   "texte": "Maison, allume !"
+  },
+  {
+   "voix": "maison",
+   "texte": "Bien sûr, Mam-goz."
+  },
+  {
+   "voix": "mamgoz",
+   "texte": "Une lavandière ? Malheureux ! Elle lave les draps des morts !"
+  },
+  {
+   "voix": "mamgoz",
+   "texte": "Vite, range tout ! Le trépied, au clou ! Le balai, la tête en bas ! L'eau, dehors !"
+  },
+  {
+   "voix": "conteur",
+   "texte": "Et là, on a frappé. Trois coups."
+  },
+  {
+   "voix": "laveuse",
+   "texte": "Petit... ouvre. J'ai ton doudou."
+  },
+  {
+   "voix": "conteur",
+   "texte": "On n'a pas bougé. Alors, ce n'est plus à nous qu'elle a parlé."
+  },
+  {
+   "voix": "laveuse",
+   "texte": "Trépied ! Viens m'ouvrir !"
+  },
+  {
+   "voix": "trepied",
+   "texte": "Peux pas. Je suis pendu à mon clou."
+  },
+  {
+   "voix": "laveuse",
+   "texte": "Balai ! Viens m'ouvrir !"
+  },
+  {
+   "voix": "balai",
+   "texte": "Peux pas ! J'ai la tête en bas !"
+  },
+  {
+   "voix": "laveuse",
+   "texte": "Eau ! Viens m'ouvrir !"
+  },
+  {
+   "voix": "eau",
+   "texte": "Trop tard... Je suis une flaque."
+  },
+  {
+   "voix": "conteur",
+   "texte": "On avait tout rangé. Tout. Sauf..."
+  },
+  {
+   "voix": "chaussette",
+   "texte": "Moi, j'arrive !"
+  },
+  {
+   "voix": "conteur",
+   "texte": "Ma chaussette."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Elle a sauté. Elle a grimpé. Elle a attrapé le loquet."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Alors j'ai plongé... et je l'ai enfilée."
+  },
+  {
+   "voix": "chaussette",
+   "texte": "Ah. Je peux plus. Y a un pied."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Dehors, elle a hurlé. Et puis, plus rien. Au matin, mon doudou était là. Tout propre."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Depuis, je range tout. Tous les soirs."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Mais hier, elle est revenue. Et elle n'a pas appelé le balai."
+  },
+  {
+   "voix": "laveuse",
+   "texte": "Maison... ouvre la porte."
+  },
+  {
+   "voix": "maison",
+   "texte": "Bien sûr."
+  }
+ ]
+}

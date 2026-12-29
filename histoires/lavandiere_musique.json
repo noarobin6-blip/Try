@@ -1,0 +1,30 @@
+{
+ "lavoir": {
+  "style": "playful spooky orchestral, pizzicato strings, bass clarinet, celesta, tiptoeing at night, mischievous mystery, animated film score, light percussion",
+  "duree": 45,
+  "bpm": 118,
+  "ton": "D minor",
+  "graine": 51
+ },
+ "panique": {
+  "style": "frantic comedy chase, fast staccato strings, timpani rolls, xylophone runs, brass stabs, gypsy violin, animated film action score",
+  "duree": 45,
+  "bpm": 152,
+  "ton": "D minor",
+  "graine": 52
+ },
+ "porte": {
+  "style": "dark suspense, low cello ostinato, creaking textures, heartbeat drum, eerie choir whispers, haunted house, cinematic",
+  "duree": 45,
+  "bpm": 96,
+  "ton": "D minor",
+  "graine": 53
+ },
+ "matin": {
+  "style": "warm sunny Breton folk, diatonic accordion, wooden flute, light acoustic guitar, happy morning, short playful ending",
+  "duree": 30,
+  "bpm": 120,
+  "ton": "D major",
+  "graine": 54
+ }
+}

@@ -69,7 +69,7 @@ def cheval(m=None, ext=0.0, baisse=0.0, foulee=.46, tour=0.0):
         tete = creuse(tete, boule(A, o + [0, .020, 0], (.027, .020, .018)), .010); tete = union([tete, boule(A, q(.955, -.020, .036), (.030, .016, .026))], .014); tete = creuse(tete, boule(A, q(.965, -.018, .054), (.022, .016, .013)), .006); tete = creuse(tete, cone(A, q(1.0, .052, .02), q(.80, .066, .052), .0045, .0035), .006)
         d = union([d, tete], .05)
         for x, y, ph, ar in pattes:
-            if m is None: dx, dz = (0, 0)
+            if m is None: dx, dz = ((-.05 if y < 0 else .20) if ar else (.03 if y < 0 else -.17)), 0  # à l'arrêt, pattes décalées
             else: dx, dz = appui(m + ph, foulee, .17)
             if ar: H = np.array([x, y, 1.02]); pied = np.array([x - .10 + dx, y, .13 + dz]); g = np.array([x + .13 + dx * .25, y * 1.05, .80 + dz * .25]); j = genou(g, pied, .345, .395, 1); L = [cone(P, H, g, .20, .125, .75), cone(P, g, j, .118, .052, .8), boule(P, j + [-.03, 0, .02], (.045, .034, .055)), cone(P, j, pied, .042, .034, .8), boule(P, pied, (.043, .038, .045)), cone(P, pied, pied + [.055, 0, -.085], .034, .036)]
             else: H = np.array([x, y, 1.02]); pied = np.array([x + .01 + dx, y, .13 + dz]); j = genou(H, pied, .50, .42, 1); L = [cone(P, H, j, .125, .054, .8), boule(P, j + [.012, 0, 0], (.052, .046, .062)), cone(P, j, pied, .040, .034, .8), boule(P, pied, (.043, .038, .045)), cone(P, pied, pied + [.055, 0, -.085], .034, .036)]

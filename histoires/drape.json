@@ -1,0 +1,96 @@
+{
+ "titre": "Lou Drapé",
+ "legende": "Une vraie légende de Camargue, écrite en 1818. Ne monte jamais en dernier 🐎 Et chez toi, c'est quoi la légende ? 👇 #legendesdefrance #camargue #legende #histoire #frisson",
+ "scenes": [
+  {
+   "voix": "conteur",
+   "texte": "Si un cheval blanc s'arrête devant toi, la nuit... ne regarde pas son dos."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Il y a toujours une place de plus."
+  },
+  {
+   "voix": "conteur",
+   "texte": "C'est une vraie légende de Camargue.",
+   "calme": 1
+  },
+  {
+   "voix": "conteur",
+   "texte": "On était quatre, au pied des remparts. Il est arrivé sans un bruit."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Jeanne est montée. Puis Louis. Puis Marie. Et à chaque fois... son dos s'allongeait."
+  },
+  {
+   "voix": "jeanne",
+   "texte": "Viens ! Il reste une place !"
+  },
+  {
+   "voix": "conteur",
+   "texte": "Quatre enfants. Quatre places. J'aurais dû courir."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Je suis monté."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Et là... je les ai vus."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Devant nous, il y en avait cent autres. Tous gris. Aucun ne respirait."
+  },
+  {
+   "voix": "spectre",
+   "texte": "T'es le dernier. Si tu sautes... on est tous libres."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Le cheval galopait droit vers l'eau."
+  },
+  {
+   "voix": "jeanne",
+   "texte": "Saute !"
+  },
+  {
+   "voix": "conteur",
+   "texte": "J'ai regardé en bas."
+  },
+  {
+   "voix": "conteur",
+   "texte": "J'ai eu peur."
+  },
+  {
+   "voix": "conteur",
+   "texte": "J'ai pas sauté."
+  },
+  {
+   "voix": "conteur",
+   "texte": "C'était il y a deux cents ans."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Depuis, chaque nuit, il s'arrête devant un enfant. Et nous, on hurle : ne monte pas !"
+  },
+  {
+   "voix": "conteur",
+   "texte": "Mais toi... tu n'entends qu'un cheval."
+  },
+  {
+   "voix": "spectre",
+   "texte": "Toi... ou moi ?"
+  },
+  {
+   "voix": "conteur",
+   "texte": "Il reste une place."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Et chez toi... c'est quoi, la légende ?",
+   "calme": 1
+  }
+ ]
+}

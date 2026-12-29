@@ -1,0 +1,23 @@
+{
+ "berceuse": {
+  "style": "creepy lullaby, detuned music box, distant wordless children choir, soft low drone, night wind, slow, horror film opening, sparse",
+  "duree": 60,
+  "bpm": 66,
+  "ton": "G minor",
+  "graine": 61
+ },
+ "galop": {
+  "style": "relentless horror chase, galloping low drums, deep brass swells, screeching high strings, rising panic, cinematic",
+  "duree": 40,
+  "bpm": 144,
+  "ton": "G minor",
+  "graine": 62
+ },
+ "vide": {
+  "style": "desolate ambient, single cello, frozen glass textures, ghostly female voice, mournful, underwater reverb, very slow, haunting ending",
+  "duree": 50,
+  "bpm": 60,
+  "ton": "G minor",
+  "graine": 63
+ }
+}

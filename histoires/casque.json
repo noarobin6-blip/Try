@@ -1,0 +1,57 @@
+{
+ "titre": "Noyé dans l'espace",
+ "scenes": [
+  {
+   "voix": "doc_h",
+   "texte": "Cet homme est en train de se noyer. Il est dans l'espace."
+  },
+  {
+   "voix": "doc_h",
+   "texte": "Juillet deux mille treize. Luca Parmitano travaille à l'extérieur de la Station, à quatre cents kilomètres au-dessus de la Terre. Et son casque se remplit d'eau."
+  },
+  {
+   "voix": "doc_h",
+   "texte": "Là-haut, l'eau ne coule pas. Elle colle à la peau. Elle remonte la nuque, elle entre dans les oreilles. Et lui, il ne peut ni l'essuyer, ni enlever son casque."
+  },
+  {
+   "voix": "doc_h",
+   "texte": "Au sol, on cherche une explication. Sa gourde ? De la transpiration ?"
+  },
+  {
+   "voix": "doc_h",
+   "texte": "Il faut vingt-trois minutes pour lui donner l'ordre de rentrer."
+  },
+  {
+   "voix": "doc_h",
+   "texte": "Il repart seul. L'eau lui couvre les yeux. Puis le nez. Et à cet instant précis, la Station passe dans la nuit."
+  },
+  {
+   "voix": "doc_h",
+   "texte": "Il ne voit plus rien. Et à la radio, plus personne ne l'entend."
+  },
+  {
+   "voix": "doc_h",
+   "texte": "Il lui reste une chose. Un câble de sécurité, accroché à sa combinaison. Alors il le suit, à l'aveugle, avec les mains, jusqu'à la porte."
+  },
+  {
+   "voix": "doc_h",
+   "texte": "Elle se referme. Mais il faut encore attendre que l'air revienne. Il n'entend plus rien. Alors son coéquipier lui prend la main, et la serre. Lui, il serre en retour."
+  },
+  {
+   "voix": "doc_h",
+   "texte": "On lui retire enfin son casque. À l'intérieur, il y a jusqu'à un litre et demi d'eau."
+  },
+  {
+   "voix": "doc_h",
+   "texte": "L'enquête a trouvé pire. Une semaine plus tôt, il y avait déjà de l'eau dans ce casque. On avait accusé la gourde, et on était passé à autre chose."
+  },
+  {
+   "voix": "doc_h",
+   "texte": "Luca Parmitano est retourné dans l'espace. Il est même ressorti. Et en deux mille vingt-sept, il doit piloter la mission Artemis trois."
+  },
+  {
+   "voix": "doc_h",
+   "texte": "Quant aux casques de la NASA, depuis ce jour-là, on y a ajouté une pièce très simple. Un tuba."
+  }
+ ]
+}

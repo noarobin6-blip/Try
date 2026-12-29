@@ -69,3 +69,7 @@ La personne propriétaire veut des visuels plus spectaculaires, moins kitsch, pl
 - Récit à la troisième personne, phrases courtes, imparfait puis passé composé, voix du conteur à vitesse normale. Montrer la source (page de 1818).
 - Sous-titres en caractères à empattement, carte et question finale sur parchemin.
 - Rendu : `NETTETE=1.5`, 8 morceaux, 4 à la fois.
+
+## Moteur 3D « forge » (29/12/2026, demandé : « un moteur beaucoup plus puissant »)
+`studio/forge/chair.py` sculpte cheval et enfants par champs de distance (maillage recalculé à chaque pose, dos extensible) ; `scene.py` : Blender/Cycles, brume en volume, eau, lune, crins, robe ; `nuage.py` : rendu sur carte graphique gratuite Kaggle (30 h par semaine). Ici, sur processeur : 25 à 45 s par image en petite taille, donc aperçus seulement.
+Reste à faire : lire la mesure `forge-mesure`, porter les plans de « Lou Drapé » (caméras, animation), rendre par morceaux. Gros plans du cheval : rester à contre-jour, sinon effet argile.

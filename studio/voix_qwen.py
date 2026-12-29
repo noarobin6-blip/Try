@@ -56,6 +56,8 @@ PERSONNAGES = {  # texte de l'extrait modèle, description de la voix
              "Petite voix aiguë française, surexcitée, joyeuse et très rapide, personnage minuscule de dessin animé."),
     "mamgoz": ("Allez, on se dépêche, mon petit ! Il n'y a pas une minute à perdre dans cette maison !",
              "Voix de grand-mère française énergique et chaleureuse, autoritaire, vive, un peu rauque, très expressive."),
+    "doudou": ("Au secours ! Elle m'a lavé à soixante degrés ! J'ai peur, viens me chercher !",
+             "Toute petite voix française étouffée, paniquée et attendrissante, peluche de dessin animé, comique."),
     "victor": ("Laissez-moi vous dire une chose. Tout, dans cette ville, finit par m'appartenir.",
                "Voix d'un homme français de soixante ans, riche, pompeux, hautain, qui articule avec mépris."),
     "odette": ("Oh, tu sais, je suis là depuis longtemps. Je regarde passer les gens.",

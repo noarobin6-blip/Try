@@ -47,3 +47,8 @@ Fiche de la créature, origine dans un autre style (papier découpé : `papier`,
 ## « La lavandière de la nuit » (29/12/2026)
 Source lue : Le Braz, *La Légende de la mort* (éd. annotée par Dottin, t. II, conte CIV « Celle qui lavait de nuit », conté à Plougastel-Daoulas en 1890 ; texte numérisé sur archive.org, `lalgendedelamo02lebruoft`). Authentique : la femme de nuit propose son aide, il faut ranger (trépied au clou, balai tête en bas, eau des pieds jetée), et les objets lui répondent qu'ils ne peuvent pas ouvrir. Inventé : le doudou, la chaussette, l'assistant vocal.
 Réutilisables dans `film_lavandiere.js` : `laveuse`, objets à visage (`trepied`, `balai`, `flaque`, `chaussette`, `enceinte`), `lavoir`, `salle` (intérieur avec lumière réglable), `perron` (tempête, géante derrière la maison).
+
+## Règles de script demandées par la personne propriétaire (29/12/2026)
+- **Plus de fiche de présentation de la créature** : elle casse l'élan. (Annule ce point dans la structure relevée plus haut.)
+- **Aucun moment de mou.** Chaque réplique doit apporter un danger, une question ou un rire ; sinon on la supprime. Pas de mise en place : on commence au milieu du danger, on explique après, en deux répliques au plus.
+- Dire l'enjeu dans la première phrase (« si elle entre, elle m'essore »). Une aggravation toutes les 5 à 8 secondes. Fausse victoire, puis rechute. L'objet de la chute est montré juste avant de servir. Finir sur l'action, sans morale.

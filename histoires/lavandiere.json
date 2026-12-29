@@ -1,58 +1,46 @@
 {
  "titre": "La lavandière de la nuit",
- "legende": "En Bretagne, range tout avant de dormir. Sinon, c'est ton balai qui ouvre la porte 🧹 #bretagne #legende #lavandiere #histoire #humour",
+ "legende": "Range tout avant de dormir. Vraiment tout. 🧦 #bretagne #legende #histoire #humour #frisson",
  "scenes": [
   {
    "voix": "conteur",
-   "texte": "En Bretagne, range toujours tout avant de dormir."
+   "texte": "Derrière cette porte, il y a une dame. Si elle entre... elle m'essore."
   },
   {
    "voix": "conteur",
-   "texte": "Sinon, la nuit, c'est ton balai qui ouvre la porte."
-  },
-  {
-   "voix": "conteur",
-   "texte": "Voici la lavandière de la nuit."
-  },
-  {
-   "voix": "conteur",
-   "texte": "Ce soir-là, mon doudou était tombé dans la boue. Alors je suis allé le laver. À minuit."
+   "texte": "C'est ma faute. À minuit, je lui ai donné mon doudou à laver."
   },
   {
    "voix": "laveuse",
-   "texte": "Donne, petit. Je te le rapporte tout propre."
+   "texte": "Donne, petit. Je sais où tu habites."
+  },
+  {
+   "voix": "mamgoz",
+   "texte": "Une lavandière de la nuit ? Vite ! Range tout !"
   },
   {
    "voix": "conteur",
-   "texte": "J'ai dit merci. Je suis poli."
+   "texte": "Ranger ? Maintenant ?"
   },
   {
    "voix": "mamgoz",
-   "texte": "Maison, allume !"
-  },
-  {
-   "voix": "maison",
-   "texte": "Bien sûr, Mam-goz."
+   "texte": "Si on n'ouvre pas, elle demande aux objets !"
   },
   {
    "voix": "mamgoz",
-   "texte": "Une lavandière ? Malheureux ! Elle lave les draps des morts !"
-  },
-  {
-   "voix": "mamgoz",
-   "texte": "Vite, range tout ! Le trépied, au clou ! Le balai, la tête en bas ! L'eau, dehors !"
+   "texte": "Le trépied, au clou ! Le balai, la tête en bas ! L'eau, dehors !"
   },
   {
    "voix": "conteur",
-   "texte": "Et là, on a frappé. Trois coups."
+   "texte": "Trop tard. Elle est là."
   },
   {
    "voix": "laveuse",
    "texte": "Petit... ouvre. J'ai ton doudou."
   },
   {
-   "voix": "conteur",
-   "texte": "On n'a pas bougé. Alors, ce n'est plus à nous qu'elle a parlé."
+   "voix": "doudou",
+   "texte": "N'ouvre pas !"
   },
   {
    "voix": "laveuse",
@@ -80,7 +68,7 @@
   },
   {
    "voix": "conteur",
-   "texte": "On avait tout rangé. Tout. Sauf..."
+   "texte": "On avait gagné. On avait tout rangé. Tout. Sauf..."
   },
   {
    "voix": "chaussette",
@@ -92,11 +80,15 @@
   },
   {
    "voix": "conteur",
-   "texte": "Elle a sauté. Elle a grimpé. Elle a attrapé le loquet."
+   "texte": "Elle saute. Elle grimpe. Elle attrape le loquet."
   },
   {
    "voix": "conteur",
-   "texte": "Alors j'ai plongé... et je l'ai enfilée."
+   "texte": "La porte s'ouvre. Un bras entre. Il cherche mon lit."
+  },
+  {
+   "voix": "conteur",
+   "texte": "Alors je plonge... et je l'enfile."
   },
   {
    "voix": "chaussette",
@@ -104,15 +96,19 @@
   },
   {
    "voix": "conteur",
-   "texte": "Dehors, elle a hurlé. Et puis, plus rien. Au matin, mon doudou était là. Tout propre."
+   "texte": "La porte claque. Plus un bruit."
+  },
+  {
+   "voix": "mamgoz",
+   "texte": "C'est fini, mon petit. Maison, éteins la lumière."
+  },
+  {
+   "voix": "maison",
+   "texte": "Bien sûr."
   },
   {
    "voix": "conteur",
-   "texte": "Depuis, je range tout. Tous les soirs."
-  },
-  {
-   "voix": "conteur",
-   "texte": "Mais hier, elle est revenue. Et elle n'a pas appelé le balai."
+   "texte": "Et là, derrière la porte... elle a ri."
   },
   {
    "voix": "laveuse",

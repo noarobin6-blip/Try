@@ -6,10 +6,10 @@ ICI = pathlib.Path(__file__).resolve().parent; R = ICI.parents[1]; sys.path[:0] 
 import assembler as A
 from bruits import *
 from faster_whisper import WhisperModel
-A.VITESSE.update(conteur=1.15, papa=1.08, dame=.97); A.SERRE = "silenceremove=stop_periods=-1:stop_duration=0.30:stop_silence=0.24:stop_threshold=-40dB,"; dossier = R / sys.argv[1]
+A.VITESSE.update(conteur=1.21, papa=1.12, dame=.97); A.SERRE = "silenceremove=stop_periods=-1:stop_duration=0.30:stop_silence=0.24:stop_threshold=-40dB,"; dossier = R / sys.argv[1]
 h = json.loads((R / "histoires/dame.json").read_text())["scenes"]
-m_ = lambda r: r + (r >= 2) + 3 * (r >= 19) # anciennes répliques -> nouvelles
-PAUSE = {m_(k): v for k, v in {0: .30, 1: .45, 2: .20, 3: .15, 4: .50, 5: .35, 6: .25, 7: .50, 8: .45, 9: .60, 10: .55, 11: .45, 12: .45, 13: .12, 14: .50, 15: 2.1, 16: .80, 17: .40, 18: .70, 19: .65, 20: .85, 21: .35, 22: 1.9}.items()} | {2: .55, 20: .25, 21: .55, 22: .70}
+m_ = lambda r: r + 3 * (r >= 19) # anciennes répliques -> nouvelles
+PAUSE = {m_(k): v for k, v in {0: .30, 1: .45, 2: .20, 3: .15, 4: .50, 5: .35, 6: .25, 7: .50, 8: .45, 9: .60, 10: .55, 11: .45, 12: .45, 13: .12, 14: .50, 15: 2.1, 16: .80, 17: .40, 18: .70, 19: .65, 20: .85, 21: .35, 22: 1.9}.items()} | {19: .25, 20: .55, 21: .70}
 def etaler(inst, w, fin):
     i = 0
     while i < len(inst):
@@ -35,7 +35,7 @@ env = [round(float(np.sqrt((V[int(k / 30 * SR): int(k / 30 * SR) + SR // 20] ** 
 (ICI / "temps_dame.json").write_text(json.dumps({"t": D, "fin": fin, "mots": mots, "env": env}, ensure_ascii=False))
 C = json.loads(subprocess.run(["node", "film_dame.js", "coupes"], cwd=ICI, capture_output=True, text=True, check=True).stdout); P = {}
 for x in C: P.setdefault(x["r"], []).append((x["d"], x["f"]))
-print(len(C), "plans,", round(fin / len(C), 2), "s par plan"); N = P; P = {r: N[m_(r)] for r in range(23)}; D0, F0 = D, F; F = [F0[m_(r)] for r in range(23)]; d = lambda r, k=0: P[r][k][0]; f = lambda r, k=0: P[r][k][1]; e = lambda r, k=0: N[r][k][0]
+print(len(C), "plans,", round(fin / len(C), 2), "s par plan"); N = P; P = {r: N[m_(r)] for r in range(23)}; D0, F0 = D, F; F = [F0[m_(r)] for r in range(23)]; d = lambda r, k=0: P[r][k][0]; f = lambda r, k=0: P[r][k][1]; e = lambda r, k=0: N[r - 1][k][0]
 def poser(x, q, v=1.0, pan=0.0):
     i = int(max(0, q) * SR); x = np.asarray(x)[: max(0, n - i)]; E[0, i:i + len(x)] += v * x * np.sqrt((1 - pan) / 2) * 1.41; E[1, i:i + len(x)] += v * x * np.sqrt((1 + pan) / 2) * 1.41
 def fondu(x, a=.25): k = min(int(a * SR), x.size // 3); x = x.copy(); x[:k] *= np.linspace(0, 1, k); x[-k:] *= np.linspace(1, 0, k); return x
@@ -55,17 +55,17 @@ boum = A.bande.bruit("boum"); coeur = A.bande.bruit("coeur"); arret = d(15, 2) +
 DEDANS = {3, 4, 8, 9, 10, 11, 12, 13, 14, 17, 18, 19, 20, 22}
 for r, L in P.items(): a, b = L[0][0], L[-1][1]; poser(pluie(b - a + .25, r in DEDANS), a, .085 if r in DEDANS else .105)
 poser(moteur(d(6) - 0 + .4), 0, .035); poser(moteur(f(6) - d(6), 62, 34), d(6), .035); poser(moteur(d(14) - d(8) + .2, 40, 68), d(8), .036); poser(moteur(fin - d(21)), d(21), .026); poser(moteur(e(21) - e(20) + .3, 70, 95), e(20), .02)
-for a, b in ((d(2), d(6)), (d(8), d(14)), (d(21, 2), d(22))): [poser(balai(), q, .075, -.4 if i % 2 else .4) for i, q in enumerate(np.arange(a, b, .604)) if a == b or not e(2) - .3 < q < e(3)]
+for a, b in ((d(2), d(6)), (d(8), d(14)), (d(21, 2), d(22))): [poser(balai(), q, .075, -.4 if i % 2 else .4) for i, q in enumerate(np.arange(a, b, .604))]
 [poser(tonnerre(1.6), q * D0[0], v, w) or poser(claque(), q * D0[0], .5 * v, w) for q, v, w in ((0, .55, -.3), (.36, .7, .4), (.68, .95, 0))]; poser(cri(.5), .68 * D0[0], .05); poser(tonnerre(3), d(1, 1) + .1, .4); poser(boum, d(1), .5); poser(cloche(147), d(5, 2), .05); poser(boum, d(5, 1), .35); poser(coeur, d(5, 2), .8)
 poser(crisse(.5), d(6), .035, -.3); poser(portiere(), d(8) - .35, .40, .5); [poser(goutte(), d(8, 1) + .1 + k * .31, .07, .4) for k in range(4)]; poser(coeur, d(10), .9); poser(coeur, d(11, 1) + .1, .9); poser(cloche(123), d(11, 1), .05)
 poser(vent(d(14) - d(12)), d(12), .12); poser(boum, d(12), .55); poser(A.bande.bruit("montee"), d(13), .5)
 poser(cri(.5), F[14] - .05, .12); poser(cri(.45), F[14] - .02, .07, .6); poser(tonnerre(2.5), F[14] - .05, .16); poser(boum, F[14], .3)
 poser(crisse(max(.8, f(15, 1) - d(15))), d(15) + .1, .045); poser(crisse(1.2), F[15] + .05, .15, -.4); poser(crisse(1.0), F[15] + .45, .13, .5); poser(crisse(.6), d(15, 2), .12); poser(boum, arret, 1.0); poser(coup(60), arret, .7); poser(tonnerre(3), arret - .02, 1.0); poser(claque(), arret, .5); poser(cloche(110), arret + .05, .10); poser(vent(1.6), arret, .22)
-poser(boum, e(2), .8); poser(tonnerre(2), e(2) + .42, .5); [poser(poc(420 + 14 * k), e(2) + .2 + k * .032, .05) for k in range(20)]; poser(tonnerre(2.2), d(1) + .35, .45, -.5); poser(claque(), d(1) + .35, .25, -.5); poser(tonnerre(2.2), d(7) + .7, .35, .5)
+poser(tonnerre(2.2), d(1) + .35, .45, -.5); poser(claque(), d(1) + .35, .25, -.5); poser(tonnerre(2.2), d(7) + .7, .35, .5)
 [poser(gel(1.3), q, .10, w) for q, w in ((d(8), -.6), (d(8, 1), .6), (d(10), 0), (d(11, 1), -.4), (d(12), .4))]; poser(claque(), d(8) + .2, .2, .5); poser(souffle(.8), d(8), .12, .5)
-[poser(papier_(), q, .16, w) for q, w in ((e(20), -.4), (e(20, 1), .3), (e(21), 0), (e(23), .3))]; poser(vent(1.4), e(21), .16); L22 = (e(23) - e(22)) / 4; [(poser(papier_(), e(22) + k * L22, .15), poser(cloche(330 + 40 * k), e(22) + k * L22, .05), poser(souffle(.7), e(22) + (k + .15) * L22, .09)) for k in range(4)]
+[poser(papier_(), q, .16, w) for q, w in ((e(20), -.4), (e(20, 1), .3), (e(21), 0), (d(19), .3))]; poser(vent(1.4), e(21), .16); L22 = (d(19) - e(22)) / 4; [(poser(papier_(), e(22) + k * L22, .15), poser(cloche(330 + 40 * k), e(22) + k * L22, .05), poser(souffle(.7), e(22) + (k + .15) * L22, .09)) for k in range(4)]
 poser(vent(d(17) - d(16) + .6, .3), d(16), .30); [poser(poc(180 - 12 * k), d(16) + .3 + k * .28, .10 * .85 ** k, .3) for k in range(8)]; poser(tonnerre(3), d(16, 1) + .4, .7)
-poser(boum, d(18) + .25, .5); [poser(goutte(), q, .12, .5) for q in np.arange(d(18) + .5, d(20), .52) if not e(20) - .2 < q < e(23)]; poser(clic(), d(19, 1) + .25, .22); poser(coeur, d(20), 1.0)
+poser(boum, d(18) + .25, .5); [poser(goutte(), q, .12, .5) for q in np.arange(d(18) + .5, d(20), .52) if not e(20) - .2 < q < d(19)]; poser(clic(), d(19, 1) + .25, .22); poser(coeur, d(20), 1.0)
 a22 = d(22, 1) + (f(22, 1) - d(22, 1)) * .56; poser(souffle(.6), a22 - .6, .10, .5); poser(clic(), a22, .75); poser(coup(120), a22, .22); poser(tonnerre(2.5), a22 + .15, .25)
 def morceau(nom, a, b, v, depart=0.0, entree=.5, sortie=.4):
     x = A.lire(dossier / f"musique/{nom}.wav").astype(np.float64); x *= .17 / (np.sqrt((x ** 2).mean()) + 1e-9); k = int((b - a) * SR); y = np.take(x, np.arange(int(depart * SR), int(depart * SR) + k), mode="wrap") * v

@@ -42,3 +42,12 @@ Varier le retournement : ne jamais refaire deux fois de suite « le monstre éta
 ## Animation (depuis le 29/12/2026) : tout se calcule ici, sans compte ni quota
 `studio/animer_wan.py` : Wan 2.2 5B Turbo (Apache 2.0) sur processeur. Ni clé, ni Kaggle, ni ordinateur de la personne propriétaire (portable sans carte NVIDIA).
 Ne plus lui demander de créer de compte ou de clé : elle veut que l'agent se débrouille seul.
+
+## À reprendre de la référence, dans chaque film (demande du 29/12/2026, 23 h)
+1. **Préparation en macro** : les 3 premières secondes montrent un geste précis et menaçant (doigts, métal, mécanisme), très détaillé.
+2. **Voyage** : la caméra part de cet objet et file avec lui jusqu'à la victime, sans coupe apparente.
+3. **Regard** : un très gros plan d'œil au moment où tout bascule.
+4. **Échelles extrêmes** : macro, puis vue immense, puis macro. Jamais deux plans de même taille à la suite.
+5. **Trait** : milliers de griffures à l'encre, contours tremblés, pas de contour propre de dessin animé, pas d'aplat lisse.
+6. Un décor plein de vie : corbeaux, fumée, cartes, éclats, tissus au vent.
+On ne reprend ni le tireur, ni la balle, ni le baiser.

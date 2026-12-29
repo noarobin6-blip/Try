@@ -1,5 +1,5 @@
 {
- "style": "Frame from a dark hand-drawn 2D animated film. Black dip-pen ink drawing, dense nervous cross-hatching, scratchy uneven outlines, softly painted background, film grain. Colours: soot black, deep petrol blue-green night, a little dim amber light. The only red in the image is the thin crimson thread. High contrast, dramatic cinematic composition, no text. ",
+ "style": "Frame from a dark hand-drawn animated short film. Everything is drawn with thousands of rough nervous black ink pen scratches: dense messy cross-hatching, scribbled overlapping lines like an old etching, shaky uneven contours, no clean cartoon outline, no smooth flat areas. Muted painted background, smoky murky sky, film grain, deep vignette. Colours: soot black, murky petrol green-grey night, dirty bone white, a dim ember-orange glow far away. The thin thread is the only vivid colour: bright crimson red. Extreme cinematic framing, strong depth, no text. ",
  "images": {
   "h": {
    "texte": "The same character, full body, standing, on a plain flat empty mid-grey studio background, nothing else. His black scarf is wrapped up over his nose and mouth.",
@@ -47,11 +47,8 @@
    "graine": 34
   },
   "s02": {
-   "texte": "Extreme close-up, lying in bed in the dark, face of the gaunt man of the reference image (messy black hair, long paper-white face, huge round bare white eyes with tiny pupils, no glasses, white nightshirt, high black scarf hiding his mouth). One crimson thread crosses the frame diagonally in front of his face. His eyes are wide open in terror.",
-   "refs": [
-    "h"
-   ],
-   "geste": "He is asleep then his huge eyes snap wide open, his pupils shrink, his head is jerked sideways and he is dragged out of frame by the thread, camera shakes. Smooth fluid hand-drawn 2D animation, the drawing style never changes, no 3D.",
+   "texte": "Extreme macro close-up filling the whole frame: one huge round bone-white eye of a terrified gaunt man, tiny black pinpoint pupil, deep dark hatched wrinkles and rings all around it, black hair strands; a single taut crimson red thread is reflected in the eyeball and crosses the frame.",
+   "geste": "The eyelid is half closed, then the huge eye snaps wide open, the pupil shrinks to a dot, the wrinkles tense, the crimson thread vibrates. Smooth fluid hand-drawn 2D animation, inked scratchy lines, the drawing style never changes, no 3D.",
    "taille": [
     576,
     1024
@@ -71,7 +68,7 @@
    "graine": 36
   },
   "s04": {
-   "texte": "Front view, wide angle, wet cobblestone street of a crooked gothic town at night: the gaunt man of the reference image is lifted off his feet and dragged flying forward towards us, his body horizontal in the air, one arm stretched ahead by a taut vivid crimson thread tied to his finger, his high black scarf completely covers his mouth and nose, bare feet, white nightshirt whipping, water splashes.",
+   "texte": "Low wide angle in a narrow crooked gothic street at night: the gaunt man of the reference image is dragged on his belly, flying just above the wet cobblestones head first towards the camera, one arm stretched far ahead, a bright crimson thread tied to his finger pulls him forward past the camera, white nightshirt whipping behind, huge terrified round eyes, the high black scarf covers his nose and mouth completely, water spray and sparks.",
    "refs": [
     "h"
    ],
@@ -107,7 +104,7 @@
    "graine": 39
   },
   "s07": {
-   "texte": "Extreme close-up: big rusty black scissors open around one single taut crimson thread, held by two trembling bony white hands, dark foggy sky behind.",
+   "texte": "Extreme macro close-up, very detailed: old rusty black iron scissors, pitted metal, screw in the middle, blades open around a single bright taut crimson red thread, long bony white fingers squeezing the handles, murky night sky.",
    "geste": "The hands tremble, the rusty scissors close and cut the crimson thread, the thread snaps apart with a whip motion and the two ends fly away. Smooth fluid hand-drawn 2D animation, the drawing style never changes, no 3D.",
    "taille": [
     576,
@@ -248,6 +245,24 @@
     1024
    ],
    "images_wan": 33
+  },
+  "a01": {
+   "texte": "Extreme macro close-up, very detailed: enormous long bony skeletal white fingers with cracked nails slowly turn the crank of an old dark iron and wood winch, toothed gear wheels, rust, screws; a single bright crimson red thread winds tightly around the wooden spool and stretches out of the frame, murky night sky with ember glow behind.",
+   "geste": "The long bony fingers slowly turn the crank of the old winch, the gear teeth click one by one, the crimson thread winds tight on the spool and vibrates, tiny dust falls, slow camera push in. Smooth fluid hand-drawn 2D animation, inked scratchy lines, the drawing style never changes, no 3D.",
+   "taille": [
+    576,
+    1024
+   ],
+   "graine": 61
+  },
+  "a02": {
+   "texte": "Vertiginous view from above gliding over hundreds of crooked gothic rooftops and smoking chimneys at night: one single straight taut crimson red thread runs from the foreground far away across the whole town and enters the only lit small attic window in the distance, crows flying, ember glow on the horizon.",
+   "geste": "Fast continuous camera flight along the crimson thread over the crooked rooftops, between smoking chimneys, crows scatter, towards the small lit attic window which grows bigger and bigger. Smooth fluid hand-drawn 2D animation, inked scratchy lines, the drawing style never changes, no 3D.",
+   "taille": [
+    576,
+    1024
+   ],
+   "graine": 62
   }
  }
 }

@@ -33,3 +33,12 @@ Varier le retournement : ne jamais refaire deux fois de suite « le monstre éta
   Quota par jour : 5 min gratuites, 40 min avec PRO (9 $/mois). LTX-2.5 : usage commercial gratuit sous 10 M$ de revenus.
 - Higgsfield : Starter 19 $ = 270 crédits ; Seedance 2.5 = 35 crédits les 5 s en 720p, donc moins d'une vidéo de 40 s par mois avec les reprises. Pas adapté à une vidéo par jour.
 - Étiquette : TikTok demande de signaler l'IA **réaliste** ; ce style ne l'est pas. Ne rien maquiller ; répondre honnêtement si la question est posée.
+
+## Mise en scène reprise de la référence (demande du 29/12/2026 : « recopie bien la façon d'aborder la vidéo »)
+1. Gros plan mécanique : le « chasseur » prépare son geste (0-2 s). 2. Grand plan qui recule et révèle le lieu. 3. Ce qu'il regarde : la proie, vue par lui.
+4. Très gros plan sur l'œil. 5. **Creux de silence**, puis le geste violent. 6. La caméra **suit l'objet** à toute vitesse, de lieu en lieu.
+7. L'objet atteint sa cible : ce n'est pas ce qu'on croyait. On copie ce déroulé et le soin du son ; jamais l'histoire, les personnages ni les images.
+
+## Animation (depuis le 29/12/2026) : tout se calcule ici, sans compte ni quota
+`studio/animer_wan.py` : Wan 2.2 5B Turbo (Apache 2.0) sur processeur. Ni clé, ni Kaggle, ni ordinateur de la personne propriétaire (portable sans carte NVIDIA).
+Ne plus lui demander de créer de compte ou de clé : elle veut que l'agent se débrouille seul.

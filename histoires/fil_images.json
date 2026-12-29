@@ -71,7 +71,7 @@
    "graine": 36
   },
   "s04": {
-   "texte": "Dynamic front view, wide angle: the gaunt man of the reference image (messy black hair, long paper-white face, huge round bare white eyes with tiny pupils, no glasses, white nightshirt, high black scarf hiding his mouth) is dragged flying horizontally just above the wet cobblestones of a narrow crooked gothic street straight towards the camera, one arm stretched ahead holding the taut crimson thread, nightshirt whipping, puddle splashes, blurred houses on both sides.",
+   "texte": "Front view, wide angle, wet cobblestone street of a crooked gothic town at night: the gaunt man of the reference image is lifted off his feet and dragged flying forward towards us, his body horizontal in the air, one arm stretched ahead by a taut vivid crimson thread tied to his finger, his high black scarf completely covers his mouth and nose, bare feet, white nightshirt whipping, water splashes.",
    "refs": [
     "h"
    ],
@@ -80,7 +80,7 @@
     576,
     1024
    ],
-   "graine": 37
+   "graine": 77
   },
   "s05": {
    "texte": "the gaunt man of the reference image (messy black hair, long paper-white face, huge round bare white eyes with tiny pupils, no glasses, white nightshirt, high black scarf hiding his mouth) clings with one arm around a bent iron street lamp glowing amber, his body stretched horizontal in the air like a flag, his other arm pulled up towards the sky by a taut crimson thread disappearing into the fog above the roofs.",
@@ -125,7 +125,8 @@
     576,
     1024
    ],
-   "graine": 41
+   "graine": 41,
+   "images_wan": 61
   },
   "s09": {
    "texte": "Epic wide shot from behind: a tiny man in a white nightshirt stands on a rooftop, in front of him an enormous tidal wave of black water as high as a mountain fills the whole sky, its crest curling with white foam scratches, about to crash over the small crooked gothic town with amber windows below.",
@@ -134,7 +135,8 @@
     576,
     1024
    ],
-   "graine": 42
+   "graine": 42,
+   "images_wan": 73
   },
   "s10": {
    "texte": "Epic wide shot: the colossal creature made of black ragged ink with a small tilted plank-shaped paper-white face, two round white eyes, no mouth, very long thin arms and bony white fingers stands waist-deep in the black flood among drowned gothic rooftops, both arms raised high, dozens of thin crimson threads run from its fingers down to many tiny people in white nightshirts, lifted out of the water and carried through the air to safety.",
@@ -146,7 +148,8 @@
     576,
     1024
    ],
-   "graine": 43
+   "graine": 43,
+   "images_wan": 73
   },
   "s11": {
    "texte": "On a steep rooftop at the edge of the black rising water: the gaunt man of the reference image (messy black hair, long paper-white face, huge round bare white eyes with tiny pupils, no glasses, white nightshirt, high black scarf hiding his mouth) leans back with all his strength and pulls with both hands on a crimson thread that goes straight down into the dark water. Beside him two gigantic bony white fingers of the creature pinch the same thread and help him.",
@@ -181,7 +184,8 @@
     576,
     1024
    ],
-   "graine": 46
+   "graine": 46,
+   "images_wan": 73
   },
   "s14": {
    "texte": "Extreme close-up: two gigantic bony white fingertips delicately tie a tiny knot of crimson thread around the index finger of a man's bony white hand, warm amber dawn light, dark blurred background.",
@@ -191,6 +195,59 @@
     1024
    ],
    "graine": 47
+  },
+  "a1": {
+   "texte": "Extreme macro close-up, night: gigantic bony bone-white fingers with cracked nails slowly pull a thin vivid crimson thread off a huge old wooden spool, thread stretched taut between two fingertips, black ragged sleeves, dark foggy sky behind, tiny gothic rooftops far below out of focus.",
+   "geste": "The gigantic bony fingers pull the crimson thread off the spool, the wooden spool spins fast, the thread stretches taut and vibrates between the fingertips. Smooth fluid hand-drawn 2D animation, the drawing style never changes, no 3D.",
+   "graine": 61,
+   "taille": [
+    576,
+    1024
+   ],
+   "images_wan": 49
+  },
+  "a2": {
+   "texte": "Epic very wide shot at night: the colossal creature of the reference image (black ragged ink body, small tilted plank-shaped paper-white face, two round white eyes, no mouth, very long thin arms, bony white fingers) crouches like a gargoyle on top of the highest cathedral tower, far above a huge sprawling crooked gothic city with tiny amber windows, its black rags streaming in the wind, one long arm holding a crimson thread that goes down into the city, hundreds of crows swirling around.",
+   "geste": "The camera flies backwards revealing the immense city, the creature's black rags stream in the wind, hundreds of crows swirl around it, it slowly bends down towards the city. Smooth fluid hand-drawn 2D animation, the drawing style never changes, no 3D.",
+   "graine": 62,
+   "taille": [
+    576,
+    1024
+   ],
+   "images_wan": 61,
+   "refs": [
+    "c"
+   ]
+  },
+  "a3": {
+   "texte": "Inside a small dark attic bedroom at night, seen from behind the bed: a man sleeps under a dark blanket, a thin crimson thread tied to his finger leads to the window. Outside the window, one single gigantic round white eye with a tiny black pupil fills the whole window and stares inside. Terrifying, cold blue light.",
+   "geste": "The gigantic white eye outside the window moves slowly, its tiny pupil searches the room, then stops and stares at the sleeping man, the light changes, the man breathes in his sleep. Smooth fluid hand-drawn 2D animation, the drawing style never changes, no 3D.",
+   "graine": 63,
+   "taille": [
+    576,
+    1024
+   ],
+   "images_wan": 61
+  },
+  "a4": {
+   "texte": "Extreme close-up of one gigantic round white eye with a tiny black pupil in a cracked paper-white plank-shaped face, dense black ink hatching all around, a tiny amber window reflected in the eye.",
+   "geste": "The eyelid lowers slowly, the pupil shrinks to a dot, the eye narrows with focus, the reflection glints. Smooth fluid hand-drawn 2D animation, the drawing style never changes, no 3D.",
+   "graine": 64,
+   "taille": [
+    576,
+    1024
+   ],
+   "images_wan": 41
+  },
+  "a5": {
+   "texte": "Close-up at night: a gigantic bony white hand clenched around a taut vivid crimson thread, pulled back like a bow string, black ragged sleeve, crows, dark sky, enormous tension.",
+   "geste": "The giant hand suddenly yanks the crimson thread backwards with a violent jerk, the thread whips, crows burst away. Smooth fluid hand-drawn 2D animation, the drawing style never changes, no 3D.",
+   "graine": 65,
+   "taille": [
+    576,
+    1024
+   ],
+   "images_wan": 33
   }
  }
 }

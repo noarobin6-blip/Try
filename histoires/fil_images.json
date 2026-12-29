@@ -47,20 +47,20 @@
    "graine": 34
   },
   "s02": {
-   "texte": "Extreme macro close-up filling the whole frame: one huge round bone-white eye of a terrified gaunt man, tiny black pinpoint pupil, deep dark hatched wrinkles and rings all around it, black hair strands; a single taut crimson red thread is reflected in the eyeball and crosses the frame.",
-   "geste": "The eyelid is half closed, then the huge eye snaps wide open, the pupil shrinks to a dot, the wrinkles tense, the crimson thread vibrates. Smooth fluid hand-drawn 2D animation, inked scratchy lines, the drawing style never changes, no 3D.",
+   "texte": "Extreme macro close-up: one huge round bone-white eye of a terrified gaunt man, tiny black pinpoint pupil in an empty white eyeball, no iris colour, deep dark scribbled wrinkles and rings all around it, wild black hair strands falling over it, dark background.",
+   "geste": "The huge eye snaps wide open. The tiny pupil trembles and darts to the side. The wrinkles tighten. Dark inked hand-drawn 2D animation, scratchy pen lines, the drawing style stays identical.",
    "taille": [
     576,
     1024
    ],
-   "graine": 35
+   "graine": 77
   },
   "s03": {
    "texte": "Exterior night, low angle: the gaunt man of the reference image (messy black hair, long paper-white face, huge round bare white eyes with tiny pupils, no glasses, white nightshirt, high black scarf hiding his mouth) bursts out through a small attic window of a tall crooked gothic house, arm stretched ahead, pulled by a taut crimson thread tied to his finger, broken glass and wooden splinters exploding around him, crows flying off.",
    "refs": [
     "h"
    ],
-   "geste": "The man shoots out of the exploding window towards the camera and flies past, pulled by the thread, glass shards tumble through the air, crows burst away. Smooth fluid hand-drawn 2D animation, the drawing style never changes, no 3D.",
+   "geste": "The man is violently pulled out through the window by the red thread. Glass shards fly in all directions. Crows burst away. Dark inked hand-drawn 2D animation, scratchy pen lines, the drawing style stays identical.",
    "taille": [
     576,
     1024
@@ -68,23 +68,23 @@
    "graine": 36
   },
   "s04": {
-   "texte": "Low wide angle in a narrow crooked gothic street at night: the gaunt man of the reference image is dragged on his belly, flying just above the wet cobblestones head first towards the camera, one arm stretched far ahead, a bright crimson thread tied to his finger pulls him forward past the camera, white nightshirt whipping behind, huge terrified round eyes, the high black scarf covers his nose and mouth completely, water spray and sparks.",
+   "texte": "Low wide angle, front view, narrow crooked gothic street at night with wet cobblestones: the gaunt man of the reference image is pulled through the air towards the camera, body horizontal, one arm stretched far ahead, a single bright crimson red thread knotted around the wrist of this hand goes out of the frame at the bottom right corner. White nightshirt whipping behind him, wide terrified round eyes, high black scarf covering his mouth and chin. Water spray, sparks.",
    "refs": [
     "h"
    ],
-   "geste": "Fast tracking shot moving backwards down the street in front of the man as he is dragged flying at full speed, houses rush past on both sides, his nightshirt whips violently, water splashes, his legs kick. Smooth fluid hand-drawn 2D animation, the drawing style never changes, no 3D.",
+   "geste": "The man is dragged at full speed along the wet street towards the camera, houses rushing past behind him. Water sprays up on both sides, his white nightshirt whips in the wind. Dark inked hand-drawn 2D animation, scratchy pen lines, the drawing style stays identical.",
    "taille": [
     576,
     1024
    ],
-   "graine": 77
+   "graine": 78
   },
   "s05": {
    "texte": "the gaunt man of the reference image (messy black hair, long paper-white face, huge round bare white eyes with tiny pupils, no glasses, white nightshirt, high black scarf hiding his mouth) clings with one arm around a bent iron street lamp glowing amber, his body stretched horizontal in the air like a flag, his other arm pulled up towards the sky by a taut crimson thread disappearing into the fog above the roofs.",
    "refs": [
     "h"
    ],
-   "geste": "His body flaps like a flag in the wind, the lamp post bends and creaks, his fingers slip one by one, then he is ripped away upwards into the fog, the lamp swings. Smooth fluid hand-drawn 2D animation, the drawing style never changes, no 3D.",
+   "geste": "The man holds on to the street lamp while the red thread pulls him up. His body and nightshirt flap in the strong wind like a flag. The lamp swings. Dark inked hand-drawn 2D animation, scratchy pen lines, the drawing style stays identical.",
    "taille": [
     576,
     1024
@@ -96,7 +96,7 @@
    "refs": [
     "c"
    ],
-   "geste": "The fog slowly parts, the gigantic creature leans down closer and closer towards the camera, its round eyes open wide, its long fingers wind the crimson thread. Smooth fluid hand-drawn 2D animation, the drawing style never changes, no 3D.",
+   "geste": "The gigantic creature slowly leans down towards the camera, its white face coming closer, its round eyes staring. Fog drifts between the houses. Its arms stay still on the roofs. Dark inked hand-drawn 2D animation, scratchy pen lines, the drawing style stays identical.",
    "taille": [
     576,
     1024
@@ -105,7 +105,7 @@
   },
   "s07": {
    "texte": "Extreme macro close-up, very detailed: old rusty black iron scissors, pitted metal, screw in the middle, blades open around a single bright taut crimson red thread, long bony white fingers squeezing the handles, murky night sky.",
-   "geste": "The hands tremble, the rusty scissors close and cut the crimson thread, the thread snaps apart with a whip motion and the two ends fly away. Smooth fluid hand-drawn 2D animation, the drawing style never changes, no 3D.",
+   "geste": "The rusty scissors slowly close and cut the red thread. The two ends of the thread spring apart. Dark inked hand-drawn 2D animation, scratchy pen lines, the drawing style stays identical.",
    "taille": [
     576,
     1024
@@ -117,7 +117,7 @@
    "refs": [
     "h"
    ],
-   "geste": "He breathes heavily, the cut thread falls limp, then he freezes, and slowly turns his head to look behind him. The fog behind him darkens. Smooth fluid hand-drawn 2D animation, the drawing style never changes, no 3D.",
+   "geste": "The man kneels on the roof, breathing heavily. He slowly turns his head to look behind him. Clouds move in the sky. Dark inked hand-drawn 2D animation, scratchy pen lines, the drawing style stays identical.",
    "taille": [
     576,
     1024
@@ -127,7 +127,7 @@
   },
   "s09": {
    "texte": "Epic wide shot from behind: a tiny man in a white nightshirt stands on a rooftop, in front of him an enormous tidal wave of black water as high as a mountain fills the whole sky, its crest curling with white foam scratches, about to crash over the small crooked gothic town with amber windows below.",
-   "geste": "The gigantic black wave rises higher and curls over the town, foam flies, houses break apart under it, the tiny man steps back, his nightshirt blows in the wind. Smooth fluid hand-drawn 2D animation, the drawing style never changes, no 3D.",
+   "geste": "The gigantic black wave rises and slowly curls over the small town. White foam flies from its crest. The tiny man's clothes blow in the wind. Dark inked hand-drawn 2D animation, scratchy pen lines, the drawing style stays identical.",
    "taille": [
     576,
     1024
@@ -140,7 +140,7 @@
    "refs": [
     "c"
    ],
-   "geste": "The creature slowly raises its arms, all the crimson threads pull tight, dozens of tiny people are lifted out of the black water into the sky, waves crash against its body. Smooth fluid hand-drawn 2D animation, the drawing style never changes, no 3D.",
+   "geste": "The gigantic creature slowly raises its arms. The red threads pull tight and lift the tiny people up out of the black water. Waves roll around its legs. Dark inked hand-drawn 2D animation, scratchy pen lines, the drawing style stays identical.",
    "taille": [
     576,
     1024
@@ -154,7 +154,7 @@
     "h",
     "c"
    ],
-   "geste": "The man pulls with all his strength, step by step backwards, the giant fingers pull too, the thread vibrates, the black water bubbles and ripples. Smooth fluid hand-drawn 2D animation, the drawing style never changes, no 3D.",
+   "geste": "The man pulls hard on the red thread with both hands, leaning back. The black water ripples where the thread goes in. Dark inked hand-drawn 2D animation, scratchy pen lines, the drawing style stays identical.",
    "taille": [
     576,
     1024
@@ -163,7 +163,7 @@
   },
   "s12": {
    "texte": "Close-up of the surface of black water at night: a small white child's hand with a crimson thread tied around its finger bursts out of the water, and a long bony white adult hand grabs it, splashes.",
-   "geste": "The small hand rises out of the black water, the big hand grabs it firmly and pulls it up, water streams down, splashes. Smooth fluid hand-drawn 2D animation, the drawing style never changes, no 3D.",
+   "geste": "The big hand pulls the small hand up out of the black water. Water splashes and runs down the arm. Ripples spread. Dark inked hand-drawn 2D animation, scratchy pen lines, the drawing style stays identical.",
    "taille": [
     576,
     1024
@@ -171,22 +171,22 @@
    "graine": 45
   },
   "s13": {
-   "texte": "Tender close shot on a rooftop: the gaunt man of the reference image (messy black hair, long paper-white face, huge round bare white eyes with tiny pupils, no glasses, white nightshirt, high black scarf hiding his mouth) kneels and hugs the small boy with a big round white head, round white eyes, short black hair, striped dark pyjamas and a black scarf wrapped up over his mouth tightly against him, both soaked, eyes closed. Above them the plank-shaped white face of the creature bends down gently, faint amber dawn light in the fog.",
+   "texte": "Tender close shot at dawn on a wet rooftop: the gaunt man of the reference image kneels and holds the small boy of the second reference against his chest, the boy rests his big round head on the man's shoulder, both eyes half closed, both wet, high black scarves covering their mouths. A thin crimson red thread joins their two wrists. Warm ember light on the horizon, calm black water far below.",
    "refs": [
     "h",
     "e"
    ],
-   "geste": "The man hugs the boy tighter, rocks slowly, the giant white face lowers gently above them and blinks, warm dawn light grows. Smooth fluid hand-drawn 2D animation, the drawing style never changes, no 3D.",
+   "geste": "The man hugs the child tightly and gently rocks him. Their hair moves in the wind. Warm light slowly grows on the horizon. Dark inked hand-drawn 2D animation, scratchy pen lines, the drawing style stays identical.",
    "taille": [
     576,
     1024
    ],
-   "graine": 46,
+   "graine": 79,
    "images_wan": 73
   },
   "s14": {
    "texte": "Extreme close-up: two gigantic bony white fingertips delicately tie a tiny knot of crimson thread around the index finger of a man's bony white hand, warm amber dawn light, dark blurred background.",
-   "geste": "The giant fingertips gently tighten the tiny knot around the finger, let go and move away, the hand relaxes, then suddenly the thread is pulled taut again. Smooth fluid hand-drawn 2D animation, the drawing style never changes, no 3D.",
+   "geste": "The fingers gently tighten the small red knot around the finger, then slowly move away. The red thread pulls tight. Dark inked hand-drawn 2D animation, scratchy pen lines, the drawing style stays identical.",
    "taille": [
     576,
     1024
@@ -205,7 +205,7 @@
   },
   "a2": {
    "texte": "Epic very wide shot at night: the colossal creature of the reference image (black ragged ink body, small tilted plank-shaped paper-white face, two round white eyes, no mouth, very long thin arms, bony white fingers) crouches like a gargoyle on top of the highest cathedral tower, far above a huge sprawling crooked gothic city with tiny amber windows, its black rags streaming in the wind, one long arm holding a crimson thread that goes down into the city, hundreds of crows swirling around.",
-   "geste": "The camera flies backwards revealing the immense city, the creature's black rags stream in the wind, hundreds of crows swirl around it, it slowly bends down towards the city. Smooth fluid hand-drawn 2D animation, the drawing style never changes, no 3D.",
+   "geste": "The dark creature crouches at the top of the cathedral, its black rags whipping in the wind. Crows circle around the tower. The camera slowly pulls back. Dark inked hand-drawn 2D animation, scratchy pen lines, the drawing style stays identical.",
    "graine": 62,
    "taille": [
     576,
@@ -218,7 +218,7 @@
   },
   "a3": {
    "texte": "Inside a small dark attic bedroom at night, seen from behind the bed: a man sleeps under a dark blanket, a thin crimson thread tied to his finger leads to the window. Outside the window, one single gigantic round white eye with a tiny black pupil fills the whole window and stares inside. Terrifying, cold blue light.",
-   "geste": "The gigantic white eye outside the window moves slowly, its tiny pupil searches the room, then stops and stares at the sleeping man, the light changes, the man breathes in his sleep. Smooth fluid hand-drawn 2D animation, the drawing style never changes, no 3D.",
+   "geste": "A man sleeps. Behind the window, the gigantic eye slowly moves and looks down at him, its pupil shrinks. The red thread pulls tight. The blanket breathes gently. Dark inked hand-drawn 2D animation, scratchy pen lines, the drawing style stays identical.",
    "graine": 63,
    "taille": [
     576,
@@ -248,7 +248,7 @@
   },
   "a01": {
    "texte": "Extreme macro close-up, very detailed: enormous long bony skeletal white fingers with cracked nails slowly turn the crank of an old dark iron and wood winch, toothed gear wheels, rust, screws; a single bright crimson red thread winds tightly around the wooden spool and stretches out of the frame, murky night sky with ember glow behind.",
-   "geste": "The long bony fingers slowly turn the crank of the old winch, the gear teeth click one by one, the crimson thread winds tight on the spool and vibrates, tiny dust falls, slow camera push in. Smooth fluid hand-drawn 2D animation, inked scratchy lines, the drawing style never changes, no 3D.",
+   "geste": "The bony hand slowly turns the old rusty wheel. The red thread pulls tight and trembles. Smoke drifts. The camera slowly pushes in. Dark inked hand-drawn 2D animation, scratchy pen lines, the drawing style stays identical.",
    "taille": [
     576,
     1024
@@ -257,7 +257,7 @@
   },
   "a02": {
    "texte": "Vertiginous view from above gliding over hundreds of crooked gothic rooftops and smoking chimneys at night: one single straight taut crimson red thread runs from the foreground far away across the whole town and enters the only lit small attic window in the distance, crows flying, ember glow on the horizon.",
-   "geste": "Fast continuous camera flight along the crimson thread over the crooked rooftops, between smoking chimneys, crows scatter, towards the small lit attic window which grows bigger and bigger. Smooth fluid hand-drawn 2D animation, inked scratchy lines, the drawing style never changes, no 3D.",
+   "geste": "The camera flies forward fast over the rooftops, following the straight red thread, towards the small lit window. Smoke rises from the chimneys, crows fly away. Dark inked hand-drawn 2D animation, scratchy pen lines, the drawing style stays identical.",
    "taille": [
     576,
     1024

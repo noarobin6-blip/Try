@@ -1,3 +1,5 @@
+> **REMPLACÉ le 30/12/2026.** La personne propriétaire donne désormais la priorité à la rétention : suivre `suivi/methode-retention.md` (vidéos 3D « Tu construis… sauf que… », une par jour). Ce qui suit est gardé pour mémoire et ne doit plus guider la production quotidienne.
+
 # Notre signature : « Suis le rouge »  (fixée le 29/12/2026 à la demande de la personne propriétaire)
 
 Référence donnée : « Shot for the finish », @kill.frames (Instagram, 17 k j'aime, étiqueté « Contenu IA »).

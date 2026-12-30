@@ -1,0 +1,84 @@
+# Garder les gens jusqu'au bout : la méthode @mrmars30, décortiquée (30/12/2026)
+
+**L'essentiel : il ne raconte pas une histoire, il fait construire quelque chose au spectateur, et chaque solution crée un nouveau problème.** On ne part pas, parce qu'il y a toujours un problème ouvert.
+
+## 0. Comment cette étude a été faite
+Les **six vidéos de sa fiche publique** ont été regardées en entier, transcrites mot à mot et mesurées (coupes, mouvement, silences) le 30/12/2026. Compte : 24 500 abonnés, 894 000 j'aime. Sa biographie dit : **« Je fais ces vidéos 3D avec Claude »**. Même outil que nous.
+
+## 1. Ses chiffres et sa structure (mesurés)
+| Vidéo | Vues | J'aime | Mots/min | Problèmes | Écart moyen | Coupes franches | Le réel arrive à |
+|---|---|---|---|---|---|---|---|
+| Puits | 599 800 | 9,7 % | 239 | 4 | 10 s | 0 | 91 % |
+| Immeuble | 566 400 | 8,2 % | 206 | 6 | 18 s | 2 | 78 % |
+| Snack-bar | 414 800 | 5,3 % | 233 | 6 | 11 s | 0 | 84 % |
+| Jardin-pays | 242 900 | 6,8 % | 216 | 7 | 12 s | 0 | 79 % |
+| Source chaude | 70 400 | 4,0 % | 229 | 7 | 10 s | 1 | 75 % |
+| Spitfire | 33 400 | 5,1 % | 242 | 5 | (récit) | 1 | 93 % |
+
+**Ce que ça dit (six vidéos : des pistes, pas des lois)**
+- **La beauté ne décide pas.** Le Spitfire est son image la plus réaliste et fait le moins de vues (33 000). Le snack-bar est rudimentaire et en fait 415 000.
+- **« Tu » bat « elle ».** La seule vidéo qui raconte l'histoire de quelqu'un est la dernière. C'est ce que nous faisions.
+- **Une promesse absurde et enviable** (tour-toupie, bar dans la piscine, puits géant) bat une promesse banale (un bain dans des rochers).
+- Peu de commentaires (7 à 168) : ce n'est pas le débat qui porte ces vidéos. Le temps de visionnage est l'explication la plus probable ; lui seul peut voir sa courbe.
+
+## 2. La formule
+**Phrase 1 :** « Tu [geste simple] et t'as [résultat génial]. » **Phrase 2, avant 5 s :** « Sauf que… »
+- *Tu fais tourner un immeuble comme une toupie, et t'as un appart avec vue sur toute la ville. Sauf qu'à cette vitesse…*
+- *Tu creuses un trou dans le désert jusqu'à l'eau et t'as un puits. Sauf que l'eau…*
+- *Tu poses une clôture autour de ton jardin et tu déclares ton indépendance. Et voilà, t'as ton propre pays. Sauf que pour la France…*
+- *Si tu jettes une table de pique-nique dans ta piscine, t'as un snack-bar. Mais dès que tu t'appuies dessus…*
+
+**Le moteur, répété 4 à 7 fois :** Mais [catastrophe visible] → Alors tu [geste concret] → (« Ça, c'est une vanne. »)
+**La fin :** « ça existe vraiment » (entre 75 et 93 % de la vidéo) → un détail dingue → un gag → « Félicitations, t'as construit… » (3 vidéos sur 6).
+
+## 3. Pourquoi on reste
+1. **La boucle jamais fermée** : un nouveau problème toutes les 8 à 18 s en moyenne, juste après la solution.
+2. **« Tu »** : le spectateur est le constructeur. Partir, c'est laisser son chantier en plan.
+3. **Un seul décor qui se transforme.** 0 à 2 coupes franches en 90 s : la caméra vole, plonge, traverse les murs. L'œil n'a jamais de moment pour décrocher, et on voit l'objet grandir.
+4. **La vue en coupe** : sol tranché au premier plan, eau transparente. On voit ce qui est caché.
+5. **L'image montre le mot prononcé**, à l'instant où il est prononcé.
+6. **La catastrophe est montrée et drôle** : le canapé vole, le père prend l'eau.
+7. **Nommer après avoir montré** : « Ça, c'est une pompe de relevage. » On se sent intelligent.
+8. **Une comparaison du quotidien par idée** : toupie, torchon, pile de crêpes, périph à 18 h.
+9. **Un personnage ordinaire qui subit tout** (Paul, ton père, le chien compté comme citoyen).
+
+## 4. Fiche technique
+| | Lui | Nous |
+|---|---|---|
+| Durée | 84 à 103 s | 75 à 95 s (plus d'une minute, seuil de rémunération TikTok) |
+| Débit | 206 à 242 mots/min | 205 à 235 |
+| Mots | 328 à 352 | 290 à 350 |
+| Phrases | 7 à 11 mots en moyenne | ≤ 11 en moyenne |
+| Caméra | mouvement presque permanent, élans entre deux idées | pareil |
+| Sous-titres | au centre, 55 % de la hauteur, 1 mot (puis 2 à 3 mots, mot-clé vert) | 1 à 3 mots, mot-clé jaune |
+| Repères dessinés | flèche, croix rouge, « 0 mm », « 11 », silhouettes blanches | pareil |
+| Voix | homme jeune, ton de copain, tutoiement, « y a », « t'as » | notre voix « guide » |
+
+## 5. Avec quoi c'est fait
+De la vraie 3D calculée, pilotée par Claude selon sa biographie. Le logiciel exact n'est pas donné. Un ancien animateur de Zack D. Films décrit [Blender et des modèles réutilisés](https://supersets.chrisreillyportfolio.com/zackdfilms.php), et [un guide publié](https://theaieditpro.com/3d-explainer-shorts-claude-5-6/) conseille Three.js ou Blender. **Donc : gratuit, faisable ici, sans mains déformées, et chaque pièce resservira.**
+
+## 6. La chaîne de fabrication
+1. **Sujet** : une chose réelle qui paraît impossible, avec au moins 4 problèmes physiques et une fin étonnante. Deux sources lues.
+2. **Fin d'abord** : les deux révélations, puis les problèmes à rebours.
+3. **Texte** : `python3 studio/verifier_script.py histoires/x.json` refuse tout texte hors des règles.
+4. **Voix** : toujours la même, vive ; elle sert d'horloge.
+5. **Plans** : un par phrase au maximum, puisés dans la bibliothèque 3D (sol, eau, personnage, grue, engrenages, coupe).
+6. **Rendu, bruitages, sous-titres**, puis contrôle image et son.
+7. **Mesure à 24 h** : vues, durée moyenne, seconde où les gens partent. On garde la forme des trois meilleures.
+
+**Notre part, pour ne pas être une copie :** nos sujets, nos textes, notre personnage (Gégé, qui veut juste manger sa raclette tranquille), notre palette. TikTok ne rémunère que l'original, et reprendre ses sujets nous mettrait en concurrence directe avec lui.
+
+## 7. Sujets candidats (faits à vérifier avant écriture, sauf le n° 1)
+1. **Roue de Falkirk**, Écosse : une grande roue pour bateaux *(vérifié, texte écrit)*
+2. Plan incliné d'Arzviller, Moselle : un bateau qui monte la montagne
+3. Wuppertal, Allemagne : un train accroché par le toit
+4. Aéroport du Kansai, Japon : une piste sur une île qui s'enfonce
+5. Gibraltar : une route qui traversait la piste d'atterrissage
+6. Pont transbordeur : un pont sans route
+7. Tunnel de l'Øresund : un pont qui plonge dans la mer
+8. Maison qui se retourne pour suivre le soleil : le Heliotrop, Allemagne
+9. Ville enterrée de Coober Pedy, Australie
+10. Barrage de l'Escaut oriental, Pays-Bas : fermer la mer
+
+## 8. Limites de cette étude
+Six vidéos seulement, toutes récentes (14 au 28 décembre) : l'âge fausse un peu la comparaison des vues. Les courbes de rétention sont privées. Transcription automatique, donc à un ou deux mots près. Ses vidéos ont servi à l'analyse et ne sont ni réutilisées ni conservées dans le dépôt.

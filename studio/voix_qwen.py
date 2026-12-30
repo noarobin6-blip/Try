@@ -66,6 +66,8 @@ PERSONNAGES = {  # texte de l'extrait modèle, description de la voix
                 "Voix d'homme français extrêmement grave et caverneuse, très lente, lasse et polie, comme un vieux fonctionnaire fatigué de son métier, pince-sans-rire, presque un murmure, très naturelle."),
     "petit": ("Non, on n'a besoin de rien. Merci. Vous pouvez rentrer chez vous.",
               "Voix d'un petit garçon français de six ans, calme, sérieux et imperturbable, pince-sans-rire, un peu blasé, parle doucement, très naturelle."),
+    "guide": ("Tu prends une brouette, tu lui mets un moteur, et t'as une voiture. Sauf que, dans le premier virage, tu finis dans la haie !",
+              "Voix d'homme français de trente ans, vive, chaleureuse et complice, sourire dans la voix, débit rapide et naturel, comme un ami passionné qui explique un truc incroyable, très bien articulée, pas de ton publicitaire."),
     "doc_h": ("Il est six heures du matin. La mer est calme. À bord, personne ne sait encore ce qui va se passer.",
               "Voix d'un homme français de quarante ans, narrateur de film documentaire, grave, sobre et intime, tout près du micro, ton retenu et tendu, jamais théâtral, débit naturel de conversation, souffle audible, extrêmement naturelle."),
     "doc_f": ("Il est six heures du matin. La mer est calme. À bord, personne ne sait encore ce qui va se passer.",

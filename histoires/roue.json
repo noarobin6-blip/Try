@@ -1,0 +1,105 @@
+{
+ "titre": "La grande roue à bateaux",
+ "secret": [
+  "écosse",
+  "falkirk"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Falkirk_Wheel",
+  "https://practical.engineering/blog/2025/11/17/the-hidden-engineering-behind-the-falkirk-wheel"
+ ],
+ "scenes": [
+  {
+   "voix": "guide",
+   "texte": "Tu poses un bateau dans une baignoire, la baignoire sur une grande roue, et t'as un ascenseur à bateaux."
+  },
+  {
+   "voix": "guide",
+   "texte": "Sauf qu'au premier tour, la baignoire se retourne, et Gégé finit à l'eau avec sa raclette."
+  },
+  {
+   "voix": "guide",
+   "texte": "Et t'as pas le choix : ton canal s'arrête net, et la suite est vingt-quatre mètres plus bas. Un immeuble de huit étages."
+  },
+  {
+   "voix": "guide",
+   "texte": "Avant, y avait onze écluses. Tu fermes, tu vides, tu rouvres, onze fois."
+  },
+  {
+   "voix": "guide",
+   "texte": "Gégé partait au petit-déj, il arrivait pour le dîner."
+  },
+  {
+   "voix": "guide",
+   "texte": "Alors tu gardes ta roue."
+  },
+  {
+   "voix": "guide",
+   "texte": "Mais une baignoire pleine, c'est trois cents tonnes. Pour soulever ça, il te faut un moteur monstrueux."
+  },
+  {
+   "voix": "guide",
+   "texte": "Du coup, tu mets une deuxième baignoire en face, pile du même poids, comme une balançoire."
+  },
+  {
+   "voix": "guide",
+   "texte": "Sauf que Gégé arrive avec son gros bateau. Son côté devient plus lourd, non ?"
+  },
+  {
+   "voix": "guide",
+   "texte": "Eh ben non. Un bateau qui flotte pousse dehors exactement son poids en eau."
+  },
+  {
+   "voix": "guide",
+   "texte": "Gégé rentre, l'eau sort, et la balance bouge pas."
+  },
+  {
+   "voix": "guide",
+   "texte": "Maintenant, ta roue tourne presque toute seule. Un demi-tour, c'est l'électricité de huit bouilloires."
+  },
+  {
+   "voix": "guide",
+   "texte": "Reste la baignoire qui se retourne."
+  },
+  {
+   "voix": "guide",
+   "texte": "Alors au milieu, tu fixes une énorme roue dentée qui tourne jamais."
+  },
+  {
+   "voix": "guide",
+   "texte": "T'en mets une pareille derrière chaque baignoire, et une petite entre les deux."
+  },
+  {
+   "voix": "guide",
+   "texte": "Quand la roue penche d'un côté, les dents ramènent la baignoire de l'autre."
+  },
+  {
+   "voix": "guide",
+   "texte": "Résultat, elle reste à plat comme une table, et la raclette de Gégé bouge pas d'un millimètre."
+  },
+  {
+   "voix": "guide",
+   "texte": "Dernier souci : en haut, si t'ouvres la porte trop tôt, le canal se vide comme un lavabo."
+  },
+  {
+   "voix": "guide",
+   "texte": "Donc tu colles un joint, tu remplis d'eau l'espace entre les deux portes, et là, t'ouvres."
+  },
+  {
+   "voix": "guide",
+   "texte": "Et voilà le truc : cette roue existe vraiment, en Écosse, depuis 2002."
+  },
+  {
+   "voix": "guide",
+   "texte": "Et pour montrer que ses engrenages marchaient, l'architecte a emprunté les Lego de sa fille de huit ans."
+  },
+  {
+   "voix": "guide",
+   "texte": "Félicitations, tu viens de construire la roue de Falkirk."
+  },
+  {
+   "voix": "guide",
+   "texte": "Par contre, Gégé en est à son douzième tour. Il veut plus descendre."
+  }
+ ]
+}

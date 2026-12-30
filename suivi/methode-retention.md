@@ -132,3 +132,11 @@ Nom **Sauf quoi ?!**, identifiant `saufquoi` (paraissait libre sur TikTok et You
 - Ne plus couper les respirations ni égaliser le volume phrase par phrase ; bruitages plus bas sous la voix.
 - **Contrôler à part les deux premières secondes** : premier mot net, jamais marmonné.
 - Changer seulement l'ouverture : décaler les phrases d'un nombre entier d'images et réutiliser les images existantes.
+
+## 14. Recette « une seule question » (film du trou, 30/12/2026)
+- Un objet perdu, une question posée à la 5e seconde (« le truc sans lequel il peut pas vivre »), réponse aux trois quarts, puis une conséquence (le gel explose) et le fait réel.
+- **Un décor vertical unique**, la caméra suit ; compteur à l'écran (`prof()` dans le film + `compteur.py`) : il sert de barre de progression.
+- Un gag qui évolue à l'image (la crête s'effondre) ; fin en boucle sur la première image.
+- **La couverture ne donne jamais la réponse.** Vérifier qu'aucune particule ne passe devant l'objet révélé.
+- `freezedetect` doit rester muet jusqu'à la dernière seconde : la conclusion doit bouger autant que le reste.
+- Personnage réutilisable : `studio/atelier/julien.js` (`K.julien(scène)`).

@@ -14,3 +14,4 @@
 - 30/12/2026 : parodie sans étiquette à l'image ; musique baissée à 16 dB sous la voix dans les quatre films (versions _v2).
 - 30/12/2026 : musique 6 (« afro ») choisie pour la série, 16 dB sous la voix. Livrés : julien_construit_son_ile_v2 (tenue et coupe de la photo fournie, ouverture dans le hall), et les trois autres films en _v3.
 - 30/12/2026 (soir) : julien_dubai_voix_b.mp4 livré (79 s, voix jouée « complice » réservée à ce film, sous-titres en capitales).
+- 30/12/2026 (nuit) : « Julien saute dans le trou le plus profond du monde » livré (87 s, voix C, compteur de profondeur). À poster le 31 vers 17 h si Dubaï est en ligne le 30.

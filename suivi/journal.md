@@ -6,3 +6,5 @@
 | 2026-12-27 | 003 Jamais derrière la maire | ville à règle | 269 (8 j'aime, relevé à 15 h) | | | | publiée sur TikTok |
 | 2026-12-28 | Le géant qui comptait | conte illustré animé | | | | | postée à la main par la personne propriétaire, téléversement haute qualité ; deux envois automatiques restés bloqués « en traitement » |
 | 2026-12-28 (17 h 22) | L'Ankou | légende, pantins vectoriels, 137 s | 77 (5 j'aime, relevé à 14 h d'âge) | | | | postée à la main ; le 29/12 au matin, c'est la seule vidéo publique renvoyée par TikTok (« la maire » et « le géant » n'apparaissent plus) |
+
+- 30/12/2026 : « La grande roue à bateaux » (premier film « Tu construis », 76 s) livré, à poster le soir par la personne propriétaire. À relever 24 h après : vues, durée moyenne de visionnage, seconde de départ, abonnés gagnés.

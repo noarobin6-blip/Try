@@ -110,3 +110,18 @@ Nom **Sauf quoi ?!**, identifiant `saufquoi` (paraissait libre sur TikTok et You
 - Toujours vérifier que le son a réellement changé (écart mesuré avec l'original) avant l'envoi.
 - **Thème de la série : `univers/musique/afro.mp3`** (n° 6, choisi le 30/12). `THEME=sorties/themes/afro` ; à recréer avec `theme.py` si le dossier manque.
 - **Personnage connu** : demander tout de suite une photo de la tenue la plus célèbre ; ouvrir sur la pose exacte de cette photo, puis faire basculer le décor.
+
+## 12. @laplanque3d (YouTube Shorts, extrait de 10 s montré le 30/12/2026) : ce qu'il a de mieux
+- **Danger de mort en 2 secondes** : « Si tu sautes dans ta piscine pour semer des soldats… ». Nous : un besoin de confort.
+- **Chaque phrase aggrave** : caché → apnée → ils mitraillent l'eau → tu creuses. Quatre rebondissements en 10 s (3,5 mots/s).
+- **« Tu » de bout en bout**, et un fantasme : avoir une planque secrète.
+- **Vrais corps, mouvements capturés** (courir, plonger, viser, creuser) ; nous : pantins.
+- **Un seul plan frontal en coupe**, la caméra descend avec le personnage ; aucune coupure, aucune seconde figée. Nous : 20 changements de vue.
+- **Matières réelles** (tuiles, carrelage, reflets d'eau, terre). Sous-titres en capitales, plus gros, mot-clé coloré qui change de couleur.
+### Ce que nous avons désormais (gratuit, monétisable)
+- **Humains réalistes** : Microsoft Rocketbox en GLB (licence MIT, `codepawl/rocketbox-avatars-glb`, 140 personnes dont soldats, police, pompiers) et `rocketbox-motions-glb` (gestes, danse, attente). Fichiers dans `studio/modeles/humains/` (non versionnés). Dans un film : première ligne `// modeles: male-adult-10, military-male-01, m-dancing-silly`, puis `GLB[nom]`.
+- Matières CC0 : polyhaven.com, ambientcg.com. Objets CC0 : `codepawl/quaternius-glb`.
+- Il manque courir, nager, creuser, viser : à chercher en capture libre (CMU) ou à animer sur le squelette Bip01.
+- Jamais de modèle réaliste pour une personne réelle : elle reste en cartoon.
+### Règle pour le prochain film
+« Si tu… » + danger, un seul décor en coupe, la caméra suit, un rebondissement toutes les 2 à 3 s, vrais humains.

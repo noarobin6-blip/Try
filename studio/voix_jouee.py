@@ -8,7 +8,7 @@ R = Path(__file__).resolve().parent.parent; sys.path.insert(0, str(R / "studio")
 from voxcpm import VoxCPM
 def charger(): torch.set_num_threads(int(os.environ.get("FILS", 4))); return VoxCPM.from_pretrained(os.environ["VOX"], load_denoiser=False)
 def dire(m, voix, jeu, texte, graine=1, cfg=1.9, pas=14):
-    torch.manual_seed(graine); return m.generate(text=f"({jeu}; talking fast, lively pace, spontaneous natural human speech, warm chesty voice)" + texte, reference_wav_path=str(R / f"univers/voix/{voix}.wav"), cfg_value=cfg, inference_timesteps=pas)
+    torch.manual_seed(graine); return m.generate(text=f"({jeu}; talking fast, lively pace, spontaneous natural human speech, warm voice)" + texte, reference_wav_path=str(R / f"univers/voix/{voix}.wav"), cfg_value=cfg, inference_timesteps=pas)
 def juge(voix):
     """Note d'une prise : même personne (empreinte), texte bien dit (Whisper), mélodie vivante."""
     import difflib, numpy as np, warnings; from scipy.signal import resample_poly; from resemblyzer import VoiceEncoder; from faster_whisper import WhisperModel; warnings.filterwarnings("ignore")

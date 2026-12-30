@@ -17,7 +17,8 @@
   {
    "voix": "chaude",
    "jeu": "clever, excited, then triumphant",
-   "texte": "Alors il prend une grenouille. Une grenouille, ça mange les moustiques. Et hop, gobé ! Réglé."
+   "texte": "Alors il prend une grenouille. Une grenouille, ça mange les moustiques. Et hop, gobé ! Réglé.",
+   "pause": 0.4
   },
   {
    "voix": "chaude",
@@ -27,7 +28,8 @@
   {
    "voix": "chaude",
    "jeu": "panicked, then clever, then triumphant",
-   "texte": "Cinquante grenouilles dans la chambre ! Alors il va chercher un serpent. Et le serpent, il les mange toutes. Réglé !"
+   "texte": "Cinquante grenouilles dans la chambre ! Alors il va chercher un serpent. Et le serpent, il les mange toutes. Réglé !",
+   "pause": 0.4
   },
   {
    "voix": "chaude",
@@ -37,7 +39,8 @@
   {
    "voix": "chaude",
    "jeu": "shouting, epic, then triumphant",
-   "texte": "Vite ! Il appelle un aigle ! L'aigle attrape le serpent, et il s'envole avec. Réglé !"
+   "texte": "Vite ! Il appelle un aigle ! L'aigle attrape le serpent, et il s'envole avec. Réglé !",
+   "pause": 0.35
   },
   {
    "voix": "chaude",
@@ -47,7 +50,8 @@
   {
    "voix": "chaude",
    "jeu": "panicked, speeding up, then relieved",
-   "texte": "L'eau monte, le lit flotte ! Alors Julien bouche le trou avec son matelas. Plus de pluie. Réglé !"
+   "texte": "L'eau monte, le lit flotte ! Alors Julien bouche le trou avec son matelas. Plus de pluie. Réglé !",
+   "pause": 0.4
   },
   {
    "voix": "chaude",
@@ -62,7 +66,8 @@
   {
    "voix": "chaude",
    "jeu": "dead tired, deadpan",
-   "texte": "Et là... le réveil sonne."
+   "texte": "Et là... le réveil sonne.",
+   "pause": 0.35
   },
   {
    "voix": "chaude",
@@ -72,7 +77,8 @@
   {
    "voix": "chaude",
    "jeu": "hopeful whisper, slowly building suspense, then resigned",
-   "texte": "Il tient bon, c'est presque fini... et là, en direct... Oh non. Pas lui."
+   "texte": "Il tient bon, c'est presque fini... et là, en direct... Oh non. Pas lui.",
+   "pause": 1.1
   }
  ]
 }

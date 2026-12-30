@@ -97,3 +97,6 @@ Six vidéos seulement, toutes récentes (14 au 28 décembre) : l'âge fausse un 
 - **Phrases de 11 mots en moyenne**, 280 mots, une seule idée par phrase.
 - **Voix « copain7 »** (synthèse originale, pas un clone) : choisie parmi huit parce que son registre mesuré est voisin de la référence (145 Hz et 11 demi-tons de mélodie, contre 152 et 11). Vitesse 1,05, présence ajoutée au mixage. À garder pour toute la série.
 - **Humains aux proportions réelles** (`K.humain`), Gégé compris. Matières naturelles à bruit doux : jamais de texture pixelisée ni de motif régulier ; vérifier en 1080 × 1920 avant le rendu.
+
+## Marque (proposée le 30/12/2026)
+Nom **Sauf quoi ?!**, identifiant `saufquoi` (paraissait libre sur TikTok et YouTube ; secours `saufquoi.fr`). Photo : `univers/marque/sauf_quoi_photo.png`, faite par `studio/atelier/films/smiley.js`. Le « Sauf que » de chaque vidéo devient la signature ; ne pas utiliser « Sauf que » seul, déjà pris.

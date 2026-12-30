@@ -1,0 +1,85 @@
+{
+ "titre": "Julien Tanti contre le moustique (parodie)",
+ "secret": [],
+ "sources": [
+  "Operation Cat Drop, Bornéo (Sarawak), 1960"
+ ],
+ "regles": "Parodie bienveillante, histoire inventée ; seule la fin (Bornéo) est réelle. Rien sur sa vie privée. Structure : problème → solution → la solution crée le problème suivant.",
+ "scenes": [
+  {
+   "voix": "chaude",
+   "jeu": "urgent whisper then exasperated, fast",
+   "texte": "Trois heures du matin. Julien Tanti a un énorme problème : un moustique."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "worried, fast, clear",
+   "texte": "Et dans quatre heures, il passe à la télé. S'il dort pas, il est fichu !"
+  },
+  {
+   "voix": "chaude",
+   "jeu": "clever, excited, then triumphant",
+   "texte": "Alors il prend une grenouille. Une grenouille, ça mange les moustiques. Et hop, gobé ! Réglé."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "slow realization, then alarmed",
+   "texte": "Sauf qu'une grenouille, la nuit, ça chante. Et ça appelle ses copines. Toutes ses copines."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "panicked, then clever, then triumphant",
+   "texte": "Cinquante grenouilles dans la chambre ! Alors il va chercher un serpent. Et le serpent, il les mange toutes. Réglé !"
+  },
+  {
+   "voix": "chaude",
+   "jeu": "whispering, tense, scared",
+   "texte": "Sauf que maintenant, le serpent, il est énorme. Il a encore faim. Et il regarde Julien."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "shouting, epic, then triumphant",
+   "texte": "Vite ! Il appelle un aigle ! L'aigle attrape le serpent, et il s'envole avec. Réglé !"
+  },
+  {
+   "voix": "chaude",
+   "jeu": "dry humour, then dismayed",
+   "texte": "Sauf qu'il est passé par le toit. Et dehors, il pleut."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "panicked, speeding up, then relieved",
+   "texte": "L'eau monte, le lit flotte ! Alors Julien bouche le trou avec son matelas. Plus de pluie. Réglé !"
+  },
+  {
+   "voix": "chaude",
+   "jeu": "mysterious, slow, teasing",
+   "texte": "Sauf que l'eau, elle peut plus sortir. Et tu sais qui adore l'eau qui dort ?"
+  },
+  {
+   "voix": "chaude",
+   "jeu": "horrified, shouting",
+   "texte": "Les moustiques. Et cette fois, y en a dix mille !"
+  },
+  {
+   "voix": "chaude",
+   "jeu": "dead tired, deadpan",
+   "texte": "Et là... le réveil sonne."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "sincere, amazed, close",
+   "texte": "Et le pire, c'est que c'est vraiment arrivé ! À Bornéo, on a mis un produit contre les moustiques. Et les chats ont disparu."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "fast, amazed, then delighted",
+   "texte": "Sans les chats, les rats ont tout envahi. Alors en mille neuf cent soixante, l'armée a parachuté... des chats !"
+  },
+  {
+   "voix": "chaude",
+   "jeu": "curious, then resigned",
+   "texte": "Et Julien ? Il entend un bruit. Il lève la tête... Oh non."
+  }
+ ]
+}

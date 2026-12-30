@@ -100,3 +100,11 @@ Six vidéos seulement, toutes récentes (14 au 28 décembre) : l'âge fausse un 
 
 ## Marque (proposée le 30/12/2026)
 Nom **Sauf quoi ?!**, identifiant `saufquoi` (paraissait libre sur TikTok et YouTube ; secours `saufquoi.fr`). Photo : `univers/marque/sauf_quoi_photo.png`, faite par `studio/atelier/films/smiley.js`. Le « Sauf que » de chaque vidéo devient la signature ; ne pas utiliser « Sauf que » seul, déjà pris.
+
+## 11. Musique (demande du 30/12/2026 : « addictive pour les oreilles »)
+- **Abandonné** : la boucle de 16 notes synthétisée par `son.py` (jugée mauvaise par la personne propriétaire).
+- **Composer** : `histoires/themes_musique.json` → `studio/composer.py` (ACE-Step 1.5, licence MIT, gratuit, 30 s de calcul par morceau). Un motif de quatre notes dès la première seconde, répété, avec réponse ; 98 à 124 temps/min ; structure en balises.
+- **Préparer** : `theme.py morceau.wav dossier` (batterie, basse, mélodie et grille des temps), avec l'environnement qui contient demucs.
+- **Raconter avec** : `THEME=dossier python films/x_son.py` : intensité 0 sur les problèmes (mélodie étouffée, plus de batterie), retour à plein sur un temps quand la solution arrive. `remixer.sh film dossier sortie.mp4` change la musique sans refaire les images.
+- **Repères mesurés** : référence à 112 temps/min, accompagnement 12 dB sous la voix ; nous, 10 à 11 dB. Étude Jakubowski 2016 (airs qui restent en tête) : tempo plutôt rapide, contour simple et courant, plus quelques sauts ou notes répétées inhabituels.
+- Toujours vérifier que le son a réellement changé (écart mesuré avec l'original) avant l'envoi.

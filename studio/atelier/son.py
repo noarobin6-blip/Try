@@ -30,7 +30,9 @@ class Piste:
 NIV = {0: (.0, .0, .55), 1: (.0, .75, .85), 2: (.6, .9, 1.), 3: (1., 1., 1.)}  # intensité → batterie, basse, mélodie ; à 0 la mélodie passe « sous l'eau »
 def theme(d, parties, dossier):  # vraie musique composée (voir theme.py) : elle se retient sur les problèmes et repart sur le temps
     lire = lambda k: (lambda w: np.frombuffer(w.readframes(10 ** 9), np.int16).reshape(-1, 2).astype(float) / 32768)(wave.open(f"{dossier}/{k}.wav")); P = [lire(k) for k in ("batterie", "basse", "melodie")]; g = np.array(json.load(open(dossier + "/grille.json"))["temps"]); n = int((d + 1) * SR)
-    boucle = lambda y: y[:n] if len(y) >= n else np.concatenate([y] * (n // len(y) + 1))[:n]; P = [boucle(y) for y in P]; doux = np.stack([filt(P[2][:, c], 30, 620) for c in (0, 1)], 1) * 1.5; G = np.zeros((4, n)); avant = 9
+    pas = np.polyfit(np.arange(len(g)), g, 1)[0]; g0 = g[0]; dispo = len(P[0]) / SR - g0 - .05; N = int(dispo // (16 * pas)) * 16 or int(dispo // (4 * pas)) * 4; lg = int(N * pas * SR); i0 = int(g0 * SR); X = 480  # boucle d'un nombre entier de mesures, raccord fondu
+    def boucle(y): z = y[i0:i0 + lg + X].copy(); z[lg:] *= np.linspace(1, 0, len(z) - lg)[:, None]; o = np.zeros((n + lg + 2 * X, 2)); [o.__setitem__(slice(k, k + len(z)), o[k:k + len(z)] + (z if k == 0 else np.concatenate([z[:X] * np.linspace(0, 1, X)[:, None], z[X:]]))) for k in range(0, n, lg)]; return o[:n]
+    P = [boucle(y) for y in P]; g = np.arange(0, d + 2, pas); doux = np.stack([filt(P[2][:, c], 30, 620) for c in (0, 1)], 1) * 1.5; G = np.zeros((4, n)); avant = 9
     for i, (t, v) in enumerate(sorted(parties)):
         if v > avant: u = g[g >= t - .06]; t = u[0] if len(u) and u[0] - t < .5 else t  # reprise calée sur un temps
         k = max(0, int(t * SR)); a, b, c = NIV[v]; G[:, k:] = np.array([a, b, 0 if v == 0 else c, c if v == 0 else 0])[:, None]; avant = v

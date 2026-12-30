@@ -82,3 +82,11 @@ De la vraie 3D calculée, pilotée par Claude selon sa biographie. Le logiciel e
 
 ## 8. Limites de cette étude
 Six vidéos seulement, toutes récentes (14 au 28 décembre) : l'âge fausse un peu la comparaison des vues. Les courbes de rétention sont privées. Transcription automatique, donc à un ou deux mots près. Ses vidéos ont servi à l'analyse et ne sont ni réutilisées ni conservées dans le dépôt.
+
+## 9. Fabriquer un film avec l'atelier (rodé le 30/12/2026 sur « La grande roue à bateaux »)
+1. `histoires/x.json` (voix « guide »), puis `python3 studio/verifier_script.py histoires/x.json`.
+2. `voix_qwen.py histoires/x.json`, puis `python3 studio/atelier/voix.py x` : phrases et mots minutés. Réécouter par transcription ; réécrire toute phrase mal comprise.
+3. `studio/atelier/films/x.js` : un seul décor, tout en fonction du temps, tableau `W` des caméras. Reprendre `kit.js` (personnage, eau, engrenages, étiquettes, gerbes).
+4. `apercu.sh x planche.jpg 8 "t,t,t"` : 16 images en 6 s. Corriger les cadrages avant tout rendu.
+5. `films/x_son.py` (bruitages calés sur les mots, musique), `titres.py x`, `film.sh x` (76 s de film en 7 min), `couverture.py`.
+À surveiller : l'objet dont on parle est dans le cadre au moment du mot ; rien ne le cache ; première image déjà en action.

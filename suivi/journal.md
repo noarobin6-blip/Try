@@ -9,3 +9,4 @@
 
 - 30/12/2026 : « La grande roue à bateaux » (premier film « Tu construis », 76 s) livré, à poster le soir par la personne propriétaire. À relever 24 h après : vues, durée moyenne de visionnage, seconde de départ, abonnés gagnés.
 - 30/12/2026 : « La maison sous le désert » (75 s, voix « copain7 ») livré, à poster le 31/12 au soir.
+- 30/12/2026 : « Le pont qui plonge sous la mer » (76 s) livré. Parodie « Julien Tanti construit son île » en fabrication : bienveillante, étiquette IA à activer, rien sur sa vie privée.

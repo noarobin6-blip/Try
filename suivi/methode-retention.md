@@ -147,3 +147,4 @@ Nom **Sauf quoi ?!**, identifiant `saufquoi` (paraissait libre sur TikTok et You
 - Test avant d'écrire la mise en scène : entre deux phrases, on doit pouvoir dire « donc » ou « mais », jamais « et puis ».
 - Un seul lieu, un seul but (dormir), une échéance (7 h). Bandeau en haut : PROBLÈME (rouge) / RÉGLÉ (vert), `bandeau.py`.
 - Vérifier que l'histoire se comprend sur la planche d'images **sans le son**.
+- **Pas besoin d'histoire vraie** (dit le 30/12) : le fait réel à la fin n'est plus obligatoire, surtout s'il coupe l'action. Préférer tenir la promesse du début (l'échéance annoncée) et boucler.

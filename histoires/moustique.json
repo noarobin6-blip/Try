@@ -1,10 +1,8 @@
 {
  "titre": "Julien Tanti contre le moustique (parodie)",
  "secret": [],
- "sources": [
-  "Operation Cat Drop, Bornéo (Sarawak), 1960"
- ],
- "regles": "Parodie bienveillante, histoire inventée ; seule la fin (Bornéo) est réelle. Rien sur sa vie privée. Structure : problème → solution → la solution crée le problème suivant.",
+ "sources": [],
+ "regles": "Parodie bienveillante, histoire inventée. Rien sur sa vie privée. Structure : problème → solution → la solution crée le problème suivant ; la promesse du début (la télé à 7 h) est tenue à la fin.",
  "scenes": [
   {
    "voix": "chaude",
@@ -68,18 +66,13 @@
   },
   {
    "voix": "chaude",
-   "jeu": "sincere, amazed, close",
-   "texte": "Et le pire, c'est que c'est vraiment arrivé ! À Bornéo, on a mis un produit contre les moustiques. Et les chats ont disparu."
+   "jeu": "cheerful tv announcer then deadpan amused",
+   "texte": "Sept heures. Julien passe à la télé. Souriant. Avec dix mille boutons."
   },
   {
    "voix": "chaude",
-   "jeu": "fast, amazed, then delighted",
-   "texte": "Sans les chats, les rats ont tout envahi. Alors en mille neuf cent soixante, l'armée a parachuté... des chats !"
-  },
-  {
-   "voix": "chaude",
-   "jeu": "curious, then resigned",
-   "texte": "Et Julien ? Il entend un bruit. Il lève la tête... Oh non."
+   "jeu": "hopeful whisper, slowly building suspense, then resigned",
+   "texte": "Il tient bon, c'est presque fini... et là, en direct... Oh non. Pas lui."
   }
  ]
 }

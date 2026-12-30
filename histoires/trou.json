@@ -62,8 +62,9 @@
   },
   {
    "voix": "chaude",
-   "jeu": "deadpan humour, amused",
-   "texte": "Douze mille mètres. Cent quatre-vingts degrés. C'est la température pour cuire un gâteau. Et le gâteau, c'est lui."
+   "jeu": "clear strong articulation, impressed, then deadpan humour",
+   "texte": "Douze mille mètres. Cent quatre-vingts degrés. C'est la température pour cuire un gâteau. Et le gâteau, c'est lui.",
+   "graine": 60
   },
   {
    "voix": "chaude",
@@ -72,8 +73,9 @@
   },
   {
    "voix": "chaude",
-   "jeu": "laughing, unbelieving",
-   "texte": "Son gel. Tout ça, pour son gel !"
+   "jeu": "bursting out laughing, unbelieving, very clear articulation",
+   "texte": "Un pot de gel ! Tout ça, pour du gel à cheveux !",
+   "graine": 50
   },
   {
    "voix": "chaude",

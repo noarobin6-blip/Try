@@ -140,3 +140,10 @@ Nom **Sauf quoi ?!**, identifiant `saufquoi` (paraissait libre sur TikTok et You
 - **La couverture ne donne jamais la réponse.** Vérifier qu'aucune particule ne passe devant l'objet révélé.
 - `freezedetect` doit rester muet jusqu'à la dernière seconde : la conclusion doit bouger autant que le reste.
 - Personnage réutilisable : `studio/atelier/julien.js` (`K.julien(scène)`).
+
+## 15. Retour du 30/12/2026 sur le film du trou : « on suit pas, on ne comprend pas où ça va »
+- Défaut : des épisodes qui se suivent (« et puis… et puis… ») sans se causer ; un problème de départ qui ne concerne personne.
+- **Règle désormais obligatoire** : un problème que tout le monde connaît, montré dès la première image → une solution → **cette solution crée le problème suivant** → et ainsi de suite, de plus en plus gros → retour au problème du début, en pire.
+- Test avant d'écrire la mise en scène : entre deux phrases, on doit pouvoir dire « donc » ou « mais », jamais « et puis ».
+- Un seul lieu, un seul but (dormir), une échéance (7 h). Bandeau en haut : PROBLÈME (rouge) / RÉGLÉ (vert), `bandeau.py`.
+- Vérifier que l'histoire se comprend sur la planche d'images **sans le son**.

@@ -90,3 +90,10 @@ Six vidéos seulement, toutes récentes (14 au 28 décembre) : l'âge fausse un 
 4. `apercu.sh x planche.jpg 8 "t,t,t"` : 16 images en 6 s. Corriger les cadrages avant tout rendu.
 5. `films/x_son.py` (bruitages calés sur les mots, musique), `titres.py x`, `film.sh x` (76 s de film en 7 min), `couverture.py`.
 À surveiller : l'objet dont on parle est dans le cadre au moment du mot ; rien ne le cache ; première image déjà en action.
+
+## 10. Demande du 30/12/2026 (matin) : plus simple, plus proche, voix plus claire
+- **Sujet compris en une seconde**, sans mécanique : un besoin du quotidien (avoir trop chaud), une idée folle (creuser sa maison).
+- **Coupe frontale** du début à la fin : la façade de terre est à z = 0, on voit tout.
+- **Phrases de 11 mots en moyenne**, 280 mots, une seule idée par phrase.
+- **Voix « copain7 »** (synthèse originale, pas un clone) : choisie parmi huit parce que son registre mesuré est voisin de la référence (145 Hz et 11 demi-tons de mélodie, contre 152 et 11). Vitesse 1,05, présence ajoutée au mixage. À garder pour toute la série.
+- **Humains aux proportions réelles** (`K.humain`), Gégé compris. Matières naturelles à bruit doux : jamais de texture pixelisée ni de motif régulier ; vérifier en 1080 × 1920 avant le rendu.

@@ -29,7 +29,8 @@
    "voix": "chaude",
    "jeu": "panicked, then clever, then triumphant",
    "texte": "Cinquante grenouilles dans la chambre ! Alors il va chercher un serpent. Et le serpent, il les mange toutes. Réglé !",
-   "pause": 0.4
+   "pause": 0.4297,
+   "vit": 1.27
   },
   {
    "voix": "chaude",
@@ -51,7 +52,8 @@
    "voix": "chaude",
    "jeu": "panicked, speeding up, then relieved",
    "texte": "L'eau monte, le lit flotte ! Alors Julien bouche le trou avec son matelas. Plus de pluie. Réglé !",
-   "pause": 0.4
+   "pause": 0.4243,
+   "vit": 1.2
   },
   {
    "voix": "chaude",

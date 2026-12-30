@@ -15,3 +15,4 @@
 - 30/12/2026 : musique 6 (« afro ») choisie pour la série, 16 dB sous la voix. Livrés : julien_construit_son_ile_v2 (tenue et coupe de la photo fournie, ouverture dans le hall), et les trois autres films en _v3.
 - 30/12/2026 (soir) : julien_dubai_voix_b.mp4 livré (79 s, voix jouée « complice » réservée à ce film, sous-titres en capitales).
 - 30/12/2026 (nuit) : « Julien saute dans le trou le plus profond du monde » livré (87 s, voix C, compteur de profondeur). À poster le 31 vers 17 h si Dubaï est en ligne le 30.
+- 30/12/2026 (nuit) : « Julien contre le moustique » livré (62 s, voix C, chaîne problème → solution → nouveau problème). Le film du trou est abandonné.

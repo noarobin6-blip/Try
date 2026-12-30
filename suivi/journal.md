@@ -11,3 +11,4 @@
 - 30/12/2026 : « La maison sous le désert » (75 s, voix « copain7 ») livré, à poster le 31/12 au soir.
 - 30/12/2026 : « Le pont qui plonge sous la mer » (76 s) livré. Parodie « Julien Tanti construit son île » en fabrication : bienveillante, étiquette IA à activer, rien sur sa vie privée.
 - 30/12/2026 : parodie « Julien Tanti construit son île » livrée (75 s, thème « cloche ») ; six musiques proposées au choix.
+- 30/12/2026 : parodie sans étiquette à l'image ; musique baissée à 16 dB sous la voix dans les quatre films (versions _v2).

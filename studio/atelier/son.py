@@ -37,7 +37,7 @@ def theme(d, parties, dossier):  # vraie musique composée (voir theme.py) : ell
         if v > avant: u = g[g >= t - .06]; t = u[0] if len(u) and u[0] - t < .5 else t  # reprise calée sur un temps
         k = max(0, int(t * SR)); a, b, c = NIV[v]; G[:, k:] = np.array([a, b, 0 if v == 0 else c, c if v == 0 else 0])[:, None]; avant = v
     f = np.hanning(1201); f /= f.sum(); G = [np.convolve(np.pad(x, 600, "edge"), f, "valid")[:, None] for x in G]; y = P[0] * G[0] + P[1] * G[1] + P[2] * G[2] + doux * G[3]; q = int(1.1 * SR); e = np.ones(n); fin = int(d * SR); e[fin - q:fin] = np.linspace(1, 0, q) ** .7; e[fin:] = 0
-    return y * e[:, None] * 2.2
+    return y * e[:, None] * 1.15  # environ 16 dB sous la voix
 def musique(d, parties, bpm=118):  # THEME=<dossier> : musique composée ; sinon, ancienne boucle de synthèse
     import os
     if os.environ.get("THEME"): return theme(d, parties, os.environ["THEME"])

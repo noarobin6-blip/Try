@@ -108,3 +108,5 @@ Nom **Sauf quoi ?!**, identifiant `saufquoi` (paraissait libre sur TikTok et You
 - **Raconter avec** : `THEME=dossier python films/x_son.py` : intensité 0 sur les problèmes (mélodie étouffée, plus de batterie), retour à plein sur un temps quand la solution arrive. `remixer.sh film dossier sortie.mp4` change la musique sans refaire les images.
 - **Repères mesurés** : référence à 112 temps/min, accompagnement 12 dB sous la voix ; nous, 16 dB (la personne propriétaire a trouvé 10 dB trop fort le 30/12). Étude Jakubowski 2016 (airs qui restent en tête) : tempo plutôt rapide, contour simple et courant, plus quelques sauts ou notes répétées inhabituels.
 - Toujours vérifier que le son a réellement changé (écart mesuré avec l'original) avant l'envoi.
+- **Thème de la série : `univers/musique/afro.mp3`** (n° 6, choisi le 30/12). `THEME=sorties/themes/afro` ; à recréer avec `theme.py` si le dossier manque.
+- **Personnage connu** : demander tout de suite une photo de la tenue la plus célèbre ; ouvrir sur la pose exacte de cette photo, puis faire basculer le décor.

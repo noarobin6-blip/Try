@@ -125,3 +125,10 @@ Nom **Sauf quoi ?!**, identifiant `saufquoi` (paraissait libre sur TikTok et You
 - Jamais de modèle réaliste pour une personne réelle : elle reste en cartoon.
 ### Règle pour le prochain film
 « Si tu… » + danger, un seul décor en coupe, la caméra suit, un rebondissement toutes les 2 à 3 s, vrais humains.
+
+## 13. Voix jouée (30/12/2026 : « beaucoup plus humaine et chaude, en changeant des intonations »)
+- `studio/voix_jouee.py` (VoxCPM2, Apache 2.0, gratuit) : chaque scène porte un champ `jeu` (intention en anglais) ; deux prises au moins, la meilleure est gardée (texte reconnu, même empreinte vocale, mélodie, débit).
+- Voix `complice` (B) : **film de Dubaï uniquement**. Voix `chaude` (C) disponible, pas encore validée. Demander avant d'en choisir une pour la série.
+- Ne plus couper les respirations ni égaliser le volume phrase par phrase ; bruitages plus bas sous la voix.
+- **Contrôler à part les deux premières secondes** : premier mot net, jamais marmonné.
+- Changer seulement l'ouverture : décaler les phrases d'un nombre entier d'images et réutiliser les images existantes.

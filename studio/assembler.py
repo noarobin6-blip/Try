@@ -136,8 +136,14 @@ def replique(modele, s):
     """Son nettoyé, et instant de chaque mot (reconnu par Whisper, recalé sur le texte)."""
     source = voix_qwen.cle(s["voix"], s["texte"])
     coupe = "silenceremove=start_periods=1:start_threshold=-46dB"
-    x = lire(source, f"{coupe},areverse,{coupe},areverse,{SERRE}atempo={VITESSE.get(s['voix'], 1.0)},highpass=f=70,"
-                     "acompressor=threshold=0.12:ratio=2.6:attack=8:release=120:makeup=1.6,loudnorm=I=-16:TP=-2")
+    if "jeu" in s:  # voix jouée : on garde les respirations et le relief (volume corrigé à moitié seulement), timbre réchauffé
+        x = lire(source, f"{coupe.replace('46', '50')},areverse,{coupe.replace('46', '50')},areverse,atempo={VITESSE.get(s['voix'], 1.0)},highpass=f=55,equalizer=f=190:t=q:w=1:g=2.5,"
+                         "equalizer=f=2900:t=q:w=1.2:g=1.5,acompressor=threshold=0.18:ratio=2:attack=12:release=180:makeup=1")
+        fort = np.sqrt((x[abs(x) > .02] ** 2).mean()) if (abs(x) > .02).any() else .1
+        x = x * (.13 / fort) ** .65; x = np.tanh(x * 1.1) / 1.1
+    else:
+        x = lire(source, f"{coupe},areverse,{coupe},areverse,{SERRE}atempo={VITESSE.get(s['voix'], 1.0)},highpass=f=70,"
+                         "acompressor=threshold=0.12:ratio=2.6:attack=8:release=120:makeup=1.6,loudnorm=I=-16:TP=-2")
     mots = decoupe(s["texte"])
     duree = x.size / SR
     y = np.interp(np.arange(0, x.size, SR / 16000), np.arange(x.size), x).astype(np.float32)

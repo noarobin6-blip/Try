@@ -1,0 +1,104 @@
+{
+ "titre": "Julien Tanti saute dans le trou le plus profond du monde (parodie)",
+ "secret": [
+  "gel"
+ ],
+ "sources": [
+  "Kola SG-3 : 12 262 m, environ 23 cm de diamètre, environ 180 °C (atlasobscura.com, wikipedia ; Guinness donne 12 261 m et 210 °C)",
+  "Mponeng : mine d'or à environ 4 km, roche à 66 °C (wikipedia, Guinness)",
+  "Everest : 8 849 m"
+ ],
+ "regles": "Parodie bienveillante, histoire inventée ; seuls le trou, sa profondeur, sa largeur et sa température sont réels. Rien sur sa vie privée.",
+ "scenes": [
+  {
+   "voix": "chaude",
+   "jeu": "shocked, urgent, clear confident start",
+   "texte": "Julien Tanti vient de faire tomber son sac... dans le trou le plus profond du monde !"
+  },
+  {
+   "voix": "chaude",
+   "jeu": "mysterious, low, then sudden and amused",
+   "texte": "Et dans ce sac, y a le truc sans lequel il peut pas vivre. Alors il attrape un parasol... et il saute."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "quiet, tense, almost whispering",
+   "texte": "Cent mètres. Il fait tout noir. Et son sac, il l'entend encore tomber."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "whispering, scared, slowing down",
+   "texte": "Il allume son téléphone. Et là, y a deux yeux qui brillent. Non, attends... y en a cent."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "panicked, fast, shouting",
+   "texte": "Des chauves-souris ! Elles dévorent le parasol, et lui, il tombe comme une pierre !"
+  },
+  {
+   "voix": "chaude",
+   "jeu": "surprised, then worried and tender",
+   "texte": "Deux mille mètres. Plouf ! Un lac, sous la terre. Et sa crête... oh non, pas la crête."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "determined, then alarmed",
+   "texte": "Mais le sac, il coule. Alors Julien plonge... et là, le fond du lac s'ouvre !"
+  },
+  {
+   "voix": "chaude",
+   "jeu": "amazed, dazzled, joyful",
+   "texte": "Quatre mille mètres. De l'or ! De l'or partout ! Sauf que son sac est là, juste au bord du vide."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "suspenseful, quick, then disappointed",
+   "texte": "L'or, ou le sac ? Il hésite même pas : il lâche l'or, il saute sur le sac... et raté."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "breathless, impressed",
+   "texte": "Presque neuf mille mètres. C'est l'Everest, mais à l'envers. Et là, ça commence à chauffer."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "deadpan humour, amused",
+   "texte": "Douze mille mètres. Cent quatre-vingts degrés. C'est la température pour cuire un gâteau. Et le gâteau, c'est lui."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "relieved, then very slow, holding the suspense",
+   "texte": "Mais ça y est, il a le sac ! Il l'ouvre, tout doucement... et dedans, y a..."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "laughing, unbelieving",
+   "texte": "Son gel. Tout ça, pour son gel !"
+  },
+  {
+   "voix": "chaude",
+   "jeu": "worried, rising more and more, then shouting",
+   "texte": "Sauf que du gel, à cent quatre-vingts degrés, ça gonfle. Ça gonfle... et ça explose !"
+  },
+  {
+   "voix": "chaude",
+   "jeu": "euphoric, very fast, shouting with joy",
+   "texte": "Et il remonte les douze kilomètres d'un seul coup !"
+  },
+  {
+   "voix": "chaude",
+   "jeu": "sincere, close, amazed",
+   "texte": "Et le plus fou, c'est que ce trou existe vraiment. Il est en Russie, et il fait plus de douze kilomètres."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "whispering a secret, amused",
+   "texte": "Sauf qu'en vrai, il est large... comme une assiette."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "calm and satisfied, then slowly horrified",
+   "texte": "Bon. Julien est vivant, et la crête est parfaite. Il pose son sac, tranquille... Non. Non, non, non !"
+  }
+ ]
+}

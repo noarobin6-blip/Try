@@ -24,7 +24,7 @@ if reste:
     groupe.set_progress_bar_config(disable=True)
     for n, d in reste.items():
         t = time.time()
-        son = groupe(prompt=d["style"] + ", instrumental, no vocals, high quality studio recording", lyrics="[Instrumental]", audio_duration=float(d["duree"]),
+        son = groupe(prompt=d["style"] + ", instrumental, no vocals, high quality studio recording", lyrics=d.get("structure", "[Instrumental]"), audio_duration=float(d["duree"]),
                      bpm=d.get("bpm"), keyscale=d.get("ton"), num_inference_steps=8, guidance_scale=1.0,
                      generator=torch.Generator().manual_seed(d.get("graine", 1))).audios[0]
         sf.write(dossier / f"{n}.wav", son.float().cpu().numpy().T, 48000)

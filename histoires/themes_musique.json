@@ -1,0 +1,50 @@
+{
+ "funk": {
+  "style": "playful modern funk pop, slap bass groove, muted rhythm guitar, whistled hook, hand claps, tight drums, cheeky, one short simple four-note melodic hook repeated from the very first second, call and response, instantly memorable earworm, tight punchy drums, clean modern studio-polished mix, bright and playful, room for a narrator",
+  "duree": 32,
+  "bpm": 112,
+  "ton": "E minor",
+  "graine": 7,
+  "structure": "[Intro - main hook immediately]\n\n[Main Theme - hook repeated, full groove]\n\n[Drop - hook with full drums and bass]\n\n[Main Theme - hook variation]"
+ },
+ "swing": {
+  "style": "modern electro swing, bouncy upright bass, muted trumpet and clarinet riff, swinging house drums, mischievous, cartoonish but classy, one short simple four-note melodic hook repeated from the very first second, call and response, instantly memorable earworm, tight punchy drums, clean modern studio-polished mix, bright and playful, room for a narrator",
+  "duree": 32,
+  "bpm": 118,
+  "ton": "D minor",
+  "graine": 8,
+  "structure": "[Intro - main hook immediately]\n\n[Main Theme - hook repeated, full groove]\n\n[Drop - hook with full drums and bass]\n\n[Main Theme - hook variation]"
+ },
+ "marimba": {
+  "style": "bouncy tropical house pop, marimba and pluck synth hook, deep round bass, crisp claps, sunny, feel-good summer, one short simple four-note melodic hook repeated from the very first second, call and response, instantly memorable earworm, tight punchy drums, clean modern studio-polished mix, bright and playful, room for a narrator",
+  "duree": 32,
+  "bpm": 114,
+  "ton": "A minor",
+  "graine": 9,
+  "structure": "[Intro - main hook immediately]\n\n[Main Theme - hook repeated, full groove]\n\n[Drop - hook with full drums and bass]\n\n[Main Theme - hook variation]"
+ },
+ "cloche": {
+  "style": "playful phonk house, catchy cowbell melody hook, sliding 808 bass, bouncy drums, confident, internet-viral energy, not aggressive, one short simple four-note melodic hook repeated from the very first second, call and response, instantly memorable earworm, tight punchy drums, clean modern studio-polished mix, bright and playful, room for a narrator",
+  "duree": 32,
+  "bpm": 124,
+  "ton": "F minor",
+  "graine": 10,
+  "structure": "[Intro - main hook immediately]\n\n[Main Theme - hook repeated, full groove]\n\n[Drop - hook with full drums and bass]\n\n[Main Theme - hook variation]"
+ },
+ "boombap": {
+  "style": "quirky hip hop beat, pizzicato strings hook, fat 808 bass, snappy snare, vinyl texture, sneaky and funny, one short simple four-note melodic hook repeated from the very first second, call and response, instantly memorable earworm, tight punchy drums, clean modern studio-polished mix, bright and playful, room for a narrator",
+  "duree": 32,
+  "bpm": 98,
+  "ton": "G minor",
+  "graine": 11,
+  "structure": "[Intro - main hook immediately]\n\n[Main Theme - hook repeated, full groove]\n\n[Drop - hook with full drums and bass]\n\n[Main Theme - hook variation]"
+ },
+ "afro": {
+  "style": "amapiano afro house, log drum bassline, shaker groove, catchy kalimba hook, warm, laid-back but driving, dance, one short simple four-note melodic hook repeated from the very first second, call and response, instantly memorable earworm, tight punchy drums, clean modern studio-polished mix, bright and playful, room for a narrator",
+  "duree": 32,
+  "bpm": 113,
+  "ton": "C minor",
+  "graine": 12,
+  "structure": "[Intro - main hook immediately]\n\n[Main Theme - hook repeated, full groove]\n\n[Drop - hook with full drums and bass]\n\n[Main Theme - hook variation]"
+ }
+}

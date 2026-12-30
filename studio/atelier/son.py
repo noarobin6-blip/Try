@@ -27,7 +27,20 @@ class Piste:
     def met(s, x, t, db=0, p=0.):
         i = int(max(0, t) * SR); n = min(len(x), len(s.y) - i); g = 10 ** (db / 20)
         if n > 0: s.y[i:i + n, 0] += x[:n] * g * min(1, 1 - p); s.y[i:i + n, 1] += x[:n] * g * min(1, 1 + p)
-def musique(d, parties, bpm=118):  # parties : [(t, intensité 0-3)] ; pizzicato, lames, basse, claps
+NIV = {0: (.0, .0, .55), 1: (.0, .75, .85), 2: (.6, .9, 1.), 3: (1., 1., 1.)}  # intensité → batterie, basse, mélodie ; à 0 la mélodie passe « sous l'eau »
+def theme(d, parties, dossier):  # vraie musique composée (voir theme.py) : elle se retient sur les problèmes et repart sur le temps
+    lire = lambda k: (lambda w: np.frombuffer(w.readframes(10 ** 9), np.int16).reshape(-1, 2).astype(float) / 32768)(wave.open(f"{dossier}/{k}.wav")); P = [lire(k) for k in ("batterie", "basse", "melodie")]; g = np.array(json.load(open(dossier + "/grille.json"))["temps"]); n = int((d + 1) * SR)
+    boucle = lambda y: y[:n] if len(y) >= n else np.concatenate([y] * (n // len(y) + 1))[:n]; P = [boucle(y) for y in P]; doux = np.stack([filt(P[2][:, c], 30, 620) for c in (0, 1)], 1) * 1.5; G = np.zeros((4, n)); avant = 9
+    for i, (t, v) in enumerate(sorted(parties)):
+        if v > avant: u = g[g >= t - .06]; t = u[0] if len(u) and u[0] - t < .5 else t  # reprise calée sur un temps
+        k = max(0, int(t * SR)); a, b, c = NIV[v]; G[:, k:] = np.array([a, b, 0 if v == 0 else c, c if v == 0 else 0])[:, None]; avant = v
+    f = np.hanning(1201); f /= f.sum(); G = [np.convolve(np.pad(x, 600, "edge"), f, "valid")[:, None] for x in G]; y = P[0] * G[0] + P[1] * G[1] + P[2] * G[2] + doux * G[3]; q = int(1.1 * SR); e = np.ones(n); fin = int(d * SR); e[fin - q:fin] = np.linspace(1, 0, q) ** .7; e[fin:] = 0
+    return y * e[:, None] * 2.2
+def musique(d, parties, bpm=118):  # THEME=<dossier> : musique composée ; sinon, ancienne boucle de synthèse
+    import os
+    if os.environ.get("THEME"): return theme(d, parties, os.environ["THEME"])
+    return boucle_synthe(d, parties, bpm)
+def boucle_synthe(d, parties, bpm=118):  # parties : [(t, intensité 0-3)] ; pizzicato, lames, basse, claps
     P = Piste(d); b = 60 / bpm; acc = [(261.6, 329.6, 392), (220, 261.6, 329.6), (174.6, 220, 261.6), (196, 246.9, 293.7)]; mel_ = [0, None, 2, 1, None, 2, 0, None, 1, None, 2, None, 1, 0, None, 2]; C = {}; N = lambda g, f, *a: C.setdefault((g, round(f), a), g(f, *a)); k = 0
     while k * b / 2 < d - .3:
         t = k * b / 2; I = [i for q, i in parties if q <= t + .01][-1]; A = acc[(k // 8) % 4]; m = k % 8

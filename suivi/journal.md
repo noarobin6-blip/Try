@@ -8,3 +8,4 @@
 | 2026-12-28 (17 h 22) | L'Ankou | légende, pantins vectoriels, 137 s | 77 (5 j'aime, relevé à 14 h d'âge) | | | | postée à la main ; le 29/12 au matin, c'est la seule vidéo publique renvoyée par TikTok (« la maire » et « le géant » n'apparaissent plus) |
 
 - 30/12/2026 : « La grande roue à bateaux » (premier film « Tu construis », 76 s) livré, à poster le soir par la personne propriétaire. À relever 24 h après : vues, durée moyenne de visionnage, seconde de départ, abonnés gagnés.
+- 30/12/2026 : « La maison sous le désert » (75 s, voix « copain7 ») livré, à poster le 31/12 au soir.

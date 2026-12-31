@@ -17,3 +17,4 @@
 - 30/12/2026 (nuit) : « Julien saute dans le trou le plus profond du monde » livré (87 s, voix C, compteur de profondeur). À poster le 31 vers 17 h si Dubaï est en ligne le 30.
 - 30/12/2026 (nuit) : « Julien contre le moustique » livré (62 s, voix C, chaîne problème → solution → nouveau problème). Le film du trou est abandonné.
 - 31/12/2026 06:34 UTC, relevé TikTok : moustique 82 vues (5 j'aime, 6 h d'âge, posté vers 0 h 10) ; grande roue 72 (3) ; Ankou 80 (5). Trois formats, même plafond ~80 vues : regarder l'état du compte et la rétention avant de conclure. « Dubaï » n'apparaît pas dans la liste publique. Décision : viser ~35 s tant que le compte n'est pas monétisable.
+- 31/12/2026 : « La dernière chips » livré (30 s, voix C, chaîne problème → solution → problème, fin en boucle, aucun personnage réel). Test de durée courte. Demandé à la personne propriétaire : courbe de rétention du moustique et état du compte TikTok.

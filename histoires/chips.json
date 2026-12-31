@@ -1,0 +1,63 @@
+{
+ "titre": "La dernière chips",
+ "secret": [],
+ "sources": [],
+ "regles": "Histoire inventée, aucun personnage réel, aucune marque. 35 s. Chaque solution crée le problème suivant ; les objets s'accumulent (tube, porte, voiture, train, fusée) ; fin en boucle.",
+ "scenes": [
+  {
+   "voix": "chaude",
+   "jeu": "greedy whisper, mischievous, very clear",
+   "texte": "Il reste une chips. Une seule. Tout au fond du tube."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "confident, then alarmed",
+   "texte": "Tu mets la main... et elle reste coincée !"
+  },
+  {
+   "voix": "chaude",
+   "jeu": "determined effort, then dismayed",
+   "texte": "Alors tu l'accroches à la poignée, et tu tires. Et c'est la porte qui vient."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "clever, excited, then shouting",
+   "texte": "Alors tu attaches la porte à ta voiture. Elle démarre... et toi aussi !"
+  },
+  {
+   "voix": "chaude",
+   "jeu": "panicked, very fast",
+   "texte": "Et là, la porte se coince dans un train."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "shouting over the wind, exasperated",
+   "texte": "Trois cents à l'heure ! Et ça tient toujours !"
+  },
+  {
+   "voix": "chaude",
+   "jeu": "horrified, slowing down",
+   "texte": "Et au bout des rails... y a une fusée."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "counting, tense, then huge relief and joy",
+   "texte": "Trois, deux, un... Pop ! Ta main est libre ! Enfin !"
+  },
+  {
+   "voix": "chaude",
+   "jeu": "quiet, dry, deadpan",
+   "texte": "Sauf que t'es dans l'espace."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "hopeful and tender, then disgusted",
+   "texte": "Mais t'as la chips. Tu la goûtes... et elle est au vinaigre."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "sly whisper, tempted",
+   "texte": "Attends. Y en a une autre."
+  }
+ ]
+}

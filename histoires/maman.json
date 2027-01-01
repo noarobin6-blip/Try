@@ -47,12 +47,14 @@
   {
    "voix": "chaude",
    "jeu": "tender, moved, soft smile",
-   "texte": "C'est maman. Bonne année, mon cœur."
+   "texte": "C'est maman. Bonne année, mon cœur.",
+   "pause": 0.55
   },
   {
    "voix": "chaude",
    "jeu": "quiet, horrified realisation",
-   "texte": "Et maintenant... elle sait que t'as vu."
+   "texte": "Et maintenant... elle sait que t'as vu.",
+   "pause": 0.6
   }
  ]
 }

@@ -1,0 +1,58 @@
+{
+ "titre": "Plus de téléphone",
+ "secret": [],
+ "sources": [],
+ "regles": "Histoire inventée, aucun personnage réel, aucune marque ni interface copiée. ~30 s. Question ouverte dès la première seconde (qui écrit ?), réponse à la fin. Chaque cachette crée le problème suivant.",
+ "scenes": [
+  {
+   "voix": "chaude",
+   "jeu": "whisper, curious, then firm and proud, very clear",
+   "texte": "Quelqu'un t'écrit. Mais t'as juré : cette année, plus de téléphone !"
+  },
+  {
+   "voix": "chaude",
+   "jeu": "sneaky, then alarmed",
+   "texte": "Alors tu le caches dans le frigo. Et le frigo se met à sonner."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "determined, then dismayed",
+   "texte": "Alors tu l'enterres au fond du jardin. Et ton chien te le ramène."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "shouting with effort, then stunned",
+   "texte": "Alors tu le jettes à la mer. Et une baleine l'avale !"
+  },
+  {
+   "voix": "chaude",
+   "jeu": "slow, deadpan, then exasperated",
+   "texte": "Sauf que maintenant... c'est la baleine qui sonne."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "very fast, excited, rising",
+   "texte": "Elle éternue ! Le téléphone s'envole... et il percute un satellite !"
+  },
+  {
+   "voix": "chaude",
+   "jeu": "panicked, loud",
+   "texte": "Et là, tous les écrans du monde sonnent en même temps !"
+  },
+  {
+   "voix": "chaude",
+   "jeu": "tense whisper, trembling",
+   "texte": "Alors tu craques. Tu regardes qui c'est..."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "tender, moved, soft smile",
+   "texte": "C'est maman. Bonne année, mon cœur."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "quiet, horrified realisation",
+   "texte": "Et maintenant... elle sait que t'as vu."
+  }
+ ]
+}

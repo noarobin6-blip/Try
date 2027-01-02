@@ -1,0 +1,58 @@
+{
+ "titre": "Le four",
+ "secret": [],
+ "sources": [],
+ "regles": "Histoire inventée, aucun personnage réel, aucune marque. ~30 s. Question dès la première seconde (le four est-il éteint ?), réponse vers 23 s, puis pire. Le fils est visible à côté de lui dès la première image : indice à revoir.",
+ "scenes": [
+  {
+   "voix": "chaude",
+   "jeu": "relaxed, then sudden panic, very clear",
+   "texte": "L'avion décolle. Et là, d'un coup... est-ce que t'as éteint le four ?"
+  },
+  {
+   "voix": "chaude",
+   "jeu": "begging, desperate, then flat deadpan",
+   "texte": "Tu supplies le pilote de faire demi-tour. Il dit non."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "shouting, heroic, then embarrassed",
+   "texte": "Alors tu sautes ! Sauf que ça, c'est pas un parachute. C'est ton pique-nique."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "panicked, fast, then dismayed",
+   "texte": "Alors tu t'accroches à une cigogne. Mais elle part en Afrique !"
+  },
+  {
+   "voix": "chaude",
+   "jeu": "tense, then surprised relief",
+   "texte": "Alors tu lâches... et tu tombes pile sur un camion de pompiers."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "suspense, slower and slower, dread",
+   "texte": "Il fonce. Il tourne dans ta rue. Il s'arrête... devant chez toi."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "shouting, chaotic, very fast",
+   "texte": "Ils défoncent la porte ! Ils noient toute la cuisine !"
+  },
+  {
+   "voix": "chaude",
+   "jeu": "trembling whisper, then flat stunned",
+   "texte": "Tu ouvres le four, en tremblant... Il était éteint."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "huge relief, soft laugh, then frozen",
+   "texte": "Ouf ! Tu respires. Et là, d'un coup..."
+  },
+  {
+   "voix": "chaude",
+   "jeu": "quiet horrified whisper, very clear",
+   "texte": "Il est où, ton fils ?"
+  }
+ ]
+}

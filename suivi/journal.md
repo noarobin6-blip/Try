@@ -20,3 +20,4 @@
 - 31/12/2026 : « La dernière chips » livré (30 s, voix C, chaîne problème → solution → problème, fin en boucle, aucun personnage réel). Test de durée courte. Demandé à la personne propriétaire : courbe de rétention du moustique et état du compte TikTok.
 - 01/01/2027 06:34 UTC, relevé TikTok : moustique 88 (5 j'aime), Ankou 82 (5), grande roue 72 (3). « La dernière chips » pas encore en ligne. Plafond inchangé.
 - 01/01/2027 : « Plus de téléphone » livré (28 s, voix C). Question ouverte dès la première seconde (qui écrit ?), réponse à 22 s, chute « elle sait que t'as vu ». À poster le 1er janvier : sujet du jour. « La dernière chips » reste à poster ensuite.
+- 02/01/2027 06:34 UTC, relevé TikTok : moustique 94 (5 j'aime), Ankou 83 (5), grande roue 72 (3). « La dernière chips » et « Plus de téléphone » pas encore en ligne.

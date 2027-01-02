@@ -21,3 +21,4 @@
 - 01/01/2027 06:34 UTC, relevé TikTok : moustique 88 (5 j'aime), Ankou 82 (5), grande roue 72 (3). « La dernière chips » pas encore en ligne. Plafond inchangé.
 - 01/01/2027 : « Plus de téléphone » livré (28 s, voix C). Question ouverte dès la première seconde (qui écrit ?), réponse à 22 s, chute « elle sait que t'as vu ». À poster le 1er janvier : sujet du jour. « La dernière chips » reste à poster ensuite.
 - 02/01/2027 06:34 UTC, relevé TikTok : moustique 94 (5 j'aime), Ankou 83 (5), grande roue 72 (3). « La dernière chips » et « Plus de téléphone » pas encore en ligne.
+- 02/01/2027 : « Le four » livré (31 s, voix C). Question dès la 2e seconde, réponse vers 24 s, chute pire que le problème ; le fils est visible dès la première image (indice à revoir). Trois vidéos en attente de publication : Plus de téléphone, La dernière chips, Le four.

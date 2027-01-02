@@ -11,8 +11,9 @@
   },
   {
    "voix": "chaude",
-   "jeu": "begging, desperate, then flat deadpan",
-   "texte": "Tu supplies le pilote de faire demi-tour. Il dit non."
+   "jeu": "pleading, very clear articulation, every word distinct, then flat deadpan",
+   "texte": "Tu demandes au pilote de faire demi-tour. Il dit non.",
+   "pause": 0.142
   },
   {
    "voix": "chaude",
@@ -42,17 +43,20 @@
   {
    "voix": "chaude",
    "jeu": "trembling whisper, then flat stunned",
-   "texte": "Tu ouvres le four, en tremblant... Il était éteint."
+   "texte": "Tu ouvres le four, en tremblant... Il était éteint.",
+   "pause": 0.4
   },
   {
    "voix": "chaude",
    "jeu": "huge relief, soft laugh, then frozen",
-   "texte": "Ouf ! Tu respires. Et là, d'un coup..."
+   "texte": "Ouf ! Tu respires. Et là, d'un coup...",
+   "pause": 0.3
   },
   {
    "voix": "chaude",
    "jeu": "quiet horrified whisper, very clear",
-   "texte": "Il est où, ton fils ?"
+   "texte": "Il est où, ton fils ?",
+   "pause": 0.9
   }
  ]
 }
